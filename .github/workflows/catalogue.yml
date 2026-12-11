@@ -1,0 +1,86 @@
+name: Catalogue OSM
+
+# Construit chaque mois le catalogue de Sway (lieux, restaurants, lignes de transport, ombre, eau)
+# pour la France, l'Italie et l'Espagne, à partir des données OpenStreetMap (Geofabrik),
+# puis le publie sur GitHub Pages. Le bouton « Run workflow » permet de le lancer à la main.
+on:
+  schedule:
+    - cron: "23 2 1 * *"   # le 1er de chaque mois vers 3 h 23 (heure de Paris)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    env:
+      PAYS: "france italy spain"
+    steps:
+      - name: Récupérer le programme
+        uses: actions/checkout@v5
+
+      - name: Faire de la place sur la machine
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          df -h /
+
+      - name: Installer les outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq osmium-tool
+          pip install --quiet --break-system-packages osmium numpy pillow || pip install --quiet osmium numpy pillow
+
+      - name: Construire le catalogue pays par pays
+        run: |
+          mkdir -p out work
+          for C in $PAYS; do
+            echo "::group::$C"
+            curl -sSfL --retry 3 -o work/$C.osm.pbf "https://download.geofabrik.de/europe/$C-latest.osm.pbf"
+            curl -sSfL --retry 3 -o work/$C.poly "https://download.geofabrik.de/europe/$C.poly"
+            osmium tags-filter work/$C.osm.pbf \
+              nwr/amenity=restaurant,cafe,fast_food,ice_cream,toilets,drinking_water,fountain,theatre,arts_centre,library,place_of_worship,public_bookcase,pharmacy,atm,bank,shelter \
+              nwr/shop=bakery,pastry,confectionery,convenience,supermarket,florist \
+              nwr/tourism=museum,gallery,attraction,artwork,viewpoint,alpine_hut,wilderness_hut,picnic_site \
+              nwr/historic \
+              nwr/leisure=park,garden,nature_reserve,playground,dog_park \
+              n/natural=tree w/natural=tree_row \
+              nwr/natural=wood,scrub,water,coastline,beach,peak,spring \
+              nwr/landuse=forest,recreation_ground,cemetery,village_green \
+              nwr/waterway=river,canal,stream,riverbank,waterfall \
+              n/highway=bus_stop \
+              n/public_transport=platform,stop_position,station \
+              n/railway=station,halt,tram_stop \
+              -o work/$C-cat.osm.pbf --overwrite
+            osmium tags-filter work/$C.osm.pbf r/route=subway,tram,train,light_rail,monorail,bus,trolleybus --omit-referenced -o work/$C-rt.osm.pbf --overwrite
+            osmium tags-filter work/$C.osm.pbf r/route=hiking,foot -o work/$C-hk.osm.pbf --overwrite
+            rm -f work/$C.osm.pbf
+            python3 outils/build_catalogue.py $C work/$C-cat.osm.pbf work/$C-rt.osm.pbf work/$C.poly out work/$C-hk.osm.pbf
+            rm -f work/$C-cat.osm.pbf work/$C-rt.osm.pbf work/$C-hk.osm.pbf
+            echo "::endgroup::"
+          done
+          python3 outils/build_catalogue.py --manifest out
+          echo "Place occupée :"; du -sh out
+
+      - name: Préparer la publication
+        run: touch out/.nojekyll
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: out
+
+      - name: Mettre en ligne
+        id: deploiement
+        uses: actions/deploy-pages@v4
