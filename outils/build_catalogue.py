@@ -38,7 +38,7 @@ NOMS = {
 }
 NOM = NOMS["france"]   # remplacé par la langue du pays en cours de construction (voir build)
 
-def poi_of(t):
+def _poi_of(t):
     a = t.get("amenity"); n = t.get("name")
     if a == "toilets": return {"c": "wc", "k": "toilets", "n": n or NOM["wc"]}
     if a == "drinking_water" or (a == "fountain" and t.get("drinking_water") == "yes"): return {"c": "water", "k": "drinking_water", "n": n or NOM["water"]}
@@ -69,6 +69,12 @@ def poi_of(t):
     if (t.get("tourism") and CULT_T.match(t["tourism"])) or t.get("historic") or (a and CULT_A.match(a)):
         return {"c": "cult", "k": t.get("tourism") or a or ("h:" + t["historic"]), "n": n}
     return None
+
+def poi_of(t):
+    # horaires d'ouverture (opening_hours d'OpenStreetMap), ajoutés seulement quand ils existent
+    q = _poi_of(t)
+    if q and t.get("opening_hours"): q["oh"] = t["opening_hours"].strip()[:200]
+    return q
 
 def is_stop(t): return t.get("highway") == "bus_stop" or "public_transport" in t or t.get("railway") in ("station", "halt", "tram_stop")
 def stop_modes(t):
@@ -152,7 +158,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
     R().apply_file(rt_pbf)
     # 2) lieux, arrêts, arbres, verdure, eau
     def add_poi(kind, oid, la, lo, q):
-        cell = O.c(cell_of(la, lo)); cell["pois"]["%s%d" % (kind, oid)] = [q["c"], q["k"], q["n"], round(la, 6), round(lo, 6), q.get("cu", ""), q.get("d", "")]
+        cell = O.c(cell_of(la, lo)); cell["pois"]["%s%d" % (kind, oid)] = [q["c"], q["k"], q["n"], round(la, 6), round(lo, 6), q.get("cu", ""), q.get("d", ""), q.get("oh", "")]
     class H(osmium.SimpleHandler):
         def node(self, n):
             t = dict(n.tags)
@@ -230,7 +236,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
         pois = dict(c["pois"]); stops = {str(i): s for i, s in c["stops"].items()}
         rast = O.raster(k)
         if old:
-            for p in old["p"]: pois.setdefault(p[0], [p[1], p[2], p[3], o[0] + p[4] / SCALE, o[1] + p[5] / SCALE, p[6], p[7]])
+            for p in old["p"]: pois.setdefault(p[0], [p[1], p[2], p[3], o[0] + p[4] / SCALE, o[1] + p[5] / SCALE, p[6], p[7], p[8] if len(p) > 8 else ""])
             for s in old["s"]: stops.setdefault(s[0], [s[1], o[0] + s[2] / SCALE, o[1] + s[3] / SCALE, s[4], ["|".join(old["l"][x]) for x in s[5]]])
         for key, im in list(rast.items()):   # carré frontalier vu par deux pays : on superpose les deux trames
             pf = os.path.join(cdir, "%s-%s.png" % (k, key[1]))
@@ -240,7 +246,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
             if key not in rast and os.path.exists(pf): rast[key] = Image.open(pf).convert("1")
         rel = lambda la, lo: [round((la - o[0]) * SCALE), round((lo - o[1]) * SCALE)]
         out = {"v": 3, "n": N, "n2": N2, "r": "".join(x[1] for x in ("rt", "rg", "rw", "rh") if x in rast),
-               "p": [[i, v[0], v[1], v[2]] + rel(v[3], v[4]) + [v[5], v[6]] for i, v in pois.items()],
+               "p": [[i, v[0], v[1], v[2]] + rel(v[3], v[4]) + [v[5], v[6]] + ([v[7]] if v[7] else []) for i, v in pois.items()],  # 9e valeur : horaires, seulement s'ils existent
                "s": [[i, s_[0]] + rel(s_[1], s_[2]) + [s_[3], [L(x) for x in s_[4]]] for i, s_ in stops.items()], "l": lines}
         with gzip.open(f, "wt", encoding="utf-8", compresslevel=9) as fh: json.dump(out, fh, separators=(",", ":"), ensure_ascii=False)
         for key, im in rast.items(): im.save(os.path.join(cdir, "%s-%s.png" % (k, key[1])), optimize=True)
