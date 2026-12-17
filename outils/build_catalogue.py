@@ -147,14 +147,18 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
     NOM = NOMS.get(country, NOMS["france"])
     t0 = time.time(); O = Out()
     # 1) lignes de transport : nom, numéro, couleur, réseau, et leurs arrêts
-    stop_lines = {}; stop_md = {}
+    stop_lines = {}; stop_md = {}; stop_ord = {}
     class R(osmium.SimpleHandler):
         def relation(self, r):
             t = r.tags; m = MODE.get(t.get("route"))
             if t.get("type") != "route" or not m: return
             lab = "|".join([m, (t.get("ref") or t.get("name") or "")[:40], t.get("colour", ""), t.get("network", ""), (t.get("name") or "")[:90]])
+            k = 0
             for mb in r.members:
-                if mb.type == "n": stop_lines.setdefault(mb.ref, set()).add(lab); stop_md.setdefault(mb.ref, set()).add(m)
+                if mb.type == "n":
+                    stop_lines.setdefault(mb.ref, set()).add(lab); stop_md.setdefault(mb.ref, set()).add(m)
+                    # ordre de l'arrêt dans la ligne (sens compris : un trajet OSM = un sens) : [ligne, trajet, rang]
+                    if re.match(r"^(stop|platform)(_entry_only|_exit_only)?$", mb.role or ""): stop_ord.setdefault(mb.ref, []).append((lab, r.id, k)); k += 1
     R().apply_file(rt_pbf)
     # 2) lieux, arrêts, arbres, verdure, eau
     def add_poi(kind, oid, la, lo, q):
@@ -170,7 +174,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
             if q: add_poi("n", n.id, la, lo, q)
             if is_stop(t):
                 md = stop_modes(t) | stop_md.get(n.id, set())
-                if md: O.c(cell_of(la, lo))["stops"][n.id] = [t.get("name", ""), round(la, 6), round(lo, 6), sorted(md), sorted(stop_lines.get(n.id, ()))]
+                if md: O.c(cell_of(la, lo))["stops"][n.id] = [t.get("name", ""), round(la, 6), round(lo, 6), sorted(md), sorted(stop_lines.get(n.id, ())), sorted(stop_ord.get(n.id, ()))]
         def way(self, w):
             t = dict(w.tags)
             try: pts = [(nd.location.lat, nd.location.lon) for nd in w.nodes if nd.location.valid()]
@@ -237,7 +241,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
         rast = O.raster(k)
         if old:
             for p in old["p"]: pois.setdefault(p[0], [p[1], p[2], p[3], o[0] + p[4] / SCALE, o[1] + p[5] / SCALE, p[6], p[7], p[8] if len(p) > 8 else ""])
-            for s in old["s"]: stops.setdefault(s[0], [s[1], o[0] + s[2] / SCALE, o[1] + s[3] / SCALE, s[4], ["|".join(old["l"][x]) for x in s[5]]])
+            for s in old["s"]: stops.setdefault(s[0], [s[1], o[0] + s[2] / SCALE, o[1] + s[3] / SCALE, s[4], ["|".join(old["l"][x]) for x in s[5]], [("|".join(old["l"][x]), r_, k_) for x, r_, k_ in (s[6] if len(s) > 6 else [])]])
         for key, im in list(rast.items()):   # carré frontalier vu par deux pays : on superpose les deux trames
             pf = os.path.join(cdir, "%s-%s.png" % (k, key[1]))
             if os.path.exists(pf): rast[key] = Image.fromarray(np.array(Image.open(pf).convert("1")) | np.array(im)).convert("1")
@@ -247,7 +251,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
         rel = lambda la, lo: [round((la - o[0]) * SCALE), round((lo - o[1]) * SCALE)]
         out = {"v": 3, "n": N, "n2": N2, "r": "".join(x[1] for x in ("rt", "rg", "rw", "rh") if x in rast),
                "p": [[i, v[0], v[1], v[2]] + rel(v[3], v[4]) + [v[5], v[6]] + ([v[7]] if v[7] else []) for i, v in pois.items()],  # 9e valeur : horaires, seulement s'ils existent
-               "s": [[i, s_[0]] + rel(s_[1], s_[2]) + [s_[3], [L(x) for x in s_[4]]] for i, s_ in stops.items()], "l": lines}
+               "s": [[i, s_[0]] + rel(s_[1], s_[2]) + [s_[3], [L(x) for x in s_[4]]] + ([[[L(x), r_, k_] for x, r_, k_ in s_[5]]] if s_[5] else []) for i, s_ in stops.items()], "l": lines}
         with gzip.open(f, "wt", encoding="utf-8", compresslevel=9) as fh: json.dump(out, fh, separators=(",", ":"), ensure_ascii=False)
         for key, im in rast.items(): im.save(os.path.join(cdir, "%s-%s.png" % (k, key[1])), optimize=True)
         n += 1
