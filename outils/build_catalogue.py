@@ -158,7 +158,8 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
                 if mb.type == "n":
                     stop_lines.setdefault(mb.ref, set()).add(lab); stop_md.setdefault(mb.ref, set()).add(m)
                     # ordre de l'arrêt dans la ligne (sens compris : un trajet OSM = un sens) : [ligne, trajet, rang]
-                    if re.match(r"^((forward|backward):)?(stop|platform)?(_entry_only|_exit_only)?$", mb.role or ""):   # rôle vide = ancien schéma (PTv1), arrêts sans rôle stop_ord.setdefault(mb.ref, []).append((lab, r.id, k)); k += 1
+                    # rôle vide = ancien schéma (PTv1), arrêts sans rôle
+                    if re.match(r"^((forward|backward):)?(stop|platform)?(_entry_only|_exit_only)?$", mb.role or ""): stop_ord.setdefault(mb.ref, []).append((lab, r.id, k)); k += 1
     R().apply_file(rt_pbf)
     # 2) lieux, arrêts, arbres, verdure, eau
     def add_poi(kind, oid, la, lo, q):
@@ -246,9 +247,19 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
         nr = 0
         for rid, ws in rw.items():
             line = []
-            for wid in ws:
+            for wi, wid in enumerate(ws):
                 p_ = wpts.get(wid)
                 if not p_: continue
+                if len(p_) > 3 and dist(p_[0], p_[-1]) < 2:   # rond-point (anneau fermé) : seulement l'arc parcouru, dans le sens de l'anneau
+                    ring = p_[:-1]; n_ = len(ring)
+                    nx = next((wpts[w2] for w2 in ws[wi + 1:] if w2 in wpts), None)
+                    ent = min(range(n_), key=lambda i: dist(ring[i], line[-1])) if line else None
+                    sor = min(range(n_), key=lambda i: min(dist(ring[i], nx[0]), dist(ring[i], nx[-1]))) if nx else None
+                    if ent is None: ent = (sor + 1) % n_ if sor is not None else 0
+                    if sor is None: sor = ent
+                    arc = [ring[(ent + k) % n_] for k in range((sor - ent) % n_ + 1)]
+                    line += arc if line else arc
+                    continue
                 if not line: line = list(p_); continue
                 e = line[-1]
                 if dist(e, p_[0]) < 15: line += p_[1:]
