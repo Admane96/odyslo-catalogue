@@ -158,7 +158,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
                 if mb.type == "n":
                     stop_lines.setdefault(mb.ref, set()).add(lab); stop_md.setdefault(mb.ref, set()).add(m)
                     # ordre de l'arrêt dans la ligne (sens compris : un trajet OSM = un sens) : [ligne, trajet, rang]
-                    if re.match(r"^(stop|platform)(_entry_only|_exit_only)?$", mb.role or ""): stop_ord.setdefault(mb.ref, []).append((lab, r.id, k)); k += 1
+                    if re.match(r"^((forward|backward):)?(stop|platform)?(_entry_only|_exit_only)?$", mb.role or ""):   # rôle vide = ancien schéma (PTv1), arrêts sans rôle stop_ord.setdefault(mb.ref, []).append((lab, r.id, k)); k += 1
     R().apply_file(rt_pbf)
     # 2) lieux, arrêts, arbres, verdure, eau
     def add_poi(kind, oid, la, lo, q):
