@@ -142,7 +142,7 @@ class Out:
         # trames non vides seulement (images noir et blanc : quelques centaines d'octets en PNG)
         return {k: im for k, im in out.items() if np.array(im, dtype=np.uint8).any()}
 
-def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
+def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
     global NOM
     NOM = NOMS.get(country, NOMS["france"])
     t0 = time.time(); O = Out()
@@ -227,6 +227,45 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
                 if len(pts) > 1: O.geom("hike", simplify(pts, 3))
         HW().apply_file(hk_pbf, locations=True, idx="flex_mem")
         print("%s : %d chemins de sentiers balisés" % (country, len(hw)))
+    # 2 ter) tracé réel des lignes de bus (rue par rue, un sens par trajet OSM), simplifié à ~6 m et découpé par carré
+    if bw_pbf and os.path.exists(bw_pbf):
+        rw = {}; need = set(); wpts = {}
+        class BR(osmium.SimpleHandler):
+            def relation(self, r):
+                if r.tags.get("type") == "route" and r.tags.get("route") in ("bus", "trolleybus"):
+                    ws = [mb.ref for mb in r.members if mb.type == "w" and (mb.role or "") in ("", "forward", "backward", "main")]
+                    if ws: rw[r.id] = ws; need.update(ws)
+        BR().apply_file(bw_pbf)
+        class BW(osmium.SimpleHandler):
+            def way(self, w):
+                if w.id not in need: return
+                try: pts = [(nd.location.lat, nd.location.lon) for nd in w.nodes if nd.location.valid()]
+                except osmium.InvalidLocationError: return
+                if len(pts) > 1: wpts[w.id] = pts
+        BW().apply_file(bw_pbf, locations=True, idx="flex_mem")
+        nr = 0
+        for rid, ws in rw.items():
+            line = []
+            for wid in ws:
+                p_ = wpts.get(wid)
+                if not p_: continue
+                if not line: line = list(p_); continue
+                e = line[-1]
+                if dist(e, p_[0]) < 15: line += p_[1:]
+                elif dist(e, p_[-1]) < 15: line += p_[::-1][1:]
+                elif len(line) == len(wpts.get(ws[0], [])) and (dist(line[0], p_[0]) < 15 or dist(line[0], p_[-1]) < 15):
+                    line.reverse(); line += (p_[1:] if dist(line[-1], p_[0]) < 15 else p_[::-1][1:])
+                else: line += p_   # trou dans la relation : on continue quand même
+            if len(line) < 2: continue
+            line = simplify(line, 6); nr += 1
+            piece = [line[0]]; ck = cell_of(*line[0])
+            for q in line[1:]:
+                k2 = cell_of(*q); piece.append(q)
+                if k2 != ck:
+                    if len(piece) > 1: O.c(ck).setdefault("bw", []).append((rid, piece))
+                    piece = [piece[-2], q]; ck = k2
+            if len(piece) > 1: O.c(ck).setdefault("bw", []).append((rid, piece))
+        print("%s : tracé de %d trajets de bus" % (country, nr))
     # 3) écriture, fusion avec un pays voisin déjà écrit (zones frontalières)
     cdir = os.path.join(outdir, "cells"); os.makedirs(cdir, exist_ok=True); n = 0
     # format compact : lieux en .json.gz (positions en 1/100 000 de degré depuis le coin du carré), ombre et eau en PNG noir et blanc
@@ -249,9 +288,14 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None):
             pf = os.path.join(cdir, "%s-%s.png" % (k, key[1]))
             if key not in rast and os.path.exists(pf): rast[key] = Image.open(pf).convert("1")
         rel = lambda la, lo: [round((la - o[0]) * SCALE), round((lo - o[1]) * SCALE)]
+        # tracés de bus : [trajet, [lat, lon, lat, lon, …]] en 1/100 000 de degré depuis le coin du carré
+        bw = [[rid, [v for q in pts for v in rel(*q)]] for rid, pts in c.get("bw", [])]
+        if old and old.get("g"):
+            vus = {g[0] for g in bw}; bw += [g for g in old["g"] if g[0] not in vus]
         out = {"v": 3, "n": N, "n2": N2, "r": "".join(x[1] for x in ("rt", "rg", "rw", "rh") if x in rast),
                "p": [[i, v[0], v[1], v[2]] + rel(v[3], v[4]) + [v[5], v[6]] + ([v[7]] if v[7] else []) for i, v in pois.items()],  # 9e valeur : horaires, seulement s'ils existent
                "s": [[i, s_[0]] + rel(s_[1], s_[2]) + [s_[3], [L(x) for x in s_[4]]] + ([[[L(x), r_, k_] for x, r_, k_ in s_[5]]] if s_[5] else []) for i, s_ in stops.items()], "l": lines}
+        if bw: out["g"] = bw
         with gzip.open(f, "wt", encoding="utf-8", compresslevel=9) as fh: json.dump(out, fh, separators=(",", ":"), ensure_ascii=False)
         for key, im in rast.items(): im.save(os.path.join(cdir, "%s-%s.png" % (k, key[1])), optimize=True)
         n += 1
@@ -304,4 +348,4 @@ def manifest(outdir):
 
 if __name__ == "__main__":
     if sys.argv[1] == "--manifest": manifest(sys.argv[2])
-    else: build(*sys.argv[1:7])
+    else: build(*sys.argv[1:8])

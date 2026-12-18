@@ -64,9 +64,10 @@ jobs:
               -o work/$C-cat.osm.pbf --overwrite
             osmium tags-filter work/$C.osm.pbf r/route=subway,tram,train,light_rail,monorail,bus,trolleybus --omit-referenced -o work/$C-rt.osm.pbf --overwrite
             osmium tags-filter work/$C.osm.pbf r/route=hiking,foot -o work/$C-hk.osm.pbf --overwrite
+            osmium tags-filter work/$C.osm.pbf r/route=bus,trolleybus -o work/$C-bw.osm.pbf --overwrite
             rm -f work/$C.osm.pbf
-            python3 outils/build_catalogue.py $C work/$C-cat.osm.pbf work/$C-rt.osm.pbf work/$C.poly out work/$C-hk.osm.pbf
-            rm -f work/$C-cat.osm.pbf work/$C-rt.osm.pbf work/$C-hk.osm.pbf
+            python3 outils/build_catalogue.py $C work/$C-cat.osm.pbf work/$C-rt.osm.pbf work/$C.poly out work/$C-hk.osm.pbf work/$C-bw.osm.pbf
+            rm -f work/$C-cat.osm.pbf work/$C-rt.osm.pbf work/$C-hk.osm.pbf work/$C-bw.osm.pbf
             echo "::endgroup::"
           done
           python3 outils/build_catalogue.py --manifest out
