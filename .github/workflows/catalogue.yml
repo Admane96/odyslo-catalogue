@@ -7,6 +7,12 @@ on:
   schedule:
     - cron: "23 2 1 * *"   # le 1er de chaque mois vers 3 h 23 (heure de Paris)
   workflow_dispatch:
+  # relancé tout seul dès que le programme du catalogue change (aucune action manuelle)
+  push:
+    branches: [main]
+    paths:
+      - "outils/build_catalogue.py"
+      - ".github/workflows/catalogue.yml"
 
 permissions:
   contents: read
@@ -49,11 +55,12 @@ jobs:
             curl -sSfL --retry 8 --retry-all-errors --retry-delay 60 -o work/$C.osm.pbf "https://download.geofabrik.de/europe/$C-latest.osm.pbf"
             curl -sSfL --retry 8 --retry-all-errors --retry-delay 60 -o work/$C.poly "https://download.geofabrik.de/europe/$C.poly"
             osmium tags-filter work/$C.osm.pbf \
-              nwr/amenity=restaurant,cafe,fast_food,ice_cream,toilets,drinking_water,fountain,theatre,arts_centre,library,place_of_worship,public_bookcase,pharmacy,atm,bank,shelter \
+              nwr/amenity=restaurant,cafe,fast_food,ice_cream,toilets,drinking_water,fountain,theatre,arts_centre,library,place_of_worship,public_bookcase,pharmacy,atm,bank,shelter,clock \
               nwr/shop=bakery,pastry,confectionery,convenience,supermarket,florist \
               nwr/tourism=museum,gallery,attraction,artwork,viewpoint,alpine_hut,wilderness_hut,picnic_site \
               nwr/historic \
-              nwr/leisure=park,garden,nature_reserve,playground,dog_park \
+              nwr/leisure=park,garden,nature_reserve,playground,dog_park,bandstand \
+              nwr/man_made=obelisk \
               n/natural=tree w/natural=tree_row \
               nwr/natural=wood,scrub,water,coastline,beach,peak,spring \
               nwr/landuse=forest,recreation_ground,cemetery,village_green \

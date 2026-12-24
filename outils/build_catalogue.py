@@ -76,6 +76,22 @@ def poi_of(t):
     if q and t.get("opening_hours"): q["oh"] = t["opening_hours"].strip()[:200]
     return q
 
+# Sésame (chasse au trésor) : lieux publics qui peuvent servir de trésor, rangés à part (« x ») pour ne rien changer aux autres fonctions
+SES_KIOSQUE = {"france": "Kiosque", "italy": "Chiosco", "spain": "Quiosco"}
+def ses_of(t, country):
+    if t.get("access") in ("private", "no") or t.get("foot") in ("private", "no"): return None
+    n = t.get("name"); a = t.get("amenity"); h = t.get("historic"); w = (t.get("wikipedia") or "")[:120]
+    if a == "fountain" and n: return ["fountain", n, w]
+    if h in ("monument", "memorial", "statue", "obelisk", "bust") and n: return [{"bust": "statue"}.get(h, h), n, w]
+    if t.get("tourism") == "artwork" and n:
+        at = t.get("artwork_type") or ""
+        if at in ("statue", "bust"): return ["statue", n, w]
+        if at == "sculpture": return ["sculpture", n, w]
+    if t.get("leisure") == "bandstand": return ["bandstand", n or SES_KIOSQUE.get(country, "Kiosque"), w]
+    if t.get("man_made") == "obelisk" and n: return ["obelisk", n, w]
+    if a == "clock" and n: return ["clock", n, w]
+    return None
+
 def is_stop(t): return t.get("highway") == "bus_stop" or "public_transport" in t or t.get("railway") in ("station", "halt", "tram_stop")
 def stop_modes(t):
     md = set()
@@ -106,7 +122,7 @@ from array import array
 class Out:
     def __init__(s): s.cells = {}; s.geoms = []   # géométries (verdure, eau) partagées entre les carrés qu'elles touchent
     def c(s, key):
-        if key not in s.cells: s.cells[key] = {"pois": {}, "stops": {}, "trees": array("i"), "green": [], "water": [], "hike": []}
+        if key not in s.cells: s.cells[key] = {"pois": {}, "stops": {}, "ses": {}, "trees": array("i"), "green": [], "water": [], "hike": []}
         return s.cells[key]
     def tree(s, la, lo):
         k = cell_of(la, lo); o = origin(k); s.c(k)["trees"].extend((int((la - o[0]) / CELL * N), int((lo - o[1]) / CELL * N)))
@@ -164,6 +180,9 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
     # 2) lieux, arrêts, arbres, verdure, eau
     def add_poi(kind, oid, la, lo, q):
         cell = O.c(cell_of(la, lo)); cell["pois"]["%s%d" % (kind, oid)] = [q["c"], q["k"], q["n"], round(la, 6), round(lo, 6), q.get("cu", ""), q.get("d", ""), q.get("oh", "")]
+    def add_ses(kind, oid, la, lo, t):
+        x = ses_of(t, country)
+        if x: O.c(cell_of(la, lo))["ses"]["%s%d" % (kind, oid)] = [x[0], x[1], round(la, 6), round(lo, 6), x[2]]
     class H(osmium.SimpleHandler):
         def node(self, n):
             t = dict(n.tags)
@@ -173,6 +192,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
             if t.get("natural") == "tree": O.tree(la, lo); return
             q = poi_of(t)
             if q: add_poi("n", n.id, la, lo, q)
+            add_ses("n", n.id, la, lo, t)
             if is_stop(t):
                 md = stop_modes(t) | stop_md.get(n.id, set())
                 if md: O.c(cell_of(la, lo))["stops"][n.id] = [t.get("name", ""), round(la, 6), round(lo, 6), sorted(md), sorted(stop_lines.get(n.id, ())), sorted(stop_ord.get(n.id, ()))]
@@ -183,6 +203,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
             if not pts: return
             q = poi_of(t)
             if q: add_poi("w", w.id, sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts), q)
+            add_ses("w", w.id, sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts), t)
             closed = len(pts) > 3 and pts[0] == pts[-1]
             if t.get("natural") == "tree_row":
                 prev = None
@@ -287,10 +308,11 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
         def L(lab):
             if lab not in li: li[lab] = len(lines); lines.append(lab.split("|"))
             return li[lab]
-        pois = dict(c["pois"]); stops = {str(i): s for i, s in c["stops"].items()}
+        pois = dict(c["pois"]); stops = {str(i): s for i, s in c["stops"].items()}; ses = dict(c["ses"])
         rast = O.raster(k)
         if old:
             for p in old["p"]: pois.setdefault(p[0], [p[1], p[2], p[3], o[0] + p[4] / SCALE, o[1] + p[5] / SCALE, p[6], p[7], p[8] if len(p) > 8 else ""])
+            for x in old.get("x", []): ses.setdefault(x[0], [x[1], x[2], o[0] + x[3] / SCALE, o[1] + x[4] / SCALE, x[5]])
             for s in old["s"]: stops.setdefault(s[0], [s[1], o[0] + s[2] / SCALE, o[1] + s[3] / SCALE, s[4], ["|".join(old["l"][x]) for x in s[5]], [("|".join(old["l"][x]), r_, k_) for x, r_, k_ in (s[6] if len(s) > 6 else [])]])
         for key, im in list(rast.items()):   # carré frontalier vu par deux pays : on superpose les deux trames
             pf = os.path.join(cdir, "%s-%s.png" % (k, key[1]))
@@ -307,6 +329,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
                "p": [[i, v[0], v[1], v[2]] + rel(v[3], v[4]) + [v[5], v[6]] + ([v[7]] if v[7] else []) for i, v in pois.items()],  # 9e valeur : horaires, seulement s'ils existent
                "s": [[i, s_[0]] + rel(s_[1], s_[2]) + [s_[3], [L(x) for x in s_[4]]] + ([[[L(x), r_, k_] for x, r_, k_ in s_[5]]] if s_[5] else []) for i, s_ in stops.items()], "l": lines}
         if bw: out["g"] = bw
+        if ses: out["x"] = [[i, v[0], v[1]] + rel(v[2], v[3]) + [v[4]] for i, v in ses.items()]  # Sésame : trésors possibles
         with gzip.open(f, "wt", encoding="utf-8", compresslevel=9) as fh: json.dump(out, fh, separators=(",", ":"), ensure_ascii=False)
         for key, im in rast.items(): im.save(os.path.join(cdir, "%s-%s.png" % (k, key[1])), optimize=True)
         n += 1
