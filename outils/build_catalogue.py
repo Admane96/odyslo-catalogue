@@ -78,6 +78,44 @@ def poi_of(t):
 
 # Sésame (chasse au trésor) : lieux publics qui peuvent servir de trésor, rangés à part (« x ») pour ne rien changer aux autres fonctions
 SES_KIOSQUE = {"france": "Kiosque", "italy": "Chiosco", "spain": "Quiosco"}
+# boîtes à livres sans nom : nom générique dans la langue du pays
+SES_LIVRES = {"france": "Boîte à livres", "italy": "Casetta dei libri", "spain": "Biblioteca libre", "germany": "Bücherschrank", "switzerland": "Book exchange",
+              "luxembourg": "Boîte à livres", "united-kingdom": "Book exchange", "austria": "Bücherschrank", "belgium": "Book exchange", "netherlands": "Minibieb",
+              "ireland-and-northern-ireland": "Book exchange", "portugal": "Biblioteca de rua", "denmark": "Bogbytte", "monaco": "Boîte à livres", "andorra": "Biblioteca lliure"}
+# ruelles et enclaves (villas, cités, cours…) : seulement si elles sont marquées ouvertes au public
+SES_ENCLAVE = re.compile(r"(?i)^(villa|cit[ée]|cour|impasse|hameau|passage|corte|cortile|vicolo|pasaje|callej[oó]n|p[aá]tio|beco|hof|gasse|g[aå]rd|steeg|hofje)\b|\b(mews|court|yard|close|hof|hofje|gang)$")
+def ses_oh(t): return (t.get("opening_hours") or "").strip()[:200]
+def ses_plus(t, country, n, w):
+    """Nouveaux trésors : panoramas, lieux de vie, pépites d'architecture, ruelles ouvertes, boîtes à livres."""
+    a = t.get("amenity"); tm = t.get("tourism"); mm = t.get("man_made"); oh = ses_oh(t)
+    # jamais d'ambassade ni de lieu diplomatique
+    if a == "embassy" or t.get("office") == "diplomatic" or "diplomatic" in t: return None
+    # panoramas et « bout du monde » (ouverts en permanence)
+    if tm == "viewpoint" and n: return ["viewpoint", n, w, ""]
+    if mm == "pier" and n: return ["pontoon" if t.get("floating") == "yes" else "pier", n, w, ""]
+    if (t.get("waterway") == "waterfall" or t.get("natural") == "waterfall") and n: return ["waterfall", n, w, ""]
+    if mm == "lighthouse" and n: return ["lighthouse", n, w, ""]
+    # interaction
+    if a == "public_bookcase": return ["bookcase", n or SES_LIVRES.get(country, "Book exchange"), w, ""]
+    # lieux de vie toujours accessibles
+    if t.get("place") == "square" and n and (t.get("heritage") or t.get("historic") or w): return ["square", n, w, ""]
+    if t.get("leisure") == "garden" and t.get("garden:type") == "botanical" and n: return ["botanical", n, w, oh]
+    # lieux de vie avec horaires : gardés seulement si leurs horaires sont connus (le site vérifie qu'ils sont ouverts pendant la chasse)
+    if n and oh:
+        if a == "marketplace": return ["market", n, w, oh]
+        if t.get("covered") == "yes" and t.get("highway") in ("footway", "pedestrian", "corridor", "service") and re.search(r"(?i)\b(passage|galerie|galleria|arcade|pasaje)\b", n): return ["passage", n, w, oh]
+        if tm == "gallery" or a == "arts_centre": return ["gallery", n, w, oh]
+        if a == "library": return ["library", n, w, oh]
+        if a == "theatre": return ["theatre", n, w, oh]
+        if t.get("building") == "cloister" or t.get("historic") == "cloister": return ["cloister", n, w, oh]
+    # ruelles, villas, cités, cours… : uniquement si elles sont marquées ouvertes au public
+    if n and t.get("highway") and (t.get("access") in ("yes", "permissive") or t.get("foot") in ("yes", "permissive", "designated")) and SES_ENCLAVE.search(n) and t.get("barrier") not in ("gate",):
+        return ["enclave", n, w, ""]
+    # pépites d'architecture : architecte connu, style marqué ou patrimoine classé ; pas les lieux très touristiques ni les lieux de culte ; la façade se voit depuis la rue
+    if n and t.get("building") and (t.get("architect") or t.get("building:architecture") or t.get("heritage")) and tm not in ("attraction", "museum") \
+       and a != "place_of_worship" and t.get("building") not in ("church", "cathedral", "chapel", "mosque", "synagogue", "temple", "castle", "train_station"):
+        return ["facade", n, w, ""]
+    return None
 def ses_of(t, country):
     if t.get("access") in ("private", "no") or t.get("foot") in ("private", "no"): return None
     n = t.get("name"); a = t.get("amenity"); h = t.get("historic"); w = (t.get("wikipedia") or "")[:120]
@@ -90,7 +128,7 @@ def ses_of(t, country):
     if t.get("leisure") == "bandstand": return ["bandstand", n or SES_KIOSQUE.get(country, "Kiosque"), w]
     if t.get("man_made") == "obelisk" and n: return ["obelisk", n, w]
     if a == "clock" and n: return ["clock", n, w]
-    return None
+    return ses_plus(t, country, n, w)
 
 def is_stop(t): return t.get("highway") == "bus_stop" or "public_transport" in t or t.get("railway") in ("station", "halt", "tram_stop")
 def stop_modes(t):
@@ -182,7 +220,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
         cell = O.c(cell_of(la, lo)); cell["pois"]["%s%d" % (kind, oid)] = [q["c"], q["k"], q["n"], round(la, 6), round(lo, 6), q.get("cu", ""), q.get("d", ""), q.get("oh", "")]
     def add_ses(kind, oid, la, lo, t):
         x = ses_of(t, country)
-        if x: O.c(cell_of(la, lo))["ses"]["%s%d" % (kind, oid)] = [x[0], x[1], round(la, 6), round(lo, 6), x[2]]
+        if x: O.c(cell_of(la, lo))["ses"]["%s%d" % (kind, oid)] = [x[0], x[1], round(la, 6), round(lo, 6), x[2]] + ([x[3]] if len(x) > 3 and x[3] else [])
     class H(osmium.SimpleHandler):
         def node(self, n):
             t = dict(n.tags)
@@ -329,7 +367,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
                "p": [[i, v[0], v[1], v[2]] + rel(v[3], v[4]) + [v[5], v[6]] + ([v[7]] if v[7] else []) for i, v in pois.items()],  # 9e valeur : horaires, seulement s'ils existent
                "s": [[i, s_[0]] + rel(s_[1], s_[2]) + [s_[3], [L(x) for x in s_[4]]] + ([[[L(x), r_, k_] for x, r_, k_ in s_[5]]] if s_[5] else []) for i, s_ in stops.items()], "l": lines}
         if bw: out["g"] = bw
-        if ses: out["x"] = [[i, v[0], v[1]] + rel(v[2], v[3]) + [v[4]] for i, v in ses.items()]  # Sésame : trésors possibles
+        if ses: out["x"] = [[i, v[0], v[1]] + rel(v[2], v[3]) + v[4:] for i, v in ses.items()]  # Sésame : trésors possibles (+ horaires si besoin)
         with gzip.open(f, "wt", encoding="utf-8", compresslevel=9) as fh: json.dump(out, fh, separators=(",", ":"), ensure_ascii=False)
         for key, im in rast.items(): im.save(os.path.join(cdir, "%s-%s.png" % (k, key[1])), optimize=True)
         n += 1

@@ -60,7 +60,10 @@ jobs:
               nwr/tourism=museum,gallery,attraction,artwork,viewpoint,alpine_hut,wilderness_hut,picnic_site \
               nwr/historic \
               nwr/leisure=park,garden,nature_reserve,playground,dog_park,bandstand \
-              nwr/man_made=obelisk \
+              nwr/man_made=obelisk,pier,lighthouse \
+              nwr/amenity=marketplace nwr/place=square nwr/natural=waterfall nwr/covered=yes \
+              nwr/architect nwr/building:architecture nwr/heritage nwr/building=cloister nwr/historic=cloister \
+              w/access=yes,permissive w/foot=yes,permissive \
               n/natural=tree w/natural=tree_row \
               nwr/natural=wood,scrub,water,coastline,beach,peak,spring \
               nwr/landuse=forest,recreation_ground,cemetery,village_green \
