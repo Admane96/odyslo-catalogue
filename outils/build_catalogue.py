@@ -111,6 +111,16 @@ def ses_plus(t, country, n, w):
     # ruelles, villas, cités, cours… : uniquement si elles sont marquées ouvertes au public
     if n and t.get("highway") and (t.get("access") in ("yes", "permissive") or t.get("foot") in ("yes", "permissive", "designated")) and SES_ENCLAVE.search(n) and t.get("barrier") not in ("gate",):
         return ["enclave", n, w, ""]
+    # adresses mythiques : commerces, artisans, cafés, restaurants, salles et hôtels uniques (fiche Wikipédia ou Wikidata, ou patrimoine),
+    # jamais une chaîne, un grand magasin ni une attraction touristique ; le trésor est la devanture, vue de la rue, à toute heure
+    myth = t.get("wikipedia") or t.get("wikidata") or t.get("heritage")
+    if n and myth and not t.get("brand") and not t.get("brand:wikidata") and tm != "attraction" and t.get("shop") != "department_store":
+        k = {"cafe": "mcafe", "restaurant": "mresto", "bar": "mbar", "pub": "mbar", "biergarten": "mbar", "ice_cream": "mglace", "cinema": "mcine", "theatre": "mtheatre",
+             "nightclub": "mcabaret", "music_venue": "msalle", "pharmacy": "mpharma"}.get(a)
+        if not k and tm == "hotel": k = "mhotel"
+        if not k and t.get("shop"): k = {"books": "mlib", "pastry": "mpat", "bakery": "mboul", "chocolate": "mchoc", "confectionery": "mchoc"}.get(t.get("shop"), "mbout")
+        if not k and t.get("craft"): k = "matel"
+        if k: return [k, n, w, ""]
     # pépites d'architecture : architecte connu, style marqué ou patrimoine classé ; pas les lieux très touristiques ni les lieux de culte ; la façade se voit depuis la rue
     if n and t.get("building") and (t.get("architect") or t.get("building:architecture") or t.get("heritage")) and tm not in ("attraction", "museum") \
        and a != "place_of_worship" and t.get("building") not in ("church", "cathedral", "chapel", "mosque", "synagogue", "temple", "castle", "train_station"):
