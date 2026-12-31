@@ -13,7 +13,6 @@ Résultat : resultats/<groupe>.json et une image de la carte pour chaque cas sus
 Lancement : python outils/controle_trajets.py <groupe>   (groupes : voir VILLES)
 """
 import json, os, random, sys, time
-from playwright.sync_api import sync_playwright
 
 URL = os.environ.get("ODYSLO_URL", "https://innovation-sway.amineadmane10.workers.dev/")
 PAR_VILLE = int(os.environ.get("LIGNES_PAR_VILLE", "10"))
@@ -42,7 +41,7 @@ VILLES = {
 # limites de ce qui est normal (en mètres), selon le transport
 TRAIT_MAX = {"bus": 700, "tram": 700, "metro": 5000, "train": 15000}
 
-JS_LIGNES = """async([la,lo])=>{pos=[la,lo];last=pos;TM={used:new Set()};document.body.classList.add('term');
+JS_LIGNES = """async([la,lo])=>{pos=[la,lo];TM={used:new Set()};document.body.classList.add('term');
   const L=await tmLignes();return L.map(l=>({rid:l.rid,md:l.md,ref:l.ref,dest:l.dest,board:l.board.n||''}))}"""
 
 JS_TRACE = """async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=rid).map(l=>l.rid));TM.cur=null;TM.open=false;
@@ -82,6 +81,7 @@ def choisir(L):
 
 
 def main(groupe):
+    from playwright.sync_api import sync_playwright
     random.seed(int(time.strftime("%Y%m")))
     os.makedirs("resultats/img", exist_ok=True)
     res = []
