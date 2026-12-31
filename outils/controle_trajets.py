@@ -50,13 +50,13 @@ JS_LIGNES = """async([la,lo])=>{pos=[la,lo];TM={used:new Set()};document.body.cl
 JS_BUS = r"""async([la,lo])=>{pos=[la,lo];startPt=null;BUS={};BUSD=null;const p=[la,lo];
   try{await busCharge(p,2700)}catch(e){return{err:String(e).slice(0,80)}}
   const L=(BUSD&&BUSD.L)||[],A=L.filter(l=>busActive(l,60));let dep=0;A.forEach(l=>l.s.forEach((q,i)=>{if(dist(p,[q.la,q.lo])<450&&i<l.s.length-3)dep++}));
-  let t=null;try{t=busTour(p,60,"archi",null)}catch(e){return{err:String(e).slice(0,80)}}
+  let t=null,tram=false;try{t=busTour(p,60,"archi",null);if(!t&&busCharge.length>=3){tram=true;await busCharge(p,2700,true);t=busTour(p,60,"archi",null)}}catch(e){return{err:String(e).slice(0,80)}} // comme l'appli : trams ajoutés si trop peu de bus
   const P0=(BUSD&&BUSD.P)||[],pres=P0.filter(q=>q.c=="stop"&&dist(p,[q.la,q.lo])<450),
     ob=pres.filter(q=>q.od&&q.od.some(([l])=>/^bus\|/.test(l))),lb=pres.filter(q=>(q.ln||[]).some(l=>/^bus\|/.test(l))),
     rids=new Set();ob.forEach(q=>q.od.forEach(([l,r])=>{if(/^bus\|/.test(l))rids.add(r)}));
   const dans=L.filter(l=>rids.has(l.rid)),lon=dans.map(l=>l.s.length).slice(0,8),
     ex=ob.slice(0,2).map(q=>({n:q.n,od:q.od.slice(0,3)}));
-  return{lignes:L.length,actives:A.length,departs:dep,tour:!!t,bus:t?t.legs.map(g=>g.l.ref):null,
+  return{lignes:L.length,actives:A.length,departs:dep,tour:!!t,bus:t?t.legs.map(g=>(g.l.md=="tram"?"tram ":"")+g.l.ref):null,avec_tram:tram,
     arrets_450m:pres.length,avec_ordre_bus:ob.length,avec_ligne_bus:lb.length,trajets_ici:rids.size,trajets_ici_charges:dans.length,arrets_par_trajet:lon,ex}}"""
 
 # points en plus pour le tour en bus (quartiers testés sur le terrain)
