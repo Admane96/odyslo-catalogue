@@ -46,6 +46,16 @@ JS_LIGNES = """async([la,lo])=>{pos=[la,lo];TM={used:new Set()};document.body.cl
   let ph=0;try{ph=(await fetch("https://photon.komoot.io/api/?limit=1&q=gare&lat="+la.toFixed(2)+"&lon="+lo.toFixed(2))).status}catch(e){ph=String(e).slice(0,40)}
   const L=await tmLignes();window.__ph=ph;return L.map(l=>({rid:l.rid,md:l.md,ref:l.ref,dest:l.dest,board:l.board.n||''}))}"""
 
+# Tour en bus : l'appli trouve-t-elle un tour d'1 h au départ du centre-ville (et des points ajoutés) ?
+JS_BUS = """async([la,lo])=>{pos=[la,lo];startPt=null;BUS={};BUSD=null;const p=[la,lo];
+  try{await busCharge(p,2700)}catch(e){return{err:String(e).slice(0,80)}}
+  const L=(BUSD&&BUSD.L)||[],A=L.filter(l=>busActive(l,60));let dep=0;A.forEach(l=>l.s.forEach((q,i)=>{if(dist(p,[q.la,q.lo])<450&&i<l.s.length-3)dep++}));
+  let t=null;try{t=busTour(p,60,"archi",null)}catch(e){return{err:String(e).slice(0,80)}}
+  return{lignes:L.length,actives:A.length,departs:dep,tour:!!t,bus:t?t.legs.map(g=>g.l.ref):null}}"""
+
+# points en plus pour le tour en bus (quartiers testés sur le terrain)
+POINTS_BUS = {"centre": [("Pays-Bas", "Rotterdam Noord", 51.9290, 4.4790)]}
+
 JS_TRACE = r"""async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=rid).map(l=>l.rid));TM.cur=null;TM.open=false;
   try{await tmTire()}catch(e){return{err:String(e)}}
   const t0=Date.now();while(Date.now()-t0<45000){const c=TM.cur;if(c&&(c.det===false||c.G))break;await new Promise(r=>setTimeout(r,250))}
@@ -101,7 +111,8 @@ def main(groupe):
         b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
         for pays, ville, la, lo in VILLES[groupe]:
             ctx = b.new_context(viewport={"width": 1000, "height": 760}, service_workers="block",
-                                geolocation={"latitude": la, "longitude": lo, "accuracy": 10}, permissions=["geolocation"])
+                                geolocation={"latitude": la, "longitude": lo, "accuracy": 10}, permissions=["geolocation"],
+                                timezone_id="America/Chicago" if groupe == "etats-unis" else "Europe/Paris")
             # visiteur sans compte (comme quelqu'un qui découvre l'appli) : l'écran d'accueil ne cache pas la carte
             ctx.add_init_script("localStorage.setItem('odyslo-invite','1');localStorage.setItem('sway-mode',JSON.stringify('b'))")
             pg = ctx.new_page(); pg.set_default_timeout(120000)
@@ -116,6 +127,12 @@ def main(groupe):
                 L = pg.evaluate(JS_LIGNES, [la, lo])
             except Exception as e:
                 print(f"{ville} : appli pas chargée ({e})", flush=True); res.append({"pays": pays, "ville": ville, "erreur": str(e)[:200]}); ctx.close(); continue
+            for pv, vb, bla, blo in [(pays, ville, la, lo)] + [x for x in POINTS_BUS.get(groupe, []) if x[1].startswith(ville)]:
+                try: rb = pg.evaluate(JS_BUS, [bla, blo])
+                except Exception as e: rb = {"err": str(e)[:150]}
+                res.append({"pays": pv, "ville": vb, "tour_bus": rb})
+                print(f"  tour en bus {vb} : {rb}", flush=True)
+            pg.evaluate("([la,lo])=>{pos=[la,lo]}", [la, lo])
             print(f"{ville} : {len(L)} lignes autour du centre (recherche d'adresses : {pg.evaluate('window.__ph')})", flush=True)
             for l in choisir(L):
                 try: r = pg.evaluate(JS_TRACE, l["rid"])
@@ -152,6 +169,12 @@ def rapport():
     for k, n in NOMS.items():
         c = sum(1 for r in T if k in r["flags"])
         if c: L.append(f"| {n} | {c} |")
+    B = [r for r in R if "tour_bus" in r]
+    if B:
+        ko = [r for r in B if not r["tour_bus"].get("tour")]
+        L += ["", f"## Tour en bus : {len(B)-len(ko)} villes sur {len(B)} ont un tour d'1 h", ""]
+        for r in ko:
+            b = r["tour_bus"]; L.append(f"- {r['ville']} : pas de tour ({b.get('lignes','?')} lignes de bus chargées, {b.get('actives','?')} en service, {b.get('departs','?')} départs à moins de 450 m)" + (f" — erreur {b['err']}" if b.get('err') else ""))
     L += ["", "## Par pays", "", "| Pays | Testées | Suspectes |", "|---|---|---|"]
     for pays in sorted({r["pays"] for r in T}):
         P = [r for r in T if r["pays"] == pays]; L.append(f"| {pays} | {len(P)} | {sum(1 for r in P if r['flags'])} |")
