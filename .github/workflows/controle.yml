@@ -1,0 +1,67 @@
+# Contrôle automatique des trajets en transport (Balade au terminus) dans toutes les grandes villes du catalogue.
+# Il tourne le 3 de chaque mois (après la mise à jour des catalogues du 1er) et peut être relancé à la main
+# (onglet Actions › Contrôle des trajets › Run workflow). Le rapport et les images sont rangés dans la branche « controle-resultats ».
+name: Contrôle des trajets
+
+on:
+  schedule:
+    - cron: "37 6 3 * *"   # le 3 de chaque mois vers 7 h 37 (heure de Paris)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: controle
+  cancel-in-progress: false
+
+jobs:
+  villes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        groupe: [fr-it-es, centre, ouest-europe, etats-unis]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Préparer le navigateur
+        run: |
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+      - name: Contrôler les trajets
+        run: python outils/controle_trajets.py ${{ matrix.groupe }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resultats-${{ matrix.groupe }}
+          path: resultats/
+          retention-days: 7
+
+  rapport:
+    needs: villes
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: resultats-*
+          path: resultats
+          merge-multiple: true
+      - name: Écrire le rapport
+        run: |
+          python outils/controle_trajets.py rapport
+          cat resultats/RAPPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Ranger le rapport dans la branche controle-resultats
+        run: |
+          mkdir /tmp/r && cp -r resultats/. /tmp/r/
+          git config user.name "Contrôle Odyslo"; git config user.email "controle@odyslo.invalid"
+          git checkout --orphan controle-resultats
+          git rm -rfq . ; git clean -fdq
+          cp -r /tmp/r/. .
+          git add -A && git commit -qm "Contrôle des trajets du $(date +%d/%m/%Y)"
+          git push -f origin controle-resultats
