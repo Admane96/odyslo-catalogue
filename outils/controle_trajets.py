@@ -120,7 +120,8 @@ def main(groupe):
             for l in choisir(L):
                 try: r = pg.evaluate(JS_TRACE, l["rid"])
                 except Exception as e: r = {"err": str(e)[:200]}
-                if r.get("autre"): continue
+                if r.get("autre"):  # l'appli a écarté cette ligne (terminus introuvable ou trop proche) et en a proposé une autre
+                    res.append({"pays": pays, "ville": ville, "transport": l["md"], "ligne": l["ref"], "dest": l["dest"], "ecartee": 1}); continue
                 e = {"pays": pays, "ville": ville, "transport": l["md"], "ligne": l["ref"], **r}
                 e.setdefault("dest", l["dest"])
                 if r.get("flags"):
@@ -145,6 +146,7 @@ def rapport():
     ok = [r for r in T if not r["flags"]]
     L = [f"# Contrôle des trajets en transport — {time.strftime('%d/%m/%Y')}", "",
          f"**{len(T)} lignes testées** : {len(ok)} correctes, {len(T)-len(ok)} suspectes."
+         + f" ({sum(1 for r in R if r.get('ecartee'))} lignes écartées par l'appli : terminus introuvable ou trop proche.)"
          + (f" ({sum(1 for r in R if 'err' in r or 'erreur' in r)} erreurs du contrôle lui-même.)" if any('err' in r or 'erreur' in r for r in R) else ""), "",
          "| Problème | Nombre |", "|---|---|"]
     for k, n in NOMS.items():
