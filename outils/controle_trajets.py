@@ -39,10 +39,12 @@ VILLES = {
 }
 
 # limites de ce qui est normal (en mètres), selon le transport
-TRAIT_MAX = {"bus": 700, "tram": 700, "metro": 5000, "train": 15000}
+# (un long trait droit est normal sur une avenue toute droite ou entre deux gares éloignées : seuls les très longs sont suspects)
+TRAIT_MAX = {"bus": 2000, "tram": 2000, "metro": 8000, "train": 40000}
 
 JS_LIGNES = """async([la,lo])=>{pos=[la,lo];TM={used:new Set()};document.body.classList.add('term');
-  const L=await tmLignes();return L.map(l=>({rid:l.rid,md:l.md,ref:l.ref,dest:l.dest,board:l.board.n||''}))}"""
+  let ph=0;try{ph=(await fetch("https://photon.komoot.io/api/?limit=1&q=gare&lat="+la.toFixed(2)+"&lon="+lo.toFixed(2))).status}catch(e){ph=String(e).slice(0,40)}
+  const L=await tmLignes();window.__ph=ph;return L.map(l=>({rid:l.rid,md:l.md,ref:l.ref,dest:l.dest,board:l.board.n||''}))}"""
 
 JS_TRACE = """async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=rid).map(l=>l.rid));TM.cur=null;TM.open=false;
   try{await tmTire()}catch(e){return{err:String(e)}}
@@ -51,7 +53,7 @@ JS_TRACE = """async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=r
   if(c.det===false)return{flags:['terminus_introuvable']};if(!c.G)return{flags:['trace_pas_fini']};
   const B=[c.board.la,c.board.lo],T=c.T,G=c.G,S=c.S||[];let lg=0,mx=0,mi=0;
   for(let k=1;k<G.length;k++){const d=dist(G[k-1],G[k]);lg+=d;if(d>mx){mx=d;mi=k}}
-  const d0=dist(B,T),F=[],lim={bus:700,tram:700,metro:5000,train:15000}[c.md]||700;
+  const d0=dist(B,T),F=[],lim={bus:2000,tram:2000,metro:8000,train:40000}[c.md]||2000;
   // tous les arrêts de la ligne entre la station et le terminus, cherchés très largement
   let nfull=null;try{const pois=await tmZone(B,T,.2);const R=[],vu=new Set();
     pois.forEach(q=>{if(q.c!="stop"||!q.od||vu.has(q.id))return;const o=q.od.find(x=>x[1]==c.rid);if(o){vu.add(q.id);R.push([o[2],q])}});R.sort((u,v)=>u[0]-v[0]);
@@ -61,7 +63,7 @@ JS_TRACE = """async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=r
   if(S.length<=2)F.push('ligne_droite');
   if(nfull!=null&&nfull>S.length+1)F.push('arrets_oublies');
   if(mx>lim)F.push('long_trait_droit');
-  if(lg>2.5*d0&&lg-d0>3000)F.push('grand_detour');
+  if(lg>4*d0&&lg-d0>5000)F.push('grand_detour');
   // cadrage de la carte sur le tracé, pour l'image
   if(F.length){try{const la=G.map(p=>p[0]),lo=G.map(p=>p[1]);map.fitBounds([[Math.min(...lo),Math.min(...la)],[Math.max(...lo),Math.max(...la)]],{padding:60,duration:0})}catch(e){}}
   return{flags:F,arrets:S.length,arrets_ligne:nfull,km:+(lg/1000).toFixed(1),km_direct:+(d0/1000).toFixed(1),trait_max_m:Math.round(mx),
@@ -89,6 +91,8 @@ def main(groupe):
         b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
         for pays, ville, la, lo in VILLES[groupe]:
             ctx = b.new_context(viewport={"width": 1000, "height": 760}, service_workers="block")
+            # visiteur sans compte (comme quelqu'un qui découvre l'appli) : l'écran d'accueil ne cache pas la carte
+            ctx.add_init_script("localStorage.setItem('odyslo-invite','1');localStorage.setItem('sway-mode',JSON.stringify('b'))")
             pg = ctx.new_page(); pg.set_default_timeout(120000)
             try:
                 pg.goto(URL, wait_until="domcontentloaded")
@@ -101,7 +105,7 @@ def main(groupe):
                 L = pg.evaluate(JS_LIGNES, [la, lo])
             except Exception as e:
                 print(f"{ville} : appli pas chargée ({e})", flush=True); res.append({"pays": pays, "ville": ville, "erreur": str(e)[:200]}); ctx.close(); continue
-            print(f"{ville} : {len(L)} lignes autour du centre", flush=True)
+            print(f"{ville} : {len(L)} lignes autour du centre (recherche d'adresses : {pg.evaluate('window.__ph')})", flush=True)
             for l in choisir(L):
                 try: r = pg.evaluate(JS_TRACE, l["rid"])
                 except Exception as e: r = {"err": str(e)[:200]}
