@@ -1,0 +1,1946 @@
+[
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "tour_bus": {
+   "lignes": 438,
+   "actives": 322,
+   "departs": 70,
+   "tour": true,
+   "bus": [
+    "26",
+    "13",
+    "23"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 79,
+   "avec_ordre_bus": 39,
+   "avec_ligne_bus": 39,
+   "trajets_ici": 82,
+   "trajets_ici_charges": 82,
+   "arrets_par_trajet": [
+    24,
+    21,
+    30,
+    33,
+    36,
+    34,
+    37,
+    26
+   ],
+   "ex": [
+    {
+     "n": "Leicester Square Station",
+     "od": [
+      [
+       "bus|24|#dc241f|London Buses|London Buses route 24 → Hampstead Heath",
+       3523630,
+       31
+      ],
+      [
+       "bus|29|#dc241f|London Buses|London Buses route 29 → Wood Green",
+       3999999,
+       3
+      ]
+     ]
+    },
+    {
+     "n": "Bedford Street",
+     "od": [
+      [
+       "bus|26|#dc241f|London Buses|London Buses route 26 → Victoria",
+       8211337,
+       66
+      ],
+      [
+       "bus|91|#dc241f|London Buses|London Buses route 91 → Trafalgar Square",
+       961074,
+       74
+      ],
+      [
+       "bus|N26|#dc241f|London Buses|London Buses route N26 → Victoria",
+       7527412,
+       159
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "metro",
+  "ligne": "Northern",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 13.8,
+  "km_direct": 12.4,
+  "trait_max_m": 2405,
+  "trait": null,
+  "dest": "Mill Hill East",
+  "board": "Charing Cross"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "train",
+  "ligne": "Sevenoaks ",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 34.5,
+  "km_direct": 33.2,
+  "trait_max_m": 6578,
+  "trait": null,
+  "dest": "Sevenoaks",
+  "board": "London Charing Cross"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "bus",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 6.7,
+  "km_direct": 5.8,
+  "trait_max_m": 821,
+  "trait": null,
+  "dest": "Hampstead Heath",
+  "board": "Lancaster Place"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "metro",
+  "ligne": "Bakerloo",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 20,
+  "km_direct": 17.1,
+  "trait_max_m": 1680,
+  "trait": null,
+  "dest": "Harrow & Wealdstone",
+  "board": "Charing Cross"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "train",
+  "ligne": "Dartford =",
+  "dest": "London Charing Cross via Woolwich Arsenal",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "bus",
+  "ligne": "N343",
+  "dest": "London Buses route N343",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "metro",
+  "ligne": "Northern",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 16.3,
+  "km_direct": 15.5,
+  "trait_max_m": 2093,
+  "trait": null,
+  "dest": "Edgware",
+  "board": "Charing Cross"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "train",
+  "ligne": "Southeaste",
+  "dest": "Dover",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "bus",
+  "ligne": "N19",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 28,
+  "arrets_ligne": 28,
+  "km": 7.9,
+  "km_direct": 6.3,
+  "trait_max_m": 670,
+  "trait": null,
+  "dest": "Finsbury Park Station",
+  "board": "Trocadero / Haymarket"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Londres",
+  "transport": "metro",
+  "ligne": "Bakerloo",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 2.4,
+  "km_direct": 2.3,
+  "trait_max_m": 737,
+  "trait": null,
+  "dest": "Elephant & Castle",
+  "board": "Charing Cross"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "tour_bus": {
+   "lignes": 202,
+   "actives": 202,
+   "departs": 118,
+   "tour": true,
+   "bus": [
+    "2",
+    "15",
+    "V2"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 55,
+   "avec_ordre_bus": 34,
+   "avec_ligne_bus": 34,
+   "trajets_ici": 91,
+   "trajets_ici_charges": 92,
+   "arrets_par_trajet": [
+    34,
+    28,
+    35,
+    28,
+    27,
+    27,
+    28,
+    23
+   ],
+   "ex": [
+    {
+     "n": "Manchester City Centre, Church Street / The Unicorn (Stop CA)",
+     "od": [
+      [
+       "bus|112||Bee Network|Bus 112 Middleton -> Manchester Piccadilly",
+       17016447,
+       40
+      ],
+      [
+       "bus|117||TfGM|TfGM Route 117 → Manchester",
+       17016625,
+       39
+      ],
+      [
+       "bus|118||TfGM|TfGM Route 118 → Manchester",
+       17282136,
+       38
+      ]
+     ]
+    },
+    {
+     "n": "Manchester City Centre, Church Street / The Unicorn (Stop CB)",
+     "od": [
+      [
+       "bus|112||Bee Network|Bus 112 Manchester Piccadilly→ Middleton",
+       16630414,
+       1
+      ],
+      [
+       "bus|114||TfGM|TfGM Route 114 → Alkrington",
+       16611405,
+       1
+      ],
+      [
+       "bus|117||TfGM|TfGM Route 117 → Greengate",
+       17097681,
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "train",
+  "ligne": "NT",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 58,
+  "km_direct": 53.3,
+  "trait_max_m": 9245,
+  "trait": null,
+  "dest": "Southport",
+  "board": "Manchester Victoria"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "tram",
+  "ligne": "Ashton-und",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 8.6,
+  "km_direct": 6.1,
+  "trait_max_m": 1260,
+  "trait": null,
+  "dest": "Eccles via MediaCityUK",
+  "board": "St Peter's Square"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "bus",
+  "ligne": "197",
+  "dest": "Manchester",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "train",
+  "ligne": "VT E",
+  "dest": "London Euston (via Crewe)",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "tram",
+  "ligne": "Bury - Man",
+  "dest": "Piccadilly",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "bus",
+  "ligne": "119",
+  "dest": "Manchester",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "train",
+  "ligne": "TP N",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 49.7,
+  "km_direct": 49.5,
+  "trait_max_m": 24874,
+  "trait": null,
+  "dest": "Liverpool Lime Street",
+  "board": "Manchester Victoria"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "tram",
+  "ligne": "Manchester",
+  "dest": "Manchester Airport via Shudehill",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "bus",
+  "ligne": "163",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 78,
+  "arrets_ligne": 78,
+  "km": 22.6,
+  "km_direct": 12.6,
+  "trait_max_m": 1345,
+  "trait": null,
+  "dest": "Bury",
+  "board": "Manchester City Centre, Church Street / The Unicorn (Stop CB)"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Manchester",
+  "transport": "train",
+  "ligne": "TP NW",
+  "dest": "Edinburgh Waverley",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "tour_bus": {
+   "lignes": 204,
+   "actives": 165,
+   "departs": 162,
+   "tour": true,
+   "bus": [
+    "124",
+    "15",
+    "5"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 91,
+   "avec_ordre_bus": 42,
+   "avec_ligne_bus": 42,
+   "trajets_ici": 141,
+   "trajets_ici_charges": 140,
+   "arrets_par_trajet": [
+    58,
+    53,
+    58,
+    47,
+    52,
+    52,
+    24,
+    6
+   ],
+   "ex": [
+    {
+     "n": "South Bridge",
+     "od": [
+      [
+       "bus|29||Lothian Buses|Bus 29: Gorebridge => Silverknowes",
+       12563793,
+       52
+      ],
+      [
+       "bus|30||Lothian Buses|Bus 30: Queen Margaret Univeristy => Clovenstone",
+       16311921,
+       34
+      ],
+      [
+       "bus|31|#7B6A58|Lothian Buses|Bus 31: Bonnyrigg => East Craigs",
+       7797066,
+       39
+      ]
+     ]
+    },
+    {
+     "n": "Waverley Bridge",
+     "od": [
+      [
+       "bus|100||Lothian Buses|Bus 100: City Centre => Edinburgh Airport",
+       104704,
+       0
+      ],
+      [
+       "bus|100||Lothian Buses|Bus 100: Edinburgh Airport => City Centre",
+       7261901,
+       13
+      ],
+      [
+       "bus|AIRX||Bright Bus|Bus AIRX: City Centre => Edinburgh Airport",
+       17785859,
+       0
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "train",
+  "ligne": "ScotRail: ",
+  "dest": "Dunbar",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "tram",
+  "ligne": "Edinburgh ",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 5.2,
+  "km_direct": 2.8,
+  "trait_max_m": 133,
+  "trait": null,
+  "dest": "Newhaven",
+  "board": "St Andrew Square"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "bus",
+  "ligne": "30",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 28,
+  "arrets_ligne": 28,
+  "km": 11.2,
+  "km_direct": 7.2,
+  "trait_max_m": 311,
+  "trait": null,
+  "dest": "Clovenstone",
+  "board": "South Bridge"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "train",
+  "ligne": "ScotRail: ",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 59.8,
+  "km_direct": 54.8,
+  "trait_max_m": 44585,
+  "trait": [
+   [
+    55.92767,
+    -3.30687
+   ],
+   [
+    56.12001,
+    -3.93507
+   ]
+  ],
+  "dest": "Dunblane",
+  "board": "Edinburgh Waverley",
+  "image": "ouest-europe-026.jpg"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "tram",
+  "ligne": "Edinburgh ",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 6,
+   "points": 96,
+   "pres_A": 146,
+   "pres_B": 127
+  },
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 11.2,
+  "km_direct": 10.5,
+  "trait_max_m": 2034,
+  "trait": [
+   [
+    55.93217,
+    -3.27602
+   ],
+   [
+    55.92736,
+    -3.30749
+   ]
+  ],
+  "dest": "Edinburgh Airport",
+  "board": "St Andrew Square",
+  "image": "ouest-europe-027.jpg"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "bus",
+  "ligne": "AIRX",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 13.9,
+  "km_direct": 10.7,
+  "trait_max_m": 970,
+  "trait": null,
+  "dest": "Edinburgh Airport",
+  "board": "Waverley Bridge"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "train",
+  "ligne": "ScotRail: ",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 67.3,
+  "km_direct": 67.3,
+  "trait_max_m": 65470,
+  "trait": [
+   [
+    55.94518,
+    -3.21888
+   ],
+   [
+    55.8596,
+    -4.25783
+   ]
+  ],
+  "dest": "Glasgow Central via Carstairs",
+  "board": "Edinburgh Waverley",
+  "image": "ouest-europe-029.jpg"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "bus",
+  "ligne": "47",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 54,
+  "arrets_ligne": 54,
+  "km": 17.6,
+  "km_direct": 12.1,
+  "trait_max_m": 894,
+  "trait": null,
+  "dest": "Penicuik Ladywood",
+  "board": "Potterrow"
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "train",
+  "ligne": "CS L",
+  "dest": "London Euston",
+  "ecartee": 1
+ },
+ {
+  "pays": "Royaume-Uni",
+  "ville": "Édimbourg",
+  "transport": "bus",
+  "ligne": "47B",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 39,
+  "arrets_ligne": 39,
+  "km": 11.9,
+  "km_direct": 7.5,
+  "trait_max_m": 474,
+  "trait": null,
+  "dest": "Cammo",
+  "board": "Bristo Square"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "tour_bus": {
+   "lignes": 228,
+   "actives": 222,
+   "departs": 152,
+   "tour": true,
+   "bus": [
+    "F3",
+    "F1",
+    "109X"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 154,
+   "avec_ordre_bus": 76,
+   "avec_ligne_bus": 76,
+   "trajets_ici": 188,
+   "trajets_ici_charges": 157,
+   "arrets_par_trajet": [
+    22,
+    22,
+    28,
+    28,
+    26,
+    26,
+    40,
+    43
+   ],
+   "ex": [
+    {
+     "n": "Westmoreland Street",
+     "od": [
+      [
+       "bus|23|#6c30a1|Transport for Ireland|Bus 23: Merrion Square → Charlestown",
+       20406312,
+       5
+      ],
+      [
+       "bus|24|#6c30a1|Transport for Ireland|Bus 24: Merrion Square → Dublin Airport",
+       9487398,
+       5
+      ]
+     ]
+    },
+    {
+     "n": "O'Connell Street, O'Connell Bridge",
+     "od": [
+      [
+       "bus|19|#6c30a1|Transport for Ireland|Bus 19: Dublin Airport → Merrion Square",
+       18627131,
+       67
+      ],
+      [
+       "bus|19|#6c30a1|Transport for Ireland|Bus 19: Saint Pappin's Road → Merrion Square",
+       18633165,
+       41
+      ],
+      [
+       "bus|4||Transport for Ireland|Bus 4: Heuston Station → Monkstown Avenue",
+       2709367,
+       5
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "train",
+  "ligne": "Western Co",
+  "dest": "Longford",
+  "ecartee": 1
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "tram",
+  "ligne": "Luas Red L",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 16.7,
+  "km_direct": 10.3,
+  "trait_max_m": 1485,
+  "trait": null,
+  "dest": "Tallaght",
+  "board": "Abbey Street"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "bus",
+  "ligne": "X32",
+  "dest": "Letterkenny",
+  "ecartee": 1
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "train",
+  "ligne": "DART",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 28.7,
+  "km_direct": 25.9,
+  "trait_max_m": 7165,
+  "trait": null,
+  "dest": "Greystones",
+  "board": "Tara Street"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "tram",
+  "ligne": "Luas Red L",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 23,
+  "arrets_ligne": 23,
+  "km": 20.3,
+  "km_direct": 13.9,
+  "trait_max_m": 1487,
+  "trait": null,
+  "dest": "Saggart",
+  "board": "Abbey Street"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "bus",
+  "ligne": "37",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 44,
+  "arrets_ligne": 44,
+  "km": 14.7,
+  "km_direct": 9.8,
+  "trait_max_m": 250,
+  "trait": null,
+  "dest": "Blanchardstown Centre",
+  "board": "Wood Quay"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "train",
+  "ligne": "South West",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 44.8,
+  "km_direct": 40.8,
+  "trait_max_m": 12393,
+  "trait": null,
+  "dest": "Newbridge",
+  "board": "Tara Street"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "tram",
+  "ligne": "Luas Red L",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 2.6,
+  "km_direct": 1.9,
+  "trait_max_m": 141,
+  "trait": null,
+  "dest": "The Point",
+  "board": "Abbey Street"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "bus",
+  "ligne": "C4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 1.9,
+  "km_direct": 1.7,
+  "trait_max_m": 397,
+  "trait": null,
+  "dest": "Ringsend Road",
+  "board": "Bachelors Walk"
+ },
+ {
+  "pays": "Irlande",
+  "ville": "Dublin",
+  "transport": "train",
+  "ligne": "DART",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 8.3,
+  "km_direct": 8.2,
+  "trait_max_m": 1864,
+  "trait": null,
+  "dest": "Howth",
+  "board": "Tara Street"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "tour_bus": {
+   "lignes": 773,
+   "actives": 773,
+   "departs": 53,
+   "tour": true,
+   "bus": [
+    "760N",
+    "206",
+    "734"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 60,
+   "avec_ordre_bus": 52,
+   "avec_ligne_bus": 52,
+   "trajets_ici": 25,
+   "trajets_ici_charges": 26,
+   "arrets_par_trajet": [
+    32,
+    18,
+    18,
+    19,
+    31,
+    32,
+    10,
+    5
+   ],
+   "ex": [
+    {
+     "n": "Hospital de Santo António dos Capuchos",
+     "od": [
+      [
+       "bus|723|#FF0077|Carris|Bus 723: Algés → Desterro",
+       8748967,
+       65
+      ],
+      [
+       "bus|730|#FF7E00|Carris|Bus 730: Praça José Fontana → Picheleira (Quinta do Lavrado)",
+       9623054,
+       8
+      ]
+     ]
+    },
+    {
+     "n": "Faculdade de Medicina",
+     "od": [
+      [
+       "bus|19B|#FFD214|Carris|Bus 19B: Campo dos Mártires da Pátria → Campo dos Mártires da Pátria",
+       13109135,
+       34
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "metro",
+  "ligne": "Verde",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 5.8,
+  "km_direct": 4.9,
+  "trait_max_m": 1424,
+  "trait": null,
+  "dest": "Telheiras",
+  "board": "Intendente"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "tram",
+  "ligne": "28E",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 35,
+  "arrets_ligne": 35,
+  "km": 6.5,
+  "km_direct": 3.1,
+  "trait_max_m": 344,
+  "trait": null,
+  "dest": "Campo de Ourique (Prazeres)",
+  "board": "Igreja dos Anjos"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "bus",
+  "ligne": "723",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 34,
+  "arrets_ligne": 34,
+  "km": 13.7,
+  "km_direct": 8.1,
+  "trait_max_m": 1867,
+  "trait": null,
+  "dest": "Algés",
+  "board": "Campo dos Mártires da Pátria"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "metro",
+  "ligne": "Azul",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 2.9,
+  "km_direct": 2,
+  "trait_max_m": 1269,
+  "trait": null,
+  "dest": "Santa Apolónia",
+  "board": "Avenida"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "bus",
+  "ligne": "730",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 4.9,
+  "km_direct": 2,
+  "trait_max_m": 346,
+  "trait": null,
+  "dest": "Picheleira (Quinta do Lavrado)",
+  "board": "Campo dos Mártires da Pátria"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "metro",
+  "ligne": "Verde",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 2.2,
+  "km_direct": 2.1,
+  "trait_max_m": 741,
+  "trait": null,
+  "dest": "Cais do Sodré",
+  "board": "Intendente"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "bus",
+  "ligne": "730",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 1.6,
+  "km_direct": 1,
+  "trait_max_m": 124,
+  "trait": null,
+  "dest": "Praça José Fontana",
+  "board": "Campo dos Mártires da Pátria"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "metro",
+  "ligne": "Azul",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 9.7,
+  "km_direct": 7.8,
+  "trait_max_m": 1213,
+  "trait": null,
+  "dest": "Reboleira",
+  "board": "Avenida"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "bus",
+  "ligne": "207",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 39,
+  "arrets_ligne": 39,
+  "km": 14,
+  "km_direct": 8.7,
+  "trait_max_m": 814,
+  "trait": null,
+  "dest": "Fetais",
+  "board": "Avenida da Liberdade"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Lisbonne",
+  "transport": "bus",
+  "ligne": "774",
+  "flags": [
+   "grand_detour"
+  ],
+  "diag_trait": null,
+  "arrets": 36,
+  "arrets_ligne": 36,
+  "km": 9.4,
+  "km_direct": 1.4,
+  "trait_max_m": 344,
+  "trait": null,
+  "dest": "Praça da Figueira",
+  "board": "Gomes Freire",
+  "image": "ouest-europe-054.jpg"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "tour_bus": {
+   "lignes": 336,
+   "actives": 336,
+   "departs": 87,
+   "tour": true,
+   "bus": [
+    "302",
+    "5M",
+    "501"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 46,
+   "avec_ordre_bus": 31,
+   "avec_ligne_bus": 31,
+   "trajets_ici": 54,
+   "trajets_ici_charges": 55,
+   "arrets_par_trajet": [
+    34,
+    35,
+    30,
+    31,
+    20,
+    21,
+    28,
+    29
+   ],
+   "ex": [
+    {
+     "n": "Casa da Música (Metro)",
+     "od": [
+      [
+       "bus|403|#187EC2|Sociedade de Transportes Colectivos do Porto|403: Campanhã ⇒ Boavista (Casa da Música)",
+       13640456,
+       26
+      ],
+      [
+       "bus|504|#FCD116|Sociedade de Transportes Colectivos do Porto|504: Norteshopping ⇒ Boavista",
+       10554906,
+       33
+      ],
+      [
+       "bus|508|#FCD116|Sociedade de Transportes Colectivos do Porto|508: Cabo do Mundo ⇒ Boavista (via MARShopping)",
+       6447503,
+       59
+      ]
+     ]
+    },
+    {
+     "n": "Boavista Casa da Música",
+     "od": [
+      [
+       "bus|203|#187EC2|Sociedade de Transportes Colectivos do Porto|203: Castelo do Queijo ⇒ Marquês",
+       13587103,
+       22
+      ],
+      [
+       "bus|204|#187EC2|Sociedade de Transportes Colectivos do Porto|204: Foz ⇒ Hospital de São João",
+       13608076,
+       17
+      ],
+      [
+       "bus|209|#187EC2|Sociedade de Transportes Colectivos do Porto|209: Pasteleira ⇒ Prelada",
+       13608210,
+       13
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "train",
+  "ligne": "C",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 9.8,
+  "km_direct": 8.2,
+  "trait_max_m": 1283,
+  "trait": null,
+  "dest": "Fórum Maia",
+  "board": "Casa da Música"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "bus",
+  "ligne": "202",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 22,
+  "arrets_ligne": 22,
+  "km": 8.1,
+  "km_direct": 3.9,
+  "trait_max_m": 226,
+  "trait": null,
+  "dest": "Passeio Alegre",
+  "board": "Boavista Casa da Música"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "train",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 9.1,
+  "km_direct": 5.6,
+  "trait_max_m": 947,
+  "trait": null,
+  "dest": "Senhor de Matosinhos",
+  "board": "Casa da Música"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "bus",
+  "ligne": "203",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 2.9,
+  "km_direct": 2.2,
+  "trait_max_m": 214,
+  "trait": null,
+  "dest": "Marquês",
+  "board": "Boavista (Cemitério)"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "train",
+  "ligne": "F",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 9.1,
+  "km_direct": 5.6,
+  "trait_max_m": 947,
+  "trait": null,
+  "dest": "Senhor de Matosinhos",
+  "board": "Casa da Música"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "bus",
+  "ligne": "803",
+  "dest": "Boavista",
+  "ecartee": 1
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "train",
+  "ligne": "B",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 5.4,
+  "km_direct": 3.9,
+  "trait_max_m": 1145,
+  "trait": null,
+  "dest": "Estádio do Dragão",
+  "board": "Casa da Música"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "bus",
+  "ligne": "12M",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 2.7,
+  "km_direct": 1.6,
+  "trait_max_m": 885,
+  "trait": null,
+  "dest": "Avenida dos Aliados",
+  "board": "Junta Massarelos"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "train",
+  "ligne": "F",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 11.5,
+  "km_direct": 7.3,
+  "trait_max_m": 1200,
+  "trait": null,
+  "dest": "Fânzeres",
+  "board": "Casa da Música"
+ },
+ {
+  "pays": "Portugal",
+  "ville": "Porto",
+  "transport": "bus",
+  "ligne": "201",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 5.4,
+  "km_direct": 2.5,
+  "trait_max_m": 1050,
+  "trait": null,
+  "dest": "Viso",
+  "board": "Boavista Casa da Música"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "tour_bus": {
+   "lignes": 78,
+   "actives": 78,
+   "departs": 21,
+   "tour": true,
+   "bus": [
+    "2A",
+    "1A",
+    "23"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 55,
+   "avec_ordre_bus": 20,
+   "avec_ligne_bus": 20,
+   "trajets_ici": 13,
+   "trajets_ici_charges": 19,
+   "arrets_par_trajet": [
+    6,
+    5,
+    4,
+    7,
+    8,
+    4,
+    58,
+    60
+   ],
+   "ex": [
+    {
+     "n": "Hovedbanegården, Tivoli (Bernstorffsgade)",
+     "od": [
+      [
+       "bus|17|red|Movia|Bus 17: København Syd St. => Vesterport St.",
+       18776537,
+       23
+      ],
+      [
+       "bus|250S|cornflowerblue|Movia|Bus 250S: Dragør Stationsplads => Bagsværd St.",
+       9904280,
+       42
+      ],
+      [
+       "bus|2A|red|Movia|Bus 2A: Refshaleøen => Tingbjerg, Gavlhusvej",
+       3189813,
+       23
+      ]
+     ]
+    },
+    {
+     "n": "Hovedbanegården, Tivoli (Bernstorffsgade)",
+     "od": [
+      [
+       "bus|17||Movia|Bus 17: Vesterport St. => København Syd St.",
+       18776536,
+       4
+      ],
+      [
+       "bus|250S|cornflowerblue|Movia|Bus 250S: Bagsværd St. => Dragør Stationsplads",
+       9904302,
+       18
+      ],
+      [
+       "bus|2A|red|Movia|Bus 2A: Tingbjerg, Gavlhusvej => Refshaleøen",
+       10217473,
+       50
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "metro",
+  "ligne": "M2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 5,
+  "km_direct": 4.9,
+  "trait_max_m": 1309,
+  "trait": null,
+  "dest": "Vanløse",
+  "board": "Nørreport"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "train",
+  "ligne": "RE56",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 2.6,
+  "km_direct": 2.5,
+  "trait_max_m": 1361,
+  "trait": null,
+  "dest": "Østerport",
+  "board": "København H"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "bus",
+  "ligne": "628",
+  "flags": [
+   "ligne_droite",
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 11,
+   "points": 117,
+   "pres_A": 0,
+   "pres_B": 0
+  },
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 7,
+  "km_direct": 7,
+  "trait_max_m": 7045,
+  "trait": [
+   [
+    55.66986,
+    12.56535
+   ],
+   [
+    55.6299,
+    12.65275
+   ]
+  ],
+  "dest": "Københavns Lufthavn",
+  "board": "Hovedbanegården DGI byen (fjernbus)",
+  "image": "ouest-europe-069.jpg"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "metro",
+  "ligne": "M4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 5.8,
+  "km_direct": 4.2,
+  "trait_max_m": 1271,
+  "trait": null,
+  "dest": "København Syd",
+  "board": "Rådhuspladsen"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "train",
+  "ligne": "100;101",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 2.8,
+  "km_direct": 2.7,
+  "trait_max_m": 1438,
+  "trait": null,
+  "dest": "Copenhagen",
+  "board": "København H"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "bus",
+  "ligne": "N110",
+  "dest": "København Ingerslevsgade",
+  "ecartee": 1
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "metro",
+  "ligne": "M1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 5,
+  "km_direct": 4.9,
+  "trait_max_m": 1309,
+  "trait": null,
+  "dest": "Vanløse",
+  "board": "Nørreport"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "train",
+  "ligne": "H",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 17.4,
+  "km_direct": 14.1,
+  "trait_max_m": 4616,
+  "trait": null,
+  "dest": "Ballerup",
+  "board": "Vesterport"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "bus",
+  "ligne": "621",
+  "flags": [
+   "ligne_droite",
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 11,
+   "points": 117,
+   "pres_A": 0,
+   "pres_B": 0
+  },
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 7,
+  "km_direct": 7,
+  "trait_max_m": 7045,
+  "trait": [
+   [
+    55.66986,
+    12.56535
+   ],
+   [
+    55.6299,
+    12.65275
+   ]
+  ],
+  "dest": "Københavns Lufthavn",
+  "board": "Hovedbanegården DGI byen (fjernbus)",
+  "image": "ouest-europe-075.jpg"
+ },
+ {
+  "pays": "Danemark",
+  "ville": "Copenhague",
+  "transport": "metro",
+  "ligne": "M1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 7.9,
+  "km_direct": 7.1,
+  "trait_max_m": 1179,
+  "trait": null,
+  "dest": "Vestamager",
+  "board": "Nørreport"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "tour_bus": {
+   "lignes": 87,
+   "actives": 83,
+   "departs": 89,
+   "tour": true,
+   "bus": [
+    "2",
+    "3",
+    "1"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 58,
+   "avec_ordre_bus": 52,
+   "avec_ligne_bus": 52,
+   "trajets_ici": 42,
+   "trajets_ici_charges": 43,
+   "arrets_par_trajet": [
+    31,
+    14,
+    13,
+    15,
+    36,
+    15,
+    21,
+    22
+   ],
+   "ex": [
+    {
+     "n": "Monte-Carlo (Casino)",
+     "od": [
+      [
+       "bus|602|#934c1f|Zou !|Bus 602 : Monte Carlo => Nice",
+       13652274,
+       0
+      ],
+      [
+       "bus|602|#934c1f|Zou !|Bus 602 : Nice => Monte Carlo",
+       13650050,
+       67
+      ],
+      [
+       "bus|607|#258f37|Zou !|Bus 607 : Nice => Monaco",
+       14647602,
+       74
+      ]
+     ]
+    },
+    {
+     "n": "Pont Sainte-Dévote",
+     "od": [
+      [
+       "bus|11|#4682b4|Zest|Bus 11 : La Turbie => Monaco",
+       10960447,
+       41
+      ],
+      [
+       "bus|12|#9932cc|Zest|Bus 12 : HLM Ténao => Les Platanes",
+       10966459,
+       24
+      ],
+      [
+       "bus|13|#3cb371|Zest|Bus 13 : HLM Ténao => Malbousquet",
+       10968129,
+       37
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "train",
+  "ligne": "C13",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 42.7,
+  "km_direct": 38,
+  "trait_max_m": 7590,
+  "trait": null,
+  "dest": "Cannes",
+  "board": "Monaco - Monte Carlo"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "bus",
+  "ligne": "602",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 32,
+  "arrets_ligne": 32,
+  "km": 18.8,
+  "km_direct": 11.7,
+  "trait_max_m": 239,
+  "trait": null,
+  "dest": "Nice",
+  "board": "Crémaillère"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "train",
+  "ligne": "C3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 17.2,
+  "km_direct": 16.5,
+  "trait_max_m": 9620,
+  "trait": null,
+  "dest": "Ventimiglia",
+  "board": "Monaco - Monte Carlo"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "bus",
+  "ligne": "24",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 50,
+  "arrets_ligne": 50,
+  "km": 14.2,
+  "km_direct": 6.9,
+  "trait_max_m": 235,
+  "trait": null,
+  "dest": "Menton",
+  "board": "Crémaillère"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "train",
+  "ligne": "C13",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 86.8,
+  "km_direct": 81.6,
+  "trait_max_m": 37242,
+  "trait": null,
+  "dest": "Les Arcs-Draguignan",
+  "board": "Monaco - Monte Carlo"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "bus",
+  "ligne": "X3",
+  "dest": "Albert II",
+  "ecartee": 1
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "train",
+  "ligne": "C3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 20,
+  "arrets_ligne": 18,
+  "km": 59.2,
+  "km_direct": 40.8,
+  "trait_max_m": 5754,
+  "trait": null,
+  "dest": "Grasse",
+  "board": "Monaco - Monte Carlo"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "bus",
+  "ligne": "603",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 35,
+  "arrets_ligne": 35,
+  "km": 21,
+  "km_direct": 11.2,
+  "trait_max_m": 406,
+  "trait": null,
+  "dest": "Nice",
+  "board": "Belgique"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "train",
+  "ligne": "C13",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 7.5,
+  "km_direct": 7.2,
+  "trait_max_m": 3923,
+  "trait": null,
+  "dest": "Menton",
+  "board": "Monaco - Monte Carlo"
+ },
+ {
+  "pays": "Monaco",
+  "ville": "Monaco",
+  "transport": "bus",
+  "ligne": "5",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 1.5,
+  "km_direct": 1.2,
+  "trait_max_m": 348,
+  "trait": null,
+  "dest": "Hôpital",
+  "board": "Roqueville"
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "tour_bus": {
+   "lignes": 17,
+   "actives": 16,
+   "departs": 24,
+   "tour": true,
+   "bus": [
+    "L7",
+    "L2",
+    "L4"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 0,
+   "avec_ordre_bus": 0,
+   "avec_ligne_bus": 0,
+   "trajets_ici": 0,
+   "trajets_ici_charges": 0,
+   "arrets_par_trajet": [],
+   "ex": []
+  }
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 2,
+  "km_direct": 1.4,
+  "trait_max_m": 208,
+  "trait": null,
+  "dest": "Caldea",
+  "board": "5001 Príncep Benlloch"
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L7",
+  "dest": "Estació Nacional",
+  "ecartee": 1
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 22,
+  "arrets_ligne": 22,
+  "km": 9.3,
+  "km_direct": 5.8,
+  "trait_max_m": 244,
+  "trait": null,
+  "dest": "Portal del Riu",
+  "board": "5205 La Grau"
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L5",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 26,
+  "arrets_ligne": 26,
+  "km": 11.8,
+  "km_direct": 8.8,
+  "trait_max_m": 350,
+  "trait": null,
+  "dest": "Aparcament d'Arinsal",
+  "board": "5555 Estació Nacional d'Autobusos"
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L3",
+  "dest": "Estació Nacional",
+  "ecartee": 1
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L4",
+  "dest": "Estació Nacional",
+  "ecartee": 1
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L2",
+  "dest": "Estació Nacional",
+  "ecartee": 1
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L0595",
+  "dest": "Reus",
+  "ecartee": 1
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 8.1,
+  "km_direct": 6.4,
+  "trait_max_m": 485,
+  "trait": null,
+  "dest": "Cruïlla dels Cortals",
+  "board": "5205 La Grau"
+ },
+ {
+  "pays": "Andorre",
+  "ville": "Andorre-la-Vieille",
+  "transport": "bus",
+  "ligne": "L6",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 20,
+  "arrets_ligne": 21,
+  "km": 14.1,
+  "km_direct": 7.6,
+  "trait_max_m": 808,
+  "trait": null,
+  "dest": "Bordes del Riu",
+  "board": "5555 Estació Nacional d'Autobusos"
+ }
+]

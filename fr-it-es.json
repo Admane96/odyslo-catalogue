@@ -1,0 +1,3384 @@
+[
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "tour_bus": {
+   "lignes": 406,
+   "actives": 342,
+   "departs": 50,
+   "tour": true,
+   "bus": [
+    "67",
+    "39",
+    "96"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 75,
+   "avec_ordre_bus": 59,
+   "avec_ligne_bus": 59,
+   "trajets_ici": 50,
+   "trajets_ici_charges": 51,
+   "arrets_par_trajet": [
+    33,
+    52,
+    48,
+    29,
+    29,
+    33,
+    52,
+    30
+   ],
+   "ex": [
+    {
+     "n": "Châtelet",
+     "od": [
+      [
+       "bus|N122|#4D90CD|Centre et Sud Yvelines|Noctilien N122 : Saint-Rémy-lès-Chevreuse RER → Châtelet",
+       1083316,
+       27
+      ]
+     ]
+    },
+    {
+     "n": "Cité - Parvis Notre-Dame",
+     "od": [
+      [
+       "bus|47|#F496AB|Seine Orly|Bus 47 : Châtelet → Fort du Kremlin-Bicêtre",
+       1257178,
+       3
+      ],
+      [
+       "bus|75|#FCCA06|Ourcq|Bus 75 : Porte de Pantin → Panthéon",
+       1253899,
+       59
+      ],
+      [
+       "bus|N15|#FFCD02|Seine Orly|Noctilien N15 : Asnières–Gennevilliers – Gabriel Péri → Villejuif – Louis Aragon",
+       1537047,
+       60
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "metro",
+  "ligne": "4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 7.3,
+  "km_direct": 6.1,
+  "trait_max_m": 976,
+  "trait": null,
+  "dest": "Bagneux-Lucie Aubrac",
+  "board": "Cité"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "train",
+  "ligne": "C",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 4.6,
+  "km_direct": 4.1,
+  "trait_max_m": 1632,
+  "trait": null,
+  "dest": "Champ de Mars - Tour Eiffel",
+  "board": "Saint-Michel Notre-Dame"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "bus",
+  "ligne": "N122",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 11,
+   "points": 282,
+   "pres_A": 39,
+   "pres_B": 0
+  },
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 42.2,
+  "km_direct": 26.6,
+  "trait_max_m": 2758,
+  "trait": [
+   [
+    48.70357,
+    2.1075
+   ],
+   [
+    48.70294,
+    2.06998
+   ]
+  ],
+  "dest": "Saint-Rémy-lès-Chevreuse RER",
+  "board": "Châtelet",
+  "image": "fr-it-es-003.jpg"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "metro",
+  "ligne": "7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 8.7,
+  "km_direct": 7.9,
+  "trait_max_m": 1256,
+  "trait": null,
+  "dest": "Villejuif - Louis Aragon",
+  "board": "Châtelet"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "train",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 20.4,
+  "km_direct": 18.8,
+  "trait_max_m": 4463,
+  "trait": null,
+  "dest": "Saint-Germain-en-Laye",
+  "board": "Châtelet - Les Halles"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "bus",
+  "ligne": "N15",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 28,
+  "arrets_ligne": 28,
+  "km": 8.6,
+  "km_direct": 7.8,
+  "trait_max_m": 809,
+  "trait": null,
+  "dest": "Villejuif – Louis Aragon",
+  "board": "Châtelet"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "metro",
+  "ligne": "11",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 18,
+  "arrets_ligne": 18,
+  "km": 10.9,
+  "km_direct": 9.8,
+  "trait_max_m": 1162,
+  "trait": null,
+  "dest": "Rosny - Bois-Perrier",
+  "board": "Hôtel de Ville"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "train",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 34.9,
+  "km_direct": 31.8,
+  "trait_max_m": 5015,
+  "trait": null,
+  "dest": "Marne-la-Vallée - Chessy",
+  "board": "Châtelet - Les Halles"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "bus",
+  "ligne": "63",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 2.4,
+  "km_direct": 1.9,
+  "trait_max_m": 208,
+  "trait": null,
+  "dest": "Gare de Lyon",
+  "board": "Maubert - Mutualité"
+ },
+ {
+  "pays": "France",
+  "ville": "Paris",
+  "transport": "metro",
+  "ligne": "14",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 8.3,
+  "km_direct": 6.4,
+  "trait_max_m": 1669,
+  "trait": null,
+  "dest": "Saint-Denis – Pleyel",
+  "board": "Châtelet"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "tour_bus": {
+   "lignes": 248,
+   "actives": 246,
+   "departs": 40,
+   "tour": true,
+   "bus": [
+    "C18",
+    "C13",
+    "PL2"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 51,
+   "avec_ordre_bus": 39,
+   "avec_ligne_bus": 39,
+   "trajets_ici": 34,
+   "trajets_ici_charges": 36,
+   "arrets_par_trajet": [
+    15,
+    24,
+    51,
+    21,
+    23,
+    33,
+    34,
+    32
+   ],
+   "ex": [
+    {
+     "n": "Hôtel de Ville - Louis Pradel",
+     "od": [
+      [
+       "bus|133|#0D4F9F|TCL|133 : Confluence Rambaud ⇒ Gare Saint-Paul",
+       5698610,
+       36
+      ],
+      [
+       "bus|141|#83C491|TCL|141 : Croix-Rousse ⇒ Hôtel de Ville Louis Pradel",
+       7580064,
+       22
+      ],
+      [
+       "bus|141|#83C491|TCL|141 : Hôtel de Ville Louis Pradel ⇒ Croix-Rousse",
+       1926835,
+       0
+      ]
+     ]
+    },
+    {
+     "n": "Cordeliers",
+     "od": [
+      [
+       "bus|109|#F191A3|TCL|109 : Sathonay Castellane ⇒ Cordeliers",
+       10888762,
+       44
+      ],
+      [
+       "bus|127|#982257|TCL|127 : Villeurbanne Centre ⇒ Cordeliers",
+       5698609,
+       25
+      ],
+      [
+       "bus|59|#992757|TCL|59 : Vancia ⇒ Cordeliers",
+       4217225,
+       38
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "metro",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 7.3,
+  "km_direct": 6.7,
+  "trait_max_m": 1067,
+  "trait": null,
+  "dest": "Vaulx-en-Velin - La Soie",
+  "board": "Cordeliers"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "train",
+  "ligne": "C19",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 24.1,
+  "km_direct": 18.2,
+  "trait_max_m": 3558,
+  "trait": null,
+  "dest": "Sain-Bel",
+  "board": "Lyon-Saint-Paul"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "tram",
+  "ligne": "T1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 6.1,
+  "km_direct": 3.1,
+  "trait_max_m": 835,
+  "trait": null,
+  "dest": "Debourg",
+  "board": "Liberté"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "bus",
+  "ligne": "C23",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 4.8,
+  "km_direct": 4,
+  "trait_max_m": 513,
+  "trait": null,
+  "dest": "Flachet",
+  "board": "Cordeliers"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "metro",
+  "ligne": "D",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 4,
+  "km_direct": 3.4,
+  "trait_max_m": 1737,
+  "trait": null,
+  "dest": "Gare de Vaise",
+  "board": "Bellecour"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "train",
+  "ligne": "C9",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 14,
+  "km_direct": 11.3,
+  "trait_max_m": 3948,
+  "trait": null,
+  "dest": "Brignais",
+  "board": "Lyon-Saint-Paul"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "tram",
+  "ligne": "T1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 6.6,
+  "km_direct": 4.4,
+  "trait_max_m": 195,
+  "trait": null,
+  "dest": "La Doua IUT - Feyssine",
+  "board": "Liberté"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "bus",
+  "ligne": "40",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 37,
+  "arrets_ligne": 37,
+  "km": 17,
+  "km_direct": 12.5,
+  "trait_max_m": 774,
+  "trait": null,
+  "dest": "Neuville",
+  "board": "Romain Rolland"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "metro",
+  "ligne": "D",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 8.3,
+  "km_direct": 7.1,
+  "trait_max_m": 1555,
+  "trait": null,
+  "dest": "Gare de Vénissieux",
+  "board": "Bellecour"
+ },
+ {
+  "pays": "France",
+  "ville": "Lyon",
+  "transport": "train",
+  "ligne": "C19",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 21.5,
+  "km_direct": 17.8,
+  "trait_max_m": 3570,
+  "trait": null,
+  "dest": "L'Arbresle",
+  "board": "Lyon-Saint-Paul"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "tour_bus": {
+   "lignes": 223,
+   "actives": 219,
+   "departs": 64,
+   "tour": true,
+   "bus": [
+    "82S",
+    "49",
+    "31"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 51,
+   "avec_ordre_bus": 44,
+   "avec_ligne_bus": 44,
+   "trajets_ici": 46,
+   "trajets_ici_charges": 46,
+   "arrets_par_trajet": [
+    19,
+    31,
+    30,
+    22,
+    30,
+    23,
+    26,
+    38
+   ],
+   "ex": [
+    {
+     "n": "Place De Lenche",
+     "od": [
+      [
+       "bus|49|#dc5941|RTM|Bus 49 : Vauban -> Réformés Canebière",
+       6160562,
+       30
+      ]
+     ]
+    },
+    {
+     "n": "Quai du Port",
+     "od": [
+      [
+       "bus|582|#ec1b24|RTM|Bus 582 : Foch 5 Avenues -> Canebière Bourse",
+       6458213,
+       42
+      ],
+      [
+       "bus|60|#7ab41d|RTM|Bus 60: Mucem Saint-Jean => Notre-Dame de la Garde",
+       1768991,
+       7
+      ],
+      [
+       "bus|82S|#a5cd39|RTM|Bus 82S : Gare Saint-Charles -> Pharo",
+       6398464,
+       23
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "metro",
+  "ligne": "M2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 3.4,
+  "km_direct": 2.9,
+  "trait_max_m": 855,
+  "trait": null,
+  "dest": "Gèze",
+  "board": "Jules Guesde"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "tram",
+  "ligne": "T2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 3.7,
+  "km_direct": 2.8,
+  "trait_max_m": 169,
+  "trait": null,
+  "dest": "Blancarde",
+  "board": "Sadi Carnot"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "bus",
+  "ligne": "C8",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 32,
+  "arrets_ligne": 32,
+  "km": 31.5,
+  "km_direct": 21.5,
+  "trait_max_m": 1183,
+  "trait": null,
+  "dest": "Sausset-les-Pins",
+  "board": "Métro Jules Guesde"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "metro",
+  "ligne": "M1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 5.2,
+  "km_direct": 4.1,
+  "trait_max_m": 771,
+  "trait": null,
+  "dest": "La Fourragère",
+  "board": "Vieux Port"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "tram",
+  "ligne": "T3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 3.6,
+  "km_direct": 3,
+  "trait_max_m": 178,
+  "trait": null,
+  "dest": "Gèze",
+  "board": "Sadi Carnot"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "bus",
+  "ligne": "83",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 27,
+  "arrets_ligne": 27,
+  "km": 8.4,
+  "km_direct": 3.1,
+  "trait_max_m": 590,
+  "trait": null,
+  "dest": "Métro Rond-Point du Prado =",
+  "board": "Hôtel de Ville"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "metro",
+  "ligne": "M2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 4.9,
+  "km_direct": 4.2,
+  "trait_max_m": 986,
+  "trait": null,
+  "dest": "Sainte-Marguerite Dromel",
+  "board": "Jules Guesde"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "tram",
+  "ligne": "T2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 1.8,
+  "km_direct": 1.5,
+  "trait_max_m": 178,
+  "trait": null,
+  "dest": "Arenc Le Silo",
+  "board": "Sadi Carnot"
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "bus",
+  "ligne": "C8",
+  "dest": "Marseille",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Marseille",
+  "transport": "metro",
+  "ligne": "M1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 6.7,
+  "km_direct": 6.1,
+  "trait_max_m": 1017,
+  "trait": null,
+  "dest": "La Rose",
+  "board": "Vieux Port"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "tour_bus": {
+   "lignes": 219,
+   "actives": 217,
+   "departs": 12,
+   "tour": true,
+   "bus": [
+    "14",
+    "10",
+    "L1"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 21,
+   "avec_ordre_bus": 12,
+   "avec_ligne_bus": 12,
+   "trajets_ici": 14,
+   "trajets_ici_charges": 14,
+   "arrets_par_trajet": [
+    45,
+    41,
+    41,
+    43,
+    44,
+    40,
+    44,
+    39
+   ],
+   "ex": [
+    {
+     "n": "Masséna",
+     "od": [
+      [
+       "bus|N1|#3C2258|Ilévia|N1 : Villeneuve d'Ascq – Quatre Cantons – Stade Pierre Mauroy → Lille – Porte de Douai",
+       4189479,
+       33
+      ]
+     ]
+    },
+    {
+     "n": "Masséna",
+     "od": [
+      [
+       "bus|N1|#3C2258|Ilévia|N1 : Lille – Porte de Douai → Villeneuve d'Ascq – Quatre Cantons – Stade Pierre Mauroy",
+       4189480,
+       11
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "metro",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 8.2,
+  "km_direct": 6.2,
+  "trait_max_m": 1106,
+  "trait": null,
+  "dest": "Quatre Cantons – Stade Pierre Mauroy",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "P1",
+  "dest": "Lille – Rihour",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "metro",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 3.5,
+  "km_direct": 3,
+  "trait_max_m": 1139,
+  "trait": null,
+  "dest": "CHU – Eurasanté",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "14",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 6.7,
+  "km_direct": 5.4,
+  "trait_max_m": 189,
+  "trait": null,
+  "dest": "Wattignies – Cimetière",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "14",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 23,
+  "arrets_ligne": 23,
+  "km": 7.9,
+  "km_direct": 5.5,
+  "trait_max_m": 193,
+  "trait": null,
+  "dest": "Marquette – Les Voiles",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "L5",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 3.9,
+  "km_direct": 3.1,
+  "trait_max_m": 106,
+  "trait": null,
+  "dest": "La Madeleine – Montgolfier",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "L1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 23,
+  "arrets_ligne": 23,
+  "km": 8.4,
+  "km_direct": 5.7,
+  "trait_max_m": 227,
+  "trait": null,
+  "dest": "Faches-Thumesnil – Centre Commercial",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "18",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 5.5,
+  "km_direct": 3.8,
+  "trait_max_m": 230,
+  "trait": null,
+  "dest": "Lomme – Anatole France",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "L5",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 8.3,
+  "km_direct": 6.6,
+  "trait_max_m": 386,
+  "trait": null,
+  "dest": "Marcq – Ferme aux Oies",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Lille",
+  "transport": "bus",
+  "ligne": "C1B",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 5.9,
+  "km_direct": 1.8,
+  "trait_max_m": 265,
+  "trait": null,
+  "dest": "Lille – Porte des Postes",
+  "board": "République – Beaux-Arts"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "tour_bus": {
+   "lignes": 253,
+   "actives": 253,
+   "departs": 15,
+   "tour": true,
+   "bus": [
+    "L14",
+    "70",
+    "15"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 30,
+   "avec_ordre_bus": 14,
+   "avec_ligne_bus": 14,
+   "trajets_ici": 16,
+   "trajets_ici_charges": 16,
+   "arrets_par_trajet": [
+    33,
+    33,
+    14,
+    25,
+    29,
+    20,
+    29,
+    38
+   ],
+   "ex": [
+    {
+     "n": "Jeanne d'Arc",
+     "od": [
+      [
+       "bus|AERO|#E46809|Tisséo|Navette Aéroport: Gare Routière → Aéroport",
+       11581517,
+       6
+      ]
+     ]
+    },
+    {
+     "n": "Jean Jaurès",
+     "od": [
+      [
+       "bus|15|#A0670F|Tisséo|Bus 15: États-Unis Fondeyre → Jeanne d'Arc",
+       1429438,
+       44
+      ],
+      [
+       "bus|23|#a0670f|Tisséo|Bus 23: La Terrasse => Jeanne d'Arc",
+       442787,
+       45
+      ],
+      [
+       "bus|CIMTR|#0098D4|Tisséo|Navette Cimetières: Jolimont → Cimetière Cornebarrieu",
+       11653805,
+       11
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "metro",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 4.1,
+  "km_direct": 4.1,
+  "trait_max_m": 819,
+  "trait": null,
+  "dest": "Balma-Gramont",
+  "board": "Capitole"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "29",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 29,
+  "arrets_ligne": 29,
+  "km": 10,
+  "km_direct": 8,
+  "trait_max_m": 334,
+  "trait": null,
+  "dest": "Fonbeauzard Mermoz",
+  "board": "Jeanne d'Arc"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "metro",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 7,
+  "km_direct": 5.7,
+  "trait_max_m": 1017,
+  "trait": null,
+  "dest": "Basso Cambo",
+  "board": "Capitole"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "39",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 3.1,
+  "km_direct": 2.8,
+  "trait_max_m": 300,
+  "trait": null,
+  "dest": "Amouroux",
+  "board": "Jeanne d'Arc"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "L14",
+  "dest": "Marengo - SNCF",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "L4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 26,
+  "arrets_ligne": 26,
+  "km": 9.7,
+  "km_direct": 5.4,
+  "trait_max_m": 758,
+  "trait": null,
+  "dest": "Basso Cambo",
+  "board": "Esquirol"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "AERO",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 8.7,
+  "km_direct": 6.3,
+  "trait_max_m": 577,
+  "trait": null,
+  "dest": "Aéroport",
+  "board": "Jeanne d'Arc"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "44",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 3.7,
+  "km_direct": 2.3,
+  "trait_max_m": 559,
+  "trait": null,
+  "dest": "Empalot",
+  "board": "Esquirol"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "L9",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 24,
+  "arrets_ligne": 24,
+  "km": 8.2,
+  "km_direct": 7.2,
+  "trait_max_m": 1027,
+  "trait": null,
+  "dest": "Saint-Orens Centre Commercial",
+  "board": "Jean Jaurès"
+ },
+ {
+  "pays": "France",
+  "ville": "Toulouse",
+  "transport": "bus",
+  "ligne": "CIMTR",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 13.7,
+  "km_direct": 10.2,
+  "trait_max_m": 1128,
+  "trait": null,
+  "dest": "Cimetière Cornebarrieu",
+  "board": "Jean Jaurès"
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "tour_bus": {
+   "lignes": 157,
+   "actives": 157,
+   "departs": 41,
+   "tour": true,
+   "bus": [
+    "4",
+    "29",
+    "23"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 53,
+   "avec_ordre_bus": 27,
+   "avec_ligne_bus": 27,
+   "trajets_ici": 19,
+   "trajets_ici_charges": 28,
+   "arrets_par_trajet": [
+    42,
+    25,
+    4,
+    27,
+    7,
+    39,
+    8,
+    10
+   ],
+   "ex": [
+    {
+     "n": "Gambetta",
+     "od": [
+      [
+       "bus|2|#0086CB|TBM|Bus TBM Lianes 2 : Le Taillan-Médoc (La Boétie) -> Bordeaux (Quinconces)",
+       2413135,
+       49
+      ],
+      [
+       "bus|5|#00B1EB|TBM|Lianes 5 : Bordeaux Bassins à Flot -> Villenave-d'Ornon Courréjean",
+       16438549,
+       22
+      ],
+      [
+       "bus|5|#00B1EB|TBM|Lianes 5 : Bordeaux Bassins à Flot -> Villenave-d'Ornon Piscine Chambéry",
+       2425811,
+       21
+      ]
+     ]
+    },
+    {
+     "n": "Galerie des Beaux-Arts",
+     "od": [
+      [
+       "bus|15|#00B1EB|TBM|Lianes 15 : Bordeaux Centre Commercial du Lac -> Villenave-d'Ornon Courréjean",
+       2425899,
+       65
+      ],
+      [
+       "bus|23|#0086CB|TBM|Bus TBM Ligne 23 : Le Bouscat (Hippodrome) -> Bordeaux (Palais de Justice)",
+       10685846,
+       20
+      ],
+      [
+       "bus|5|#00B1EB|TBM|Lianes 5 : Bordeaux Bassins à Flot -> Villenave-d'Ornon Courréjean",
+       16438549,
+       24
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "tram",
+  "ligne": "Tram B : B",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 11,
+  "km_direct": 8.1,
+  "trait_max_m": 479,
+  "trait": null,
+  "dest": "Pessac France Alouette",
+  "board": "Hôtel de Ville"
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "bus",
+  "ligne": "4",
+  "dest": "Bordeaux Mériadeck",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "tram",
+  "ligne": "F",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 6.7,
+  "km_direct": 4.8,
+  "trait_max_m": 158,
+  "trait": null,
+  "dest": "Bègles — Gare de Bègles",
+  "board": "Hôtel de Ville"
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "bus",
+  "ligne": "Bus expres",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 7,
+   "points": 118,
+   "pres_A": 68,
+   "pres_B": 44
+  },
+  "arrets": 36,
+  "arrets_ligne": 36,
+  "km": 44.5,
+  "km_direct": 15,
+  "trait_max_m": 2525,
+  "trait": [
+   [
+    44.8591,
+    -0.62953
+   ],
+   [
+    44.864,
+    -0.66078
+   ]
+  ],
+  "dest": "Villepreux",
+  "board": "Palais de Justice",
+  "image": "fr-it-es-059.jpg"
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "tram",
+  "ligne": "F",
+  "dest": "Mérignac — Aéroport",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "bus",
+  "ligne": "2",
+  "dest": "Bordeaux (Quinconces)",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "tram",
+  "ligne": "Tram B : B",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 9.5,
+  "km_direct": 5.8,
+  "trait_max_m": 479,
+  "trait": null,
+  "dest": "Pessac Centre",
+  "board": "Hôtel de Ville"
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "bus",
+  "ligne": "70",
+  "dest": "Bordeaux (Patinoire)",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "tram",
+  "ligne": "C",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 6.6,
+  "km_direct": 5.5,
+  "trait_max_m": 958,
+  "trait": null,
+  "dest": "Parc des Expositions",
+  "board": "Quinconces"
+ },
+ {
+  "pays": "France",
+  "ville": "Bordeaux",
+  "transport": "bus",
+  "ligne": "421",
+  "flags": [
+   "ligne_droite"
+  ],
+  "diag_trait": null,
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 1.7,
+  "km_direct": 1.6,
+  "trait_max_m": 142,
+  "trait": null,
+  "dest": "Bordeaux",
+  "board": "Bordeaux, Bibliothèque",
+  "image": "fr-it-es-065.jpg"
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "tour_bus": {
+   "lignes": 192,
+   "actives": 186,
+   "departs": 87,
+   "tour": true,
+   "bus": [
+    "C6",
+    "10",
+    "23"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 28,
+   "avec_ordre_bus": 18,
+   "avec_ligne_bus": 18,
+   "trajets_ici": 40,
+   "trajets_ici_charges": 42,
+   "arrets_par_trajet": [
+    30,
+    30,
+    53,
+    15,
+    15,
+    38,
+    43,
+    45
+   ],
+   "ex": [
+    {
+     "n": "50 Otages",
+     "od": [
+      [
+       "bus|12|#A1DAF8|Naolib|12 Jules Verne → Beauséjour",
+       1710295,
+       26
+      ],
+      [
+       "bus|23|#0BBBEF|Naolib|23 Mendès France - Bellevue → Haluchère - Batignolles",
+       1710304,
+       24
+      ],
+      [
+       "bus|C2|#EE7402|Naolib|C2 Gare Sud → Le Cardo",
+       1711572,
+       8
+      ]
+     ]
+    },
+    {
+     "n": "50 Otages",
+     "od": [
+      [
+       "bus|12|#A1DAF8|Naolib|12 Beauséjour → Jules Verne",
+       1710293,
+       13
+      ],
+      [
+       "bus|23|#0BBBEF|Naolib|23 Haluchère - Batignolles → Mendès France - Bellevue",
+       1710303,
+       27
+      ],
+      [
+       "bus|C2|#EE7402|Naolib|C2 Le Cardo → Gare Sud",
+       1711571,
+       22
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "train",
+  "ligne": "TER 6",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 74.5,
+  "km_direct": 73.4,
+  "trait_max_m": 51179,
+  "trait": [
+   [
+    47.21695,
+    -1.54191
+   ],
+   [
+    47.28674,
+    -2.21093
+   ]
+  ],
+  "dest": "Le Croisic",
+  "board": "Nantes",
+  "image": "fr-it-es-067.jpg"
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "tram",
+  "ligne": "2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 8.2,
+  "km_direct": 5.4,
+  "trait_max_m": 421,
+  "trait": null,
+  "dest": "Orvault Grand Val",
+  "board": "50 Otages"
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "bus",
+  "ligne": "320",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 4.2,
+  "km_direct": 3.2,
+  "trait_max_m": 289,
+  "trait": null,
+  "dest": "Beauséjour",
+  "board": "Place du Cirque"
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "train",
+  "ligne": "9832",
+  "dest": "Bruxelles-Midi",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "tram",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 3.2,
+  "km_direct": 3.9,
+  "trait_max_m": 201,
+  "trait": null,
+  "dest": "Jamet",
+  "board": "Bouffay"
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "bus",
+  "ligne": "300",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 1.7,
+  "km_direct": 9.3,
+  "trait_max_m": 101,
+  "trait": null,
+  "dest": "Château d'Eau",
+  "board": "Place du Cirque"
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "train",
+  "ligne": "4071",
+  "dest": "Paris Austerlitz",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "tram",
+  "ligne": "3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 8.1,
+  "km_direct": 5.1,
+  "trait_max_m": 221,
+  "trait": null,
+  "dest": "Neustrie",
+  "board": "Bretagne"
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "bus",
+  "ligne": "360",
+  "dest": "Nantes Gare SNCF",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Nantes",
+  "transport": "train",
+  "ligne": "TGV",
+  "dest": "Bourg-Saint-Maurice",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "tour_bus": {
+   "lignes": 40,
+   "actives": 34,
+   "departs": 14,
+   "tour": true,
+   "bus": [
+    "C1",
+    "2",
+    "G"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 0,
+   "avec_ordre_bus": 0,
+   "avec_ligne_bus": 0,
+   "trajets_ici": 0,
+   "trajets_ici_charges": 0,
+   "arrets_par_trajet": [],
+   "ex": []
+  }
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "tram",
+  "ligne": "D",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 7.1,
+  "km_direct": 4.6,
+  "trait_max_m": 1442,
+  "trait": null,
+  "dest": "Poteries",
+  "board": "Étoile Bourse"
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "bus",
+  "ligne": "G",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 18,
+  "arrets_ligne": 18,
+  "km": 8.3,
+  "km_direct": 5.2,
+  "trait_max_m": 957,
+  "trait": null,
+  "dest": "Espace Européen de l' Entreprise",
+  "board": "Étoile Bourse"
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "tram",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 6.4,
+  "km_direct": 5.1,
+  "trait_max_m": 1442,
+  "trait": null,
+  "dest": "Parc des Sports Zénith",
+  "board": "Étoile Bourse"
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "bus",
+  "ligne": "497",
+  "dest": "Milano, Lampugnano",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "tram",
+  "ligne": "D",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 3.9,
+  "km_direct": 4.4,
+  "trait_max_m": 213,
+  "trait": null,
+  "dest": "Kehl Rathaus",
+  "board": "Étoile Bourse"
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "bus",
+  "ligne": "108",
+  "dest": "Zürich HB (Carpark Sihlquai)",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "tram",
+  "ligne": "A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 8.3,
+  "km_direct": 6.5,
+  "trait_max_m": 191,
+  "trait": null,
+  "dest": "Graffenstaden",
+  "board": "Étoile Bourse"
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "bus",
+  "ligne": "N831",
+  "dest": "Zürich HB, Carpark Sihlquai",
+  "ecartee": 1
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "tram",
+  "ligne": "E",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 8.3,
+  "km_direct": 4.7,
+  "trait_max_m": 621,
+  "trait": null,
+  "dest": "Robertsau L'Escale",
+  "board": "Étoile Polygone"
+ },
+ {
+  "pays": "France",
+  "ville": "Strasbourg",
+  "transport": "bus",
+  "ligne": "720",
+  "dest": "Grenoble, Gare routière",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "tour_bus": {
+   "lignes": 357,
+   "actives": 315,
+   "departs": 117,
+   "tour": true,
+   "bus": [
+    "170",
+    "628",
+    "714"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 44,
+   "avec_ordre_bus": 32,
+   "avec_ligne_bus": 32,
+   "trajets_ici": 86,
+   "trajets_ici_charges": 90,
+   "arrets_par_trajet": [
+    18,
+    27,
+    33,
+    19,
+    17,
+    17,
+    23,
+    22
+   ],
+   "ex": [
+    {
+     "n": "Viminale",
+     "od": [
+      [
+       "bus|70|#0c69bf|ATAC|70 (Giolitti)",
+       1736864,
+       22
+      ],
+      [
+       "bus|71|#0c69bf|ATAC|71 (Staz.ne Tiburtina (MB))",
+       1852295,
+       22
+      ]
+     ]
+    },
+    {
+     "n": "Cavour/Esquilino",
+     "od": [
+      [
+       "bus|75|#0c69bf|ATAC|75 (Indipendenza)",
+       1693753,
+       18
+      ],
+      [
+       "bus|75|#0c69bf|ATAC|75 deviata (Indipendenza)",
+       2153798,
+       17
+      ],
+      [
+       "bus|nMB|#00365f|ATAC|nMB (Rebibbia (MB))",
+       1951778,
+       37
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "train",
+  "ligne": "Treno IC: ",
+  "dest": "Bari Centrale",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "bus",
+  "ligne": "Bus Termin",
+  "dest": "Fiumicino",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "train",
+  "ligne": "FL5",
+  "flags": [
+   "arrets_oublies"
+  ],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 8,
+  "km": 64.3,
+  "km_direct": 61.9,
+  "trait_max_m": 31524,
+  "trait": null,
+  "dest": "Civitavecchia",
+  "board": "Roma Termini",
+  "image": "fr-it-es-091.jpg"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "bus",
+  "ligne": "Bus Fiumic",
+  "dest": "Termini",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "train",
+  "ligne": "FL6",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 125.4,
+  "km_direct": 119.4,
+  "trait_max_m": 28581,
+  "trait": null,
+  "dest": "Cassino",
+  "board": "Roma Termini"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "bus",
+  "ligne": "Sit Shuttl",
+  "dest": "Rome Termini",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "train",
+  "ligne": "Frecciabia",
+  "dest": "(Genova Piazza Principe",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "train",
+  "ligne": ".italo",
+  "dest": "Napoli Centrale)",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "train",
+  "ligne": "Napoli - A",
+  "dest": "Roma",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Rome",
+  "transport": "train",
+  "ligne": "REG2377",
+  "dest": "Napoli Centrale",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "tour_bus": {
+   "lignes": 184,
+   "actives": 174,
+   "departs": 18,
+   "tour": true,
+   "bus": [
+    "61",
+    "97",
+    "NM1"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 76,
+   "avec_ordre_bus": 23,
+   "avec_ligne_bus": 23,
+   "trajets_ici": 14,
+   "trajets_ici_charges": 14,
+   "arrets_par_trajet": [
+    21,
+    16,
+    21,
+    17,
+    25,
+    21,
+    19,
+    19
+   ],
+   "ex": [
+    {
+     "n": "Duomo M1 M3",
+     "od": [
+      [
+       "bus|NM1|#e40520|STIBM|NM1 Molino Dorino M1 → Sesto 1 Maggio FS M1",
+       4218458,
+       28
+      ]
+     ]
+    },
+    {
+     "n": "Via Larga",
+     "od": [
+      [
+       "bus|60||STIBM|Bus 60: Duomo M1 M3 => Zara M3 M5",
+       1384887,
+       2
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "metro",
+  "ligne": "M1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 9.7,
+  "km_direct": 9.3,
+  "trait_max_m": 1255,
+  "trait": null,
+  "dest": "Sesto 1º Maggio FS",
+  "board": "Duomo"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "tram",
+  "ligne": "12",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 28,
+  "arrets_ligne": 28,
+  "km": 9.5,
+  "km_direct": 8.1,
+  "trait_max_m": 319,
+  "trait": null,
+  "dest": "Roserio Ospedale Sacco",
+  "board": "Duomo M1 M3"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "bus",
+  "ligne": "61",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 4.9,
+  "km_direct": 3.7,
+  "trait_max_m": 223,
+  "trait": null,
+  "dest": "Largo Murani",
+  "board": "Duomo M1 M3"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "metro",
+  "ligne": "M1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 11.1,
+  "km_direct": 10,
+  "trait_max_m": 1213,
+  "trait": null,
+  "dest": "Rho Fieramilano",
+  "board": "Duomo"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "tram",
+  "ligne": "14",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 6.4,
+  "km_direct": 6,
+  "trait_max_m": 229,
+  "trait": null,
+  "dest": "Lorenteggio",
+  "board": "Duomo M1 M3"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "bus",
+  "ligne": "84",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 4.3,
+  "km_direct": 3.4,
+  "trait_max_m": 225,
+  "trait": null,
+  "dest": "Corvetto M3",
+  "board": "San Babila M1 M4"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "metro",
+  "ligne": "M3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 8.4,
+  "km_direct": 7.3,
+  "trait_max_m": 996,
+  "trait": null,
+  "dest": "Comasina",
+  "board": "Duomo"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "tram",
+  "ligne": "2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 18,
+  "arrets_ligne": 18,
+  "km": 5.9,
+  "km_direct": 4.7,
+  "trait_max_m": 323,
+  "trait": null,
+  "dest": "Bausan",
+  "board": "Duomo M1 M3"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "bus",
+  "ligne": "NM4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 7.6,
+  "km_direct": 6.3,
+  "trait_max_m": 1758,
+  "trait": null,
+  "dest": "Aereoporto Linate M4",
+  "board": "Largo Augusto"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Milan",
+  "transport": "metro",
+  "ligne": "M1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 9.7,
+  "km_direct": 9.3,
+  "trait_max_m": 1255,
+  "trait": null,
+  "dest": "Sesto 1° Maggio FS",
+  "board": "Duomo"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "tour_bus": {
+   "lignes": 131,
+   "actives": 131,
+   "departs": 18,
+   "tour": true,
+   "bus": [
+    "192",
+    "116",
+    "175"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 59,
+   "avec_ordre_bus": 20,
+   "avec_ligne_bus": 20,
+   "trajets_ici": 17,
+   "trajets_ici_charges": 17,
+   "arrets_par_trajet": [
+    5,
+    6,
+    6,
+    17,
+    34,
+    17,
+    9,
+    4
+   ],
+   "ex": [
+    {
+     "n": "Porta Nolana",
+     "od": [
+      [
+       "bus|202||ANM|Filobus 202: Piazza Vico → Via Medina (Municipio)",
+       7404822,
+       9
+      ]
+     ]
+    },
+    {
+     "n": "Arrêt de bus",
+     "od": [
+      [
+       "bus|116||ANM|116 Via Brin → Cercola, Via Serao",
+       6198136,
+       7
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "metro",
+  "ligne": "1",
+  "flags": [
+   "ligne_droite"
+  ],
+  "diag_trait": null,
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 1.2,
+  "km_direct": 1.2,
+  "trait_max_m": 1186,
+  "trait": null,
+  "dest": "Centro Direzionale)",
+  "board": "Garibaldi",
+  "image": "fr-it-es-111.jpg"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "train",
+  "ligne": "9",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 16,
+  "km": 17.7,
+  "km_direct": 14.4,
+  "trait_max_m": 2397,
+  "trait": null,
+  "dest": "Acerra)",
+  "board": "Napoli Porta Nolana"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "tram",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 1.7,
+  "km_direct": 1.8,
+  "trait_max_m": 134,
+  "trait": null,
+  "dest": "Stazione Marittima)",
+  "board": "Garibaldi"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "bus",
+  "ligne": "151",
+  "dest": "Piazza Garibaldi",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "metro",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 14.2,
+  "km_direct": 5.2,
+  "trait_max_m": 1403,
+  "trait": null,
+  "dest": "Piscinola-Scampia)",
+  "board": "Garibaldi"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "train",
+  "ligne": "Treno IC: ",
+  "dest": "Roma Termini",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "tram",
+  "ligne": "4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 3.3,
+  "km_direct": 3.2,
+  "trait_max_m": 182,
+  "trait": null,
+  "dest": "San Giovanni a Teduccio)",
+  "board": "Mercato"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "bus",
+  "ligne": "N528",
+  "dest": "Villa San Giovanni",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "train",
+  "ligne": "Frecciaros",
+  "dest": "(Torino Porta Nuova",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Naples",
+  "transport": "tram",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 2.9,
+  "km_direct": 2.5,
+  "trait_max_m": 223,
+  "trait": null,
+  "dest": "Poggioreale)",
+  "board": "Garibaldi"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "tour_bus": {
+   "lignes": 260,
+   "actives": 240,
+   "departs": 64,
+   "tour": true,
+   "bus": [
+    "CSS-C",
+    "91",
+    "58"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 43,
+   "avec_ordre_bus": 16,
+   "avec_ligne_bus": 20,
+   "trajets_ici": 52,
+   "trajets_ici_charges": 52,
+   "arrets_par_trajet": [
+    43,
+    50,
+    23,
+    42,
+    25,
+    25,
+    30,
+    40
+   ],
+   "ex": [
+    {
+     "n": "Po",
+     "od": [
+      [
+       "bus|18||Formula|18: Piazza Sofia - Piazzale Caio Mario",
+       1571203,
+       20
+      ],
+      [
+       "bus|68+||Formula|68+: Circolare, Piazza Carlo Felice - Corso Tortona - Piazza Carlo Felice",
+       19915026,
+       5
+      ],
+      [
+       "bus|68||Formula|68: via Cafasso - via Frejus",
+       1797426,
+       18
+      ]
+     ]
+    },
+    {
+     "n": "Bertola",
+     "od": [
+      [
+       "bus|58/||Formula|58/: via Grosso - via Bertola",
+       1706300,
+       26
+      ],
+      [
+       "bus|58||Formula|58: Via Allason (Poste) - Via Bertola",
+       1605564,
+       29
+      ],
+      [
+       "bus|92||Formula|92: Speciale Stabilimenti: Piazzale Caio Mario - Piazza del Donatore di Sangue",
+       19344927,
+       31
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "tram",
+  "ligne": "4",
+  "flags": [
+   "ligne_droite",
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 4,
+   "points": 44,
+   "pres_A": 52,
+   "pres_B": 0
+  },
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 7.6,
+  "km_direct": 7.6,
+  "trait_max_m": 7566,
+  "trait": [
+   [
+    45.06957,
+    7.68076
+   ],
+   [
+    45.0137,
+    7.62517
+   ]
+  ],
+  "dest": "Strada del Drosso",
+  "board": "Bertola",
+  "image": "fr-it-es-122.jpg"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "bus",
+  "ligne": "67",
+  "dest": "Piazza Arbarello",
+  "ecartee": 1
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "tram",
+  "ligne": "4",
+  "flags": [
+   "ligne_droite",
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 3,
+   "points": 35,
+   "pres_A": 353,
+   "pres_B": 0
+  },
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 6.6,
+  "km_direct": 6.6,
+  "trait_max_m": 6597,
+  "trait": [
+   [
+    45.07188,
+    7.68373
+   ],
+   [
+    45.129,
+    7.70804
+   ]
+  ],
+  "dest": "Falchera",
+  "board": "Garibaldi",
+  "image": "fr-it-es-124.jpg"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "bus",
+  "ligne": "58",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 30,
+  "arrets_ligne": 30,
+  "km": 9.1,
+  "km_direct": 6.2,
+  "trait_max_m": 485,
+  "trait": null,
+  "dest": "Via Allason (Poste)",
+  "board": "Bertola Capolinea"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "tram",
+  "ligne": "15",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 23,
+  "arrets_ligne": 23,
+  "km": 6.5,
+  "km_direct": 5.1,
+  "trait_max_m": 182,
+  "trait": null,
+  "dest": "Via Brissogne",
+  "board": "Castello"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "bus",
+  "ligne": "8",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 1.3,
+  "km_direct": 1,
+  "trait_max_m": 74,
+  "trait": null,
+  "dest": "Corso Bolzano",
+  "board": "Monte di Pietà"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "tram",
+  "ligne": "13",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 5.2,
+  "km_direct": 4.3,
+  "trait_max_m": 169,
+  "trait": null,
+  "dest": "Piazza Campanella",
+  "board": "Castello"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "bus",
+  "ligne": "68",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 5.9,
+  "km_direct": 3.9,
+  "trait_max_m": 203,
+  "trait": null,
+  "dest": "Via Cafasso",
+  "board": "Verdi"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "tram",
+  "ligne": "13",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 1.1,
+  "km_direct": 1.4,
+  "trait_max_m": 83,
+  "trait": null,
+  "dest": "Piazza Gran Madre",
+  "board": "Castello"
+ },
+ {
+  "pays": "Italie",
+  "ville": "Turin",
+  "transport": "bus",
+  "ligne": "Star 1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 2.5,
+  "km_direct": 1,
+  "trait_max_m": 152,
+  "trait": null,
+  "dest": "Corso Farini",
+  "board": "Verdi"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "tour_bus": {
+   "lignes": 475,
+   "actives": 415,
+   "departs": 48,
+   "tour": true,
+   "bus": [
+    "65",
+    "158",
+    "1"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 67,
+   "avec_ordre_bus": 41,
+   "avec_ligne_bus": 41,
+   "trajets_ici": 55,
+   "trajets_ici_charges": 55,
+   "arrets_par_trajet": [
+    18,
+    37,
+    14,
+    14,
+    38,
+    16,
+    19,
+    17
+   ],
+   "ex": [
+    {
+     "n": "Arrêt de bus",
+     "od": [
+      [
+       "bus|M1|#0072CE|Empresa Municipal de Transportes de Madrid|Bus M1: Glorieta de Embajadores → Puerta del Sol-Sevilla",
+       1760834,
+       15
+      ],
+      [
+       "bus|M1|#0072CE|Empresa Municipal de Transportes de Madrid|Bus M1: Puerta del Sol-Sevilla → Glorieta de Embajadores",
+       1760835,
+       1
+      ]
+     ]
+    },
+    {
+     "n": "Plaza Mayor",
+     "od": [
+      [
+       "bus|18|#0072CE|Empresa Municipal de Transportes de Madrid|Bus 18: Plaza Mayor → Villaverde Cruce",
+       1760626,
+       0
+      ],
+      [
+       "bus|18|#0072CE|Empresa Municipal de Transportes de Madrid|Bus 18: Villaverde Cruce → Plaza Mayor",
+       1760627,
+       65
+      ],
+      [
+       "bus|23|#0072CE|Empresa Municipal de Transportes de Madrid|Bus 23: Plaza Mayor → Villaverde Cruce",
+       1760645,
+       0
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "metro",
+  "ligne": "L2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 9.2,
+  "km_direct": 8.5,
+  "trait_max_m": 1340,
+  "trait": null,
+  "dest": "Las Rosas",
+  "board": "Sol"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "train",
+  "ligne": "C-4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 28.1,
+  "km_direct": 25.9,
+  "trait_max_m": 7176,
+  "trait": null,
+  "dest": "Colmenar Viejo",
+  "board": "Sol"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "bus",
+  "ligne": "34",
+  "dest": "Plaza de Cibeles",
+  "ecartee": 1
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "metro",
+  "ligne": "L2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 3.7,
+  "km_direct": 3.2,
+  "trait_max_m": 737,
+  "trait": null,
+  "dest": "Cuatro Caminos",
+  "board": "Sol"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "train",
+  "ligne": "C-3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 46.7,
+  "km_direct": 42.8,
+  "trait_max_m": 13746,
+  "trait": null,
+  "dest": "Aranjuez",
+  "board": "Sol"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "bus",
+  "ligne": "M3",
+  "dest": "Sol / Sevilla",
+  "ecartee": 1
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "train",
+  "ligne": "C-4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 20.6,
+  "km_direct": 15.5,
+  "trait_max_m": 4857,
+  "trait": null,
+  "dest": "Alcobendas - S.S. de los Reyes",
+  "board": "Sol"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "bus",
+  "ligne": "133",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 38,
+  "arrets_ligne": 39,
+  "km": 15.3,
+  "km_direct": 8.1,
+  "trait_max_m": 1046,
+  "trait": null,
+  "dest": "Mirasierra",
+  "board": "Arrêt de bus"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "train",
+  "ligne": "C-3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 6.5,
+  "km_direct": 6.5,
+  "trait_max_m": 3263,
+  "trait": null,
+  "dest": "Chamartín",
+  "board": "Sol"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Madrid",
+  "transport": "bus",
+  "ligne": "N20",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 32,
+  "arrets_ligne": 32,
+  "km": 12.1,
+  "km_direct": 8.3,
+  "trait_max_m": 542,
+  "trait": null,
+  "dest": "Pitis",
+  "board": "Arrêt de bus"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "tour_bus": {
+   "lignes": 444,
+   "actives": 395,
+   "departs": 65,
+   "tour": true,
+   "bus": [
+    "D50",
+    "H14",
+    "H16"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 132,
+   "avec_ordre_bus": 100,
+   "avec_ligne_bus": 100,
+   "trajets_ici": 145,
+   "trajets_ici_charges": 94,
+   "arrets_par_trajet": [
+    24,
+    17,
+    23,
+    16,
+    18,
+    37,
+    37,
+    42
+   ],
+   "ex": [
+    {
+     "n": "Pl. Catalunya - Portal de l'Àngel",
+     "od": [
+      [
+       "bus|55|#d02e26|Autoritat del Transport Metropolità de l'Àrea de Barcelona|55: Parc de Montjuïc => Pl. Urquinaona",
+       7849967,
+       31
+      ],
+      [
+       "bus|59|#d02e26|Autoritat del Transport Metropolità de l'Àrea de Barcelona|59: Pl. Reina Maria Cristina => Poblenou",
+       7857239,
+       36
+      ],
+      [
+       "bus|H16|#283583|Autoritat del Transport Metropolità de l'Àrea de Barcelona|H16: Pg. Zona Franca => Fòrum Campus Besòs",
+       6062053,
+       33
+      ]
+     ]
+    },
+    {
+     "n": "Plaça de Catalunya",
+     "od": [
+      [
+       "bus|101|#305f92|Barcelona Bus Turístic|101: Barcelona Bus Turístic - Ruta Blava",
+       1076404,
+       1
+      ],
+      [
+       "bus|101|#305f92|Barcelona Bus Turístic|101: Barcelona Bus Turístic - Ruta Blava",
+       1076404,
+       27
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "metro",
+  "ligne": "L3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 7.1,
+  "km_direct": 4.9,
+  "trait_max_m": 757,
+  "trait": null,
+  "dest": "Zona Universitària",
+  "board": "Catalunya"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "train",
+  "ligne": "R13",
+  "flags": [
+   "ligne_droite"
+  ],
+  "diag_trait": null,
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 1.9,
+  "km_direct": 1.9,
+  "trait_max_m": 1923,
+  "trait": null,
+  "dest": "Barcelona-Estació de França",
+  "board": "Barcelona-Passeig de Gràcia",
+  "image": "fr-it-es-145.jpg"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "bus",
+  "ligne": "N15",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 55,
+  "arrets_ligne": 55,
+  "km": 18.7,
+  "km_direct": 9.5,
+  "trait_max_m": 706,
+  "trait": null,
+  "dest": "St. Joan D. (Torreblanca)",
+  "board": "Pl Catalunya - Rambla Catalunya"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "metro",
+  "ligne": "L4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 7.9,
+  "km_direct": 4.9,
+  "trait_max_m": 943,
+  "trait": null,
+  "dest": "La Pau",
+  "board": "Passeig de Gràcia"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "train",
+  "ligne": "R14",
+  "dest": "Lleida-Pirineus",
+  "ecartee": 1
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "bus",
+  "ligne": "V13",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 18,
+  "arrets_ligne": 18,
+  "km": 5.6,
+  "km_direct": 4.3,
+  "trait_max_m": 184,
+  "trait": null,
+  "dest": "Av. Tibidabo",
+  "board": "Pl. Catalunya - Bergara"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "metro",
+  "ligne": "L7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 3.8,
+  "km_direct": 3.7,
+  "trait_max_m": 1162,
+  "trait": null,
+  "dest": "Avinguda Tibidabo",
+  "board": "Barcelona-Plaça Catalunya"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "train",
+  "ligne": "R1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 19,
+  "km": 68.1,
+  "km_direct": 59.9,
+  "trait_max_m": 14074,
+  "trait": null,
+  "dest": "Maçanet-Massanes",
+  "board": "Barcelona-Plaça de Catalunya"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "bus",
+  "ligne": "808",
+  "dest": "Barcelona",
+  "ecartee": 1
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Barcelone",
+  "transport": "metro",
+  "ligne": "L6",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 4.4,
+  "km_direct": 3.8,
+  "trait_max_m": 1174,
+  "trait": null,
+  "dest": "Sarrià",
+  "board": "Barcelona-Plaça Catalunya"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "tour_bus": {
+   "lignes": 305,
+   "actives": 305,
+   "departs": 113,
+   "tour": true,
+   "bus": [
+    "58",
+    "C3",
+    "31"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 34,
+   "avec_ordre_bus": 29,
+   "avec_ligne_bus": 29,
+   "trajets_ici": 68,
+   "trajets_ici_charges": 69,
+   "arrets_par_trajet": [
+    18,
+    25,
+    17,
+    24,
+    32,
+    28,
+    30,
+    29
+   ],
+   "ex": [
+    {
+     "n": "Marqués de Dosaigües",
+     "od": [
+      [
+       "bus|16|#ED222E|EMT|Bus 16: Vinalesa => Poeta Querol",
+       1588610,
+       23
+      ],
+      [
+       "bus|26||EMT|Bus 26: Moncada/Alfara => Poeta Querol",
+       9786931,
+       31
+      ],
+      [
+       "bus|6|#ED222E|EMT|Bus 6: Torrefiel => Hospital la Fe",
+       9832622,
+       15
+      ]
+     ]
+    },
+    {
+     "n": "Pascual i Genís - Roger de Llòria",
+     "od": [
+      [
+       "bus|14|#ED222E|EMT|Bus 14: Estació del Nord => Castellar",
+       9934783,
+       1
+      ],
+      [
+       "bus|35|#ED222E|EMT|Bus 35: Estació del Nord => C. Arts i Ciències/I. Canàries",
+       2218584,
+       1
+      ],
+      [
+       "bus|6|#ED222E|EMT|Bus 6: Torrefiel => Hospital la Fe",
+       9832622,
+       17
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "metro",
+  "ligne": "7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 3.1,
+  "km_direct": 2.8,
+  "trait_max_m": 743,
+  "trait": null,
+  "dest": "Marítim",
+  "board": "Colón"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "train",
+  "ligne": "C-5",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 67.9,
+  "km_direct": 55.9,
+  "trait_max_m": 23916,
+  "trait": null,
+  "dest": "Caudiel",
+  "board": "València - Nord"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "tram",
+  "ligne": "10",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 4.9,
+  "km_direct": 4,
+  "trait_max_m": 816,
+  "trait": null,
+  "dest": "Natzaret",
+  "board": "Alacant"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "bus",
+  "ligne": "191",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 3.7,
+  "km_direct": 2.2,
+  "trait_max_m": 186,
+  "trait": null,
+  "dest": "València",
+  "board": "València, Ferran el Catòlic (parell) - Àngel Guimerà"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "metro",
+  "ligne": "9",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 18.1,
+  "km_direct": 17.7,
+  "trait_max_m": 3375,
+  "trait": null,
+  "dest": "Riba-roja de Túria",
+  "board": "Xàtiva"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "train",
+  "ligne": "50",
+  "dest": "Tortosa",
+  "ecartee": 1
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "tram",
+  "ligne": "10",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 3.1,
+  "km_direct": 2.5,
+  "trait_max_m": 328,
+  "trait": null,
+  "dest": "Ciutat Arts i Ciències - Justícia",
+  "board": "Alacant"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "bus",
+  "ligne": "435A",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 2.2,
+  "km_direct": 2,
+  "trait_max_m": 181,
+  "trait": null,
+  "dest": "València",
+  "board": "València, Ramón y Cajal 28"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "metro",
+  "ligne": "2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 9.9,
+  "km_direct": 8.6,
+  "trait_max_m": 2061,
+  "trait": null,
+  "dest": "Torrent Avinguda",
+  "board": "Plaça Espanya"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Valence",
+  "transport": "train",
+  "ligne": "C-1",
+  "flags": [
+   "arrets_oublies"
+  ],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 13,
+  "km": 60.5,
+  "km_direct": 57.3,
+  "trait_max_m": 11399,
+  "trait": null,
+  "dest": "Gandia",
+  "board": "València - Estació del Nord",
+  "image": "fr-it-es-164.jpg"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "tour_bus": {
+   "lignes": 125,
+   "actives": 123,
+   "departs": 32,
+   "tour": true,
+   "bus": [
+    "1",
+    "13",
+    "27"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 32,
+   "avec_ordre_bus": 30,
+   "avec_ligne_bus": 30,
+   "trajets_ici": 13,
+   "trajets_ici_charges": 13,
+   "arrets_par_trajet": [
+    20,
+    18,
+    22,
+    21,
+    24,
+    27,
+    18,
+    22
+   ],
+   "ex": [
+    {
+     "n": "Menéndez Pelayo (Puerta de La Carne)",
+     "od": [
+      [
+       "bus|1||Transportes Urbanos de Sevilla|01: Polígono Norte -> Hospital Virgen del Rocío",
+       3210279,
+       27
+      ],
+      [
+       "bus|21||Transportes Urbanos de Sevilla|21: Polígono San Pablo -> Plaza de Armas",
+       12154845,
+       29
+      ],
+      [
+       "bus|A1 Nocturno||Nocturno|A1 Pino Montano - Prado San Sebastián",
+       2103393,
+       48
+      ]
+     ]
+    },
+    {
+     "n": "Recaredo (Puerta Osario)",
+     "od": [
+      [
+       "bus|24||Transportes Urbanos de Sevilla|24: Ponce de León -> Juan XXIII -> Palmete",
+       1102752,
+       3
+      ],
+      [
+       "bus|27||Transportes Urbanos de Sevilla|27: Plaza del Duque -> Sevilla Este",
+       1928167,
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "train",
+  "ligne": "C-5",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 6.8,
+  "km_direct": 6.6,
+  "trait_max_m": 3460,
+  "trait": null,
+  "dest": "Jardines de Hércules",
+  "board": "Sevilla - Santa Justa Vía 9"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "bus",
+  "ligne": "21",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 4.1,
+  "km_direct": 2.7,
+  "trait_max_m": 183,
+  "trait": null,
+  "dest": "Polígono San Pablo",
+  "board": "La Florida"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "train",
+  "ligne": "C-1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 29.8,
+  "km_direct": 28.3,
+  "trait_max_m": 14970,
+  "trait": null,
+  "dest": "Utrera",
+  "board": "Sevilla - Santa Justa Vía 9"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "bus",
+  "ligne": "11",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 3.3,
+  "km_direct": 2.4,
+  "trait_max_m": 151,
+  "trait": null,
+  "dest": "Los Príncipes",
+  "board": "Plaza Ponce de León"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "train",
+  "ligne": "C-3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 70.5,
+  "km_direct": 64.4,
+  "trait_max_m": 19924,
+  "trait": null,
+  "dest": "Cazalla - Constantina",
+  "board": "Sevilla - Santa Justa Vía 9"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "bus",
+  "ligne": "15",
+  "dest": "Ponce de León",
+  "ecartee": 1
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "train",
+  "ligne": "C-2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 8.7,
+  "km_direct": 3.5,
+  "trait_max_m": 4606,
+  "trait": null,
+  "dest": "Cartuja",
+  "board": "Sevilla - Santa Justa Vía 9"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "bus",
+  "ligne": "20",
+  "dest": "Polígono San Pablo",
+  "ecartee": 1
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "bus",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 2.8,
+  "km_direct": 2.4,
+  "trait_max_m": 211,
+  "trait": null,
+  "dest": "Polígono Norte",
+  "board": "Recaredo (Puerta Carmona)"
+ },
+ {
+  "pays": "Espagne",
+  "ville": "Séville",
+  "transport": "bus",
+  "ligne": "24",
+  "dest": "Palmete",
+  "ecartee": 1
+ }
+]

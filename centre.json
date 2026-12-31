@@ -1,0 +1,2553 @@
+[
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "tour_bus": {
+   "lignes": 178,
+   "actives": 132,
+   "departs": 13,
+   "tour": true,
+   "bus": [
+    "200",
+    "142",
+    "300"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 29,
+   "avec_ordre_bus": 15,
+   "avec_ligne_bus": 15,
+   "trajets_ici": 19,
+   "trajets_ici_charges": 21,
+   "arrets_par_trajet": [
+    26,
+    23,
+    26,
+    22,
+    26,
+    4,
+    30,
+    24
+   ],
+   "ex": [
+    {
+     "n": "S+U Alexanderplatz/Memhardstraße",
+     "od": [
+      [
+       "bus|100|#95276E|Verkehrsverbund Berlin-Brandenburg|Bus 100: S+U Zoologischer Garten => S+U Alexanderplatz",
+       1900691,
+       17
+      ],
+      [
+       "bus|200|#95276E|Verkehrsverbund Berlin-Brandenburg|Bus 200: S+U Zoologischer Garten => Prenzlauer Berg, Michelangelostraße",
+       1986098,
+       17
+      ],
+      [
+       "bus|N5||Verkehrsverbund Berlin-Brandenburg|Bus N5: S+U Hauptbahnhof => Hellersdorf, Riesaer Straße",
+       2211985,
+       9
+      ]
+     ]
+    },
+    {
+     "n": "Spandauer Straße/Marienkirche",
+     "od": [
+      [
+       "bus|100|#95276E|Verkehrsverbund Berlin-Brandenburg|Bus 100: S+U Zoologischer Garten => S+U Alexanderplatz",
+       1900691,
+       16
+      ],
+      [
+       "bus|200|#95276E|Verkehrsverbund Berlin-Brandenburg|Bus 200: S+U Zoologischer Garten => Prenzlauer Berg, Michelangelostraße",
+       1986098,
+       16
+      ],
+      [
+       "bus|N2|#595B62|Verkehrsverbund Berlin-Brandenburg|Bus N2: U Ruhleben => S+U Pankow",
+       28286,
+       36
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "metro",
+  "ligne": "U2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 22,
+  "arrets_ligne": 22,
+  "km": 14.3,
+  "km_direct": 11.6,
+  "trait_max_m": 1148,
+  "trait": null,
+  "dest": "U Ruhleben",
+  "board": "Klosterstraße"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "train",
+  "ligne": "RB23",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 35.4,
+  "km_direct": 32.2,
+  "trait_max_m": 14097,
+  "trait": null,
+  "dest": "Golm",
+  "board": "Berlin Alexanderplatz"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "tram",
+  "ligne": "M2",
+  "dest": "S+U Alexanderplatz",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "bus",
+  "ligne": "300",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 3.6,
+  "km_direct": 2.7,
+  "trait_max_m": 171,
+  "trait": null,
+  "dest": "Tiergarten, Philharmonie Süd",
+  "board": "U Rotes Rathaus"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "metro",
+  "ligne": "U8",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 11,
+  "km_direct": 9.7,
+  "trait_max_m": 1119,
+  "trait": null,
+  "dest": "S+U Wittenau",
+  "board": "Alexanderplatz"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "train",
+  "ligne": "RE7",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 113.3,
+  "km_direct": 109.7,
+  "trait_max_m": 48849,
+  "trait": [
+   [
+    52.18671,
+    12.75828
+   ],
+   [
+    51.88395,
+    12.23702
+   ]
+  ],
+  "dest": "Dessau Hbf",
+  "board": "Berlin Alexanderplatz",
+  "image": "centre-006.jpg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "tram",
+  "ligne": "M4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 22,
+  "arrets_ligne": 22,
+  "km": 10.3,
+  "km_direct": 8.4,
+  "trait_max_m": 750,
+  "trait": null,
+  "dest": "Hohenschönhausen, Zingster Straße",
+  "board": "Spandauer Straße/Marienkirche"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "bus",
+  "ligne": "N232",
+  "dest": "Praha, ÚAN Florenc",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "metro",
+  "ligne": "U8",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 6.5,
+  "km_direct": 6.1,
+  "trait_max_m": 873,
+  "trait": null,
+  "dest": "S+U Hermannstraße",
+  "board": "Alexanderplatz"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Berlin",
+  "transport": "train",
+  "ligne": "RB14",
+  "flags": [
+   "ligne_droite"
+  ],
+  "diag_trait": null,
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 2,
+  "km_direct": 2,
+  "trait_max_m": 2009,
+  "trait": null,
+  "dest": "Berlin Ostbahnhof",
+  "board": "Berlin Alexanderplatz",
+  "image": "centre-010.jpg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "tour_bus": {
+   "lignes": 270,
+   "actives": 227,
+   "departs": 4,
+   "tour": true,
+   "bus": [
+    "132",
+    "62",
+    "52"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 24,
+   "avec_ordre_bus": 9,
+   "avec_ligne_bus": 9,
+   "trajets_ici": 4,
+   "trajets_ici_charges": 4,
+   "arrets_par_trajet": [
+    21,
+    23,
+    19,
+    17
+   ],
+   "ex": [
+    {
+     "n": "Isartor",
+     "od": [
+      [
+       "bus|132|#000000|Münchner VerkehrsVerbund|Bus 132: Forstenrieder Park => Isartor (U)",
+       3657886,
+       32
+      ]
+     ]
+    },
+    {
+     "n": "Isartor/Zweibrückenstraße",
+     "od": [
+      [
+       "bus|132|#000000|Münchner VerkehrsVerbund|Bus 132: Isartor/Zweibrückenstraße => Forstenrieder Park",
+       3657887,
+       0
+      ],
+      [
+       "bus|52|#000000|Münchner VerkehrsVerbund|Bus 52: Marienplatz (U/S) => Tierpark Hellabrunn",
+       1973755,
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "metro",
+  "ligne": "U1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 3.9,
+  "km_direct": 3.6,
+  "trait_max_m": 1056,
+  "trait": null,
+  "dest": "Mangfallplatz",
+  "board": "Fraunhoferstraße"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "train",
+  "ligne": "S6",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 19,
+  "arrets_ligne": 20,
+  "km": 40.6,
+  "km_direct": 34.1,
+  "trait_max_m": 7436,
+  "trait": null,
+  "dest": "Tutzing",
+  "board": "Isartor"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "tram",
+  "ligne": "21",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 4,
+  "km_direct": 3.8,
+  "trait_max_m": 219,
+  "trait": null,
+  "dest": "Berg am Laim Bahnhof",
+  "board": "Kammerspiele"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "bus",
+  "ligne": "62",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 3.2,
+  "km_direct": 2.3,
+  "trait_max_m": 138,
+  "trait": null,
+  "dest": "Ostbahnhof (S/U/R)",
+  "board": "Viktualienmarkt"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "metro",
+  "ligne": "U1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 7.6,
+  "km_direct": 6.8,
+  "trait_max_m": 1037,
+  "trait": null,
+  "dest": "Olympia-Einkaufszentrum",
+  "board": "Fraunhoferstraße"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "train",
+  "ligne": "S1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 2.9,
+  "km_direct": 2.4,
+  "trait_max_m": 1034,
+  "trait": null,
+  "dest": "Leuchtenbergring",
+  "board": "Isartor"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "tram",
+  "ligne": "N27",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 6.7,
+  "km_direct": 5.3,
+  "trait_max_m": 719,
+  "trait": null,
+  "dest": "Petuelring (U)",
+  "board": "Fraunhoferstraße"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "bus",
+  "ligne": "132",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 31,
+  "arrets_ligne": 31,
+  "km": 11.8,
+  "km_direct": 9.4,
+  "trait_max_m": 968,
+  "trait": null,
+  "dest": "Forstenrieder Park",
+  "board": "Isartor/Zweibrückenstraße"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "metro",
+  "ligne": "U3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 10.1,
+  "km_direct": 8.9,
+  "trait_max_m": 1187,
+  "trait": null,
+  "dest": "Fürstenried West",
+  "board": "Marienplatz"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Munich",
+  "transport": "train",
+  "ligne": "S8",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 20,
+  "arrets_ligne": 21,
+  "km": 38.4,
+  "km_direct": 34.1,
+  "trait_max_m": 5153,
+  "trait": null,
+  "dest": "Herrsching",
+  "board": "Isartor"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "tour_bus": {
+   "lignes": 190,
+   "actives": 161,
+   "departs": 45,
+   "tour": true,
+   "bus": [
+    "5",
+    "105",
+    "3"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 45,
+   "avec_ordre_bus": 30,
+   "avec_ligne_bus": 30,
+   "trajets_ici": 41,
+   "trajets_ici_charges": 44,
+   "arrets_par_trajet": [
+    26,
+    23,
+    17,
+    25,
+    25,
+    17,
+    28,
+    30
+   ],
+   "ex": [
+    {
+     "n": "Speersort",
+     "od": [
+      [
+       "bus|105|red|Hamburger Verkehrsverbund|Bus 105: Lufthansa-Basis (Haupteingang) => Brandstwiete",
+       19926729,
+       49
+      ],
+      [
+       "bus|19|red|Hamburger Verkehrsverbund|MetroBus 19: U Alsterdorf => Osakaallee (Überseequartier)",
+       69704,
+       41
+      ],
+      [
+       "bus|3|red|Hamburger Verkehrsverbund|MetroBus 3: Schenefeld, Schenefelder Platz => Rathausmarkt (Petrikirche)",
+       10512336,
+       51
+      ]
+     ]
+    },
+    {
+     "n": "Speersort",
+     "od": [
+      [
+       "bus|105|red|Hamburger Verkehrsverbund|Bus 105: Brandstwiete => Lufthansa-Basis (Haupteingang)",
+       19930074,
+       2
+      ],
+      [
+       "bus|19|red|Hamburger Verkehrsverbund|MetroBus 19: Am Sandtorpark (Überseequartier) => U Alsterdorf",
+       7868436,
+       8
+      ],
+      [
+       "bus|606|black|Hamburger Verkehrsverbund|Nachtbus 606: Hauptbahnhof/ZOB => U Langenhorn Markt",
+       1749556,
+       8
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "metro",
+  "ligne": "U4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 7.9,
+  "km_direct": 7.5,
+  "trait_max_m": 1300,
+  "trait": null,
+  "dest": "Billstedt",
+  "board": "Jungfernstieg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "train",
+  "ligne": "RE4",
+  "dest": "Hamburg",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "bus",
+  "ligne": "601",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 63,
+  "arrets_ligne": 63,
+  "km": 32.6,
+  "km_direct": 19.5,
+  "trait_max_m": 1881,
+  "trait": null,
+  "dest": "S Wedel",
+  "board": "Rathausmarkt"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "metro",
+  "ligne": "U3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 6.2,
+  "km_direct": 5.2,
+  "trait_max_m": 926,
+  "trait": null,
+  "dest": "Barmbek",
+  "board": "Rathaus"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "train",
+  "ligne": "FLX 20",
+  "flags": [
+   "ligne_droite"
+  ],
+  "diag_trait": null,
+  "arrets": 2,
+  "arrets_ligne": 2,
+  "km": 4.7,
+  "km_direct": 4.7,
+  "trait_max_m": 4735,
+  "trait": null,
+  "dest": "Hamburg",
+  "board": "Hamburg Hauptbahnhof",
+  "image": "centre-027.jpg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "bus",
+  "ligne": "16",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 23,
+  "arrets_ligne": 23,
+  "km": 10.7,
+  "km_direct": 9.2,
+  "trait_max_m": 226,
+  "trait": null,
+  "dest": "EEZ (Julius-Brecht-Straße)",
+  "board": "Domstraße"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "metro",
+  "ligne": "U1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 20,
+  "arrets_ligne": 20,
+  "km": 20.2,
+  "km_direct": 17.2,
+  "trait_max_m": 1601,
+  "trait": null,
+  "dest": "Norderstedt Mitte",
+  "board": "Jungfernstieg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "train",
+  "ligne": "RB41",
+  "dest": "Hamburg",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "bus",
+  "ligne": "X35",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 5,
+   "points": 88,
+   "pres_A": 323,
+   "pres_B": 27
+  },
+  "arrets": 20,
+  "arrets_ligne": 20,
+  "km": 14.7,
+  "km_direct": 13.2,
+  "trait_max_m": 3127,
+  "trait": [
+   [
+    53.56012,
+    10.06223
+   ],
+   [
+    53.57051,
+    10.10621
+   ]
+  ],
+  "dest": "Sorenkoppel",
+  "board": "Speersort",
+  "image": "centre-031.jpg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Hambourg",
+  "transport": "metro",
+  "ligne": "U4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 3.3,
+  "km_direct": 2.8,
+  "trait_max_m": 1461,
+  "trait": null,
+  "dest": "Elbbrücken",
+  "board": "Jungfernstieg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "tour_bus": {
+   "lignes": 96,
+   "actives": 95,
+   "departs": 13,
+   "tour": true,
+   "bus": [
+    "Kölner City ",
+    "133",
+    "132"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 16,
+   "avec_ordre_bus": 7,
+   "avec_ligne_bus": 7,
+   "trajets_ici": 19,
+   "trajets_ici_charges": 20,
+   "arrets_par_trajet": [
+    12,
+    12,
+    14,
+    14,
+    10,
+    5,
+    14,
+    13
+   ],
+   "ex": [
+    {
+     "n": "CityTour Haltestelle 3: Gürzenich / Hard Rock Cafe",
+     "od": [
+      [
+       "bus|Kölner City Tour||tourism|Kölner CityTour",
+       165867,
+       3
+      ]
+     ]
+    },
+    {
+     "n": "Heumarkt",
+     "od": [
+      [
+       "bus|260||VRS|Bus 260: Remscheid => Köln",
+       166090,
+       63
+      ],
+      [
+       "bus|SB25||VRS|Bus SB25: Leichlingen => Köln",
+       20169338,
+       39
+      ],
+      [
+       "bus|SB25||VRS|Bus SB25: Solingen => Köln",
+       15717712,
+       75
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "train",
+  "ligne": "ICE 43",
+  "dest": "Basel",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "tram",
+  "ligne": "9",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 4,
+  "km_direct": 4.2,
+  "trait_max_m": 168,
+  "trait": null,
+  "dest": "Sülz",
+  "board": "Heumarkt"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "bus",
+  "ligne": "133",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 5.6,
+  "km_direct": 4,
+  "trait_max_m": 498,
+  "trait": null,
+  "dest": "Zollstock Südfriedhof",
+  "board": "Heumarkt"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "train",
+  "ligne": "RE7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 52.7,
+  "km_direct": 50.3,
+  "trait_max_m": 20090,
+  "trait": null,
+  "dest": "Krefeld",
+  "board": "Gare"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "tram",
+  "ligne": "18",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 3.3,
+  "km_direct": 5.1,
+  "trait_max_m": 266,
+  "trait": null,
+  "dest": "Köln Buchheim Herler Straße",
+  "board": "Dom/Hbf"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "bus",
+  "ligne": "SB40",
+  "dest": "Köln Hbf",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "train",
+  "ligne": "ES",
+  "dest": "Milano Porta Garibaldi",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "tram",
+  "ligne": "4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 5.2,
+  "km_direct": 6.4,
+  "trait_max_m": 1591,
+  "trait": null,
+  "dest": "Bocklemünd",
+  "board": "Appellhofplatz"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "bus",
+  "ligne": "132",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 27,
+  "arrets_ligne": 27,
+  "km": 12.7,
+  "km_direct": 9.4,
+  "trait_max_m": 748,
+  "trait": null,
+  "dest": "Meschenich Frankenstraße",
+  "board": "Heumarkt"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Cologne",
+  "transport": "train",
+  "ligne": "FLX 30",
+  "dest": "Köln",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "tour_bus": {
+   "lignes": 135,
+   "actives": 110,
+   "departs": 9,
+   "tour": true,
+   "bus": [
+    "30",
+    "M32",
+    "M36"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 42,
+   "avec_ordre_bus": 23,
+   "avec_ligne_bus": 23,
+   "trajets_ici": 16,
+   "trajets_ici_charges": 17,
+   "arrets_par_trajet": [
+    26,
+    28,
+    21,
+    21,
+    25,
+    22,
+    22,
+    29
+   ],
+   "ex": [
+    {
+     "n": "Schöne Aussicht",
+     "od": [
+      [
+       "bus|30||Rhein-Main-Verkehrsverbund|Bus 30: Hainer Weg => Bad Vilbel, Bahnhof",
+       72675,
+       17
+      ],
+      [
+       "bus|30||Rhein-Main-Verkehrsverbund|Bus 30: Hainer Weg => Unfallklinik",
+       1878380,
+       17
+      ],
+      [
+       "bus|M36||Rhein-Main-Verkehrsverbund|Bus M36: Hainer Weg => Westbahnhof",
+       72674,
+       17
+      ]
+     ]
+    },
+    {
+     "n": "Schöne Aussicht",
+     "od": [
+      [
+       "bus|30||Rhein-Main-Verkehrsverbund|Bus 30: Bad Vilbel, Bahnhof => Hainer Weg",
+       1856402,
+       28
+      ],
+      [
+       "bus|30||Rhein-Main-Verkehrsverbund|Bus 30: Unfallklinik => Hainer Weg",
+       1878379,
+       15
+      ],
+      [
+       "bus|M36||Rhein-Main-Verkehrsverbund|Bus M36: Westbahnhof => Hainer Weg",
+       2221551,
+       33
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "metro",
+  "ligne": "U3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 2,
+  "km_direct": 1.7,
+  "trait_max_m": 857,
+  "trait": null,
+  "dest": "Südbahnhof",
+  "board": "Hauptwache"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "train",
+  "ligne": "S4",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 3.1,
+  "km_direct": 1.7,
+  "trait_max_m": 1201,
+  "trait": null,
+  "dest": "Frankfurt (Main) Süd",
+  "board": "Hauptwache"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "tram",
+  "ligne": "14",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 3.3,
+  "km_direct": 3,
+  "trait_max_m": 1304,
+  "trait": null,
+  "dest": "Ernst-May-Platz",
+  "board": "Römer/Paulskirche"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "bus",
+  "ligne": "n71",
+  "dest": "Ffm Konstablerwache",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "metro",
+  "ligne": "U2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 13.2,
+  "km_direct": 11.4,
+  "trait_max_m": 2259,
+  "trait": null,
+  "dest": "Bad Homburg Gonzenheim",
+  "board": "Hauptwache"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "train",
+  "ligne": "S6",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 22.5,
+  "km_direct": 20.3,
+  "trait_max_m": 3424,
+  "trait": null,
+  "dest": "Darmstadt",
+  "board": "Hauptwache"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "tram",
+  "ligne": "19",
+  "dest": "Südbahnhof",
+  "ecartee": 1
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "bus",
+  "ligne": "n96",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 7,
+   "points": 115,
+   "pres_A": 0,
+   "pres_B": 77
+  },
+  "arrets": 26,
+  "arrets_ligne": 26,
+  "km": 28.6,
+  "km_direct": 8.9,
+  "trait_max_m": 2806,
+  "trait": [
+   [
+    50.11486,
+    8.68793
+   ],
+   [
+    50.13932,
+    8.69844
+   ]
+  ],
+  "dest": "Bad Vilbel Bahnhof",
+  "board": "Konstablerwache",
+  "image": "centre-052.jpg"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "metro",
+  "ligne": "U8",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 9.5,
+  "km_direct": 8,
+  "trait_max_m": 960,
+  "trait": null,
+  "dest": "Riedberg",
+  "board": "Hauptwache"
+ },
+ {
+  "pays": "Allemagne",
+  "ville": "Francfort",
+  "transport": "train",
+  "ligne": "S8",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 45.4,
+  "km_direct": 31.4,
+  "trait_max_m": 7869,
+  "trait": null,
+  "dest": "Wiesbaden",
+  "board": "Frankfurt Hauptwache"
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "tour_bus": {
+   "lignes": 281,
+   "actives": 224,
+   "departs": 8,
+   "tour": true,
+   "bus": [
+    "46",
+    "33",
+    "31"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 81,
+   "avec_ordre_bus": 24,
+   "avec_ligne_bus": 24,
+   "trajets_ici": 40,
+   "trajets_ici_charges": 40,
+   "arrets_par_trajet": [
+    30,
+    20,
+    26,
+    28,
+    22,
+    26,
+    29,
+    19
+   ],
+   "ex": [
+    {
+     "n": "Bahnhofplatz/HB",
+     "od": [
+      [
+       "bus|31|#A5A2C6|ZVV|Bus 31: Zürich, Hermetschloo → Kienastenwies",
+       1143404,
+       24
+      ],
+      [
+       "bus|N4|#000000|ZVV|Bus N4: Zürich, Bahnhofplatz/HB → Balgrist → Zollikon, Bahnhof",
+       15004506,
+       0
+      ],
+      [
+       "bus|N5|#000000|ZVV|Bus N5: Zürich, Bahnhofplatz/HB → Sihlcity",
+       20004374,
+       0
+      ]
+     ]
+    },
+    {
+     "n": "Haldenegg",
+     "od": [
+      [
+       "bus|N7|#000000|ZVV|Bus N7: Zürich, Bahnhof Stettbach → Bahnhofstrasse/HB",
+       5568837,
+       16
+      ],
+      [
+       "bus|N7|#000000|ZVV|Bus N7: Zürich, Bahnhofstrasse/HB → Bahnhof Stettbach",
+       5568894,
+       2
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "train",
+  "ligne": "IR70",
+  "dest": "Zürich HB",
+  "ecartee": 1
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "tram",
+  "ligne": "2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 3.1,
+  "km_direct": 2.5,
+  "trait_max_m": 568,
+  "trait": null,
+  "dest": "Klusplatz",
+  "board": "Sihlstrasse"
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "bus",
+  "ligne": "108",
+  "dest": "Frankfurt (Main) Hbf",
+  "ecartee": 1
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "train",
+  "ligne": "S21",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 5,
+  "arrets_ligne": 5,
+  "km": 11.6,
+  "km_direct": 8.3,
+  "trait_max_m": 3610,
+  "trait": null,
+  "dest": "Regensdorf-Watt",
+  "board": "Zürich Hauptbahnhof"
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "tram",
+  "ligne": "3",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 5.1,
+  "km_direct": 4.4,
+  "trait_max_m": 841,
+  "trait": null,
+  "dest": "Albisrieden",
+  "board": "Central"
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "bus",
+  "ligne": "N99",
+  "dest": "Paris, Bercy Seine",
+  "ecartee": 1
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "train",
+  "ligne": "IC1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 67.6,
+  "km_direct": 62.9,
+  "trait_max_m": 37783,
+  "trait": null,
+  "dest": "St. Gallen",
+  "board": "Zürich Hauptbahnhof (Löwenstrasse)"
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "tram",
+  "ligne": "7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 18,
+  "arrets_ligne": 18,
+  "km": 8.5,
+  "km_direct": 4.9,
+  "trait_max_m": 1178,
+  "trait": null,
+  "dest": "Bahnhof Stettbach",
+  "board": "Bahnhofstrasse/HB"
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "bus",
+  "ligne": "N91",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 29,
+  "arrets_ligne": 29,
+  "km": 9.7,
+  "km_direct": 8,
+  "trait_max_m": 1013,
+  "trait": null,
+  "dest": "Küsnacht ZH",
+  "board": "Bahnhofstrasse/HB"
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Zurich",
+  "transport": "train",
+  "ligne": "EN 40465",
+  "dest": "Zagreb",
+  "ecartee": 1
+ },
+ {
+  "pays": "Suisse",
+  "ville": "Genève",
+  "tour_bus": {
+   "lignes": 83,
+   "actives": 83,
+   "departs": 81,
+   "tour": true,
+   "bus": [
+    "20",
+    "11",
+    "7"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 0,
+   "avec_ordre_bus": 0,
+   "avec_ligne_bus": 0,
+   "trajets_ici": 0,
+   "trajets_ici_charges": 0,
+   "arrets_par_trajet": [],
+   "ex": []
+  }
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "tour_bus": {
+   "lignes": 207,
+   "actives": 193,
+   "departs": 109,
+   "tour": true,
+   "bus": [
+    "14",
+    "10",
+    "CN1"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 33,
+   "avec_ordre_bus": 26,
+   "avec_ligne_bus": 26,
+   "trajets_ici": 79,
+   "trajets_ici_charges": 79,
+   "arrets_par_trajet": [
+    32,
+    28,
+    34,
+    28,
+    25,
+    33,
+    32,
+    30
+   ],
+   "ex": [
+    {
+     "n": "Centre, Badanstalt",
+     "od": [
+      [
+       "bus|10|#00B7CE|AVL|AVL-10: Bertrange, Belle Étoile => Steinsel, Buergaass",
+       5403102,
+       35
+      ],
+      [
+       "bus|110|#9ACA3C|RGTR|RGTR 110: Kirchberg, Rout Bréck - Pafendall => Mersch, Gare",
+       16674809,
+       5
+      ],
+      [
+       "bus|111|#9ACA3C|RGTR|RGTR 111: Kirchberg, Rout Bréck - Pafendall => Mersch, Gare",
+       6753689,
+       5
+      ]
+     ]
+    },
+    {
+     "n": "Grund, Stadgronn-Bréck",
+     "od": [
+      [
+       "bus|23|#F4A3C8|AVL|AVL-23: Bonnevoie, Demy Schlechter => Eich, Centre Culturel",
+       5402471,
+       36
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "train",
+  "ligne": "CFL-1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 12,
+  "km": 30,
+  "km_direct": 27.2,
+  "trait_max_m": 4954,
+  "trait": null,
+  "dest": "Diekirch",
+  "board": "Pfaffenthal-Kirchberg"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "tram",
+  "ligne": "T1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 14,
+  "arrets_ligne": 14,
+  "km": 11.6,
+  "km_direct": 7.1,
+  "trait_max_m": 721,
+  "trait": null,
+  "dest": "Findel - Luxembourg Airport",
+  "board": "Hamilius"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "bus",
+  "ligne": "19",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 4.2,
+  "km_direct": 2,
+  "trait_max_m": 255,
+  "trait": null,
+  "dest": "Limpertsberg, Neumans Park",
+  "board": "Centre, Gruef"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "train",
+  "ligne": "RE: Rodang",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 51.2,
+  "km_direct": 56.3,
+  "trait_max_m": 10554,
+  "trait": null,
+  "dest": "Troisvierges",
+  "board": "Pfaffenthal-Kirchberg"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "tram",
+  "ligne": "T1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 6.5,
+  "km_direct": 4,
+  "trait_max_m": 356,
+  "trait": null,
+  "dest": "Stadion",
+  "board": "Hamilius"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "bus",
+  "ligne": "30",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 2.1,
+  "km_direct": 1.6,
+  "trait_max_m": 142,
+  "trait": null,
+  "dest": "Limpertsberg, Lycée Michel Lucius",
+  "board": "Centre, Badanstalt"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "train",
+  "ligne": "CFL-1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 51.6,
+  "km_direct": 56.3,
+  "trait_max_m": 10556,
+  "trait": null,
+  "dest": "Troisvierges",
+  "board": "Pfaffenthal-Kirchberg"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "bus",
+  "ligne": "15",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 18,
+  "arrets_ligne": 18,
+  "km": 5.4,
+  "km_direct": 3.1,
+  "trait_max_m": 347,
+  "trait": null,
+  "dest": "Merl, Celtes",
+  "board": "Um Bock"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "train",
+  "ligne": "RE: Pétang",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 14.8,
+  "km_direct": 14.8,
+  "trait_max_m": 13155,
+  "trait": null,
+  "dest": "Mersch",
+  "board": "Pfaffenthal-Kirchberg"
+ },
+ {
+  "pays": "Luxembourg",
+  "ville": "Luxembourg",
+  "transport": "bus",
+  "ligne": "211",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 9,
+   "points": 238,
+   "pres_A": 40,
+   "pres_B": 32
+  },
+  "arrets": 24,
+  "arrets_ligne": 24,
+  "km": 33.4,
+  "km_direct": 29.9,
+  "trait_max_m": 8023,
+  "trait": [
+   [
+    49.63635,
+    6.17546
+   ],
+   [
+    49.69332,
+    6.2444
+   ]
+  ],
+  "dest": "Echternach, Gare Centre",
+  "board": "Limpertsberg, Theater",
+  "image": "centre-077.jpg"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "tour_bus": {
+   "lignes": 363,
+   "actives": 274,
+   "departs": 22,
+   "tour": true,
+   "bus": [
+    "1A",
+    "3A",
+    "2A"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 36,
+   "avec_ordre_bus": 27,
+   "avec_ligne_bus": 27,
+   "trajets_ici": 7,
+   "trajets_ici_charges": 7,
+   "arrets_par_trajet": [
+    8,
+    6,
+    10,
+    7,
+    13,
+    7,
+    12
+   ],
+   "ex": [
+    {
+     "n": "Stephansplatz",
+     "od": [
+      [
+       "bus|1A|#0A295D|VOR|Bus 1A: Schottentor => Stephansplatz",
+       317840,
+       13
+      ],
+      [
+       "bus|1A|#0A295D|VOR|Bus 1A: Stephansplatz => Schottentor",
+       317841,
+       0
+      ],
+      [
+       "bus|2A|#0A295D|VOR|Bus 2A: Obere Augartenstraße => Stephansplatz",
+       317594,
+       16
+      ]
+     ]
+    },
+    {
+     "n": "Habsburgergasse",
+     "od": [
+      [
+       "bus|1A|#0A295D|VOR|Bus 1A: Schottentor => Stephansplatz",
+       317840,
+       7
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "metro",
+  "ligne": "U2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 11.9,
+  "km_direct": 8.2,
+  "trait_max_m": 1127,
+  "trait": null,
+  "dest": "Aspernstraße",
+  "board": "Karlsplatz"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "train",
+  "ligne": "WLB",
+  "dest": "Wien Oper",
+  "ecartee": 1
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "tram",
+  "ligne": "D",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 7.7,
+  "km_direct": 6.4,
+  "trait_max_m": 959,
+  "trait": null,
+  "dest": "Nußdorf",
+  "board": "Oper, Karlsplatz"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "bus",
+  "ligne": "N49",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 28,
+  "arrets_ligne": 28,
+  "km": 10.5,
+  "km_direct": 8.4,
+  "trait_max_m": 598,
+  "trait": null,
+  "dest": "Hütteldorf Bujattigasse",
+  "board": "Oper, Karlsplatz"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "metro",
+  "ligne": "U2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 21,
+  "arrets_ligne": 21,
+  "km": 15.8,
+  "km_direct": 10.7,
+  "trait_max_m": 1415,
+  "trait": null,
+  "dest": "Seestadt",
+  "board": "Karlsplatz"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "train",
+  "ligne": "WLB",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 37,
+  "arrets_ligne": 37,
+  "km": 28.6,
+  "km_direct": 23.9,
+  "trait_max_m": 1772,
+  "trait": null,
+  "dest": "Baden Josefsplatz",
+  "board": "Oper, Karlsplatz"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "tram",
+  "ligne": "2",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 4.3,
+  "km_direct": 3.6,
+  "trait_max_m": 245,
+  "trait": null,
+  "dest": "Friedrich-Engels-Platz",
+  "board": "Schwedenplatz"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "bus",
+  "ligne": "B01",
+  "dest": "Güssing Hauptplatz (nicht über Pin",
+  "ecartee": 1
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "metro",
+  "ligne": "U1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 11,
+  "arrets_ligne": 11,
+  "km": 8.3,
+  "km_direct": 7.6,
+  "trait_max_m": 1127,
+  "trait": null,
+  "dest": "Oberlaa",
+  "board": "Stephansplatz"
+ },
+ {
+  "pays": "Autriche",
+  "ville": "Vienne",
+  "transport": "tram",
+  "ligne": "D",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 3.8,
+  "km_direct": 3.3,
+  "trait_max_m": 230,
+  "trait": null,
+  "dest": "Absberggasse",
+  "board": "Oper, Karlsplatz"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "tour_bus": {
+   "lignes": 279,
+   "actives": 255,
+   "departs": 19,
+   "tour": true,
+   "bus": [
+    "89",
+    "86",
+    "46"
+   ],
+   "avec_tram": false,
+   "arrets_450m": 38,
+   "avec_ordre_bus": 25,
+   "avec_ligne_bus": 25,
+   "trajets_ici": 28,
+   "trajets_ici_charges": 28,
+   "arrets_par_trajet": [
+    30,
+    30,
+    6,
+    7,
+    11,
+    6,
+    10,
+    7
+   ],
+   "ex": [
+    {
+     "n": "Bourse - Beurs",
+     "od": [
+      [
+       "bus|N16|#74C095|IBXL|Bus N16: Gare de Berchem/Station Berchem → Gare Centrale/Centraal Station",
+       8258876,
+       34
+      ]
+     ]
+    },
+    {
+     "n": "Arrêt de bus",
+     "od": [
+      [
+       "bus|N16|#74C095|IBXL|Bus N16: Gare de Berchem/Station Berchem → Gare Centrale/Centraal Station",
+       8258876,
+       33
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "metro",
+  "ligne": "6",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 23,
+  "arrets_ligne": 23,
+  "km": 12.9,
+  "km_direct": 5.1,
+  "trait_max_m": 833,
+  "trait": null,
+  "dest": "Roi Baudouin/Koning Boudewijn",
+  "board": "Rogier"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "train",
+  "ligne": "IC-23",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 11.2,
+  "km_direct": 10.6,
+  "trait_max_m": 9460,
+  "trait": null,
+  "dest": "Brussels Airport-Zaventem",
+  "board": "Bruxelles-Central - Brussel-Centraal"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "tram",
+  "ligne": "93",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 12,
+  "arrets_ligne": 12,
+  "km": 4.2,
+  "km_direct": 3.5,
+  "trait_max_m": 801,
+  "trait": null,
+  "dest": "Legrand",
+  "board": "Parc - Park"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "bus",
+  "ligne": "714",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 23,
+  "arrets_ligne": 23,
+  "km": 28.1,
+  "km_direct": 23.9,
+  "trait_max_m": 1478,
+  "trait": null,
+  "dest": "Aalst Station",
+  "board": "Yser - IJzer"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "metro",
+  "ligne": "6",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 2.1,
+  "km_direct": 2.1,
+  "trait_max_m": 891,
+  "trait": null,
+  "dest": "Elisabeth",
+  "board": "Rogier"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "train",
+  "ligne": "IC-16",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 4.8,
+  "km_direct": 1.4,
+  "trait_max_m": 2328,
+  "trait": null,
+  "dest": "Luxembourg",
+  "board": "Bruxelles-Central - Brussel-Centraal"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "tram",
+  "ligne": "51",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 5.2,
+  "km_direct": 4.4,
+  "trait_max_m": 190,
+  "trait": null,
+  "dest": "Stade/Stadion",
+  "board": "Marguerite Duras"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "bus",
+  "ligne": "N62",
+  "dest": "Brussel Rogier",
+  "ecartee": 1
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "metro",
+  "ligne": "5",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 15,
+  "arrets_ligne": 15,
+  "km": 8.8,
+  "km_direct": 7.2,
+  "trait_max_m": 982,
+  "trait": null,
+  "dest": "Erasme/Erasmus",
+  "board": "De Brouckère"
+ },
+ {
+  "pays": "Belgique",
+  "ville": "Bruxelles",
+  "transport": "train",
+  "ligne": "IC-18",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 7,
+  "arrets_ligne": 7,
+  "km": 94.7,
+  "km_direct": 88.1,
+  "trait_max_m": 87132,
+  "trait": [
+   [
+    50.8382,
+    4.37363
+   ],
+   [
+    50.62422,
+    5.56628
+   ]
+  ],
+  "dest": "Liège-Saint-Lambert",
+  "board": "Bruxelles-Central - Brussel-Centraal",
+  "image": "centre-099.jpg"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "tour_bus": {
+   "lignes": 189,
+   "actives": 143,
+   "departs": 0,
+   "tour": true,
+   "bus": [
+    "tram 14",
+    "tram 24",
+    "tram 7"
+   ],
+   "avec_tram": true,
+   "arrets_450m": 15,
+   "avec_ordre_bus": 6,
+   "avec_ligne_bus": 6,
+   "trajets_ici": 6,
+   "trajets_ici_charges": 10,
+   "arrets_par_trajet": [
+    15,
+    8,
+    32,
+    14,
+    22,
+    22,
+    5,
+    13
+   ],
+   "ex": [
+    {
+     "n": "Waterlooplein",
+     "od": [
+      [
+       "bus|N87||Stadsvervoer Amsterdam|Bus N87: Amsterdam Centraal Station => Amsterdam Bijlmermeer",
+       4589833,
+       11
+      ]
+     ]
+    },
+    {
+     "n": "Amsterdam, Waterlooplein",
+     "od": [
+      [
+       "bus|N87||Stadsvervoer Amsterdam|Bus N87: Amsterdam Centraal Station => Amsterdam Bijlmermeer",
+       4589833,
+       10
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "metro",
+  "ligne": "52",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 4,
+  "arrets_ligne": 4,
+  "km": 4.5,
+  "km_direct": 4.4,
+  "trait_max_m": 1778,
+  "trait": null,
+  "dest": "Noord",
+  "board": "Rokin"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "tram",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 2.3,
+  "km_direct": 2.6,
+  "trait_max_m": 136,
+  "trait": null,
+  "dest": "Amsterdam Azartplein",
+  "board": "Weesperplein"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "bus",
+  "ligne": "42",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 8,
+  "arrets_ligne": 8,
+  "km": 3.1,
+  "km_direct": 2.7,
+  "trait_max_m": 357,
+  "trait": null,
+  "dest": "Amsterdam Cruquius-eiland",
+  "board": "Kadijksplein"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "metro",
+  "ligne": "51",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 1.2,
+  "km_direct": 1.2,
+  "trait_max_m": 681,
+  "trait": null,
+  "dest": "Centraal Station",
+  "board": "Waterlooplein"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "tram",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 22,
+  "arrets_ligne": 22,
+  "km": 11.3,
+  "km_direct": 9.1,
+  "trait_max_m": 1143,
+  "trait": null,
+  "dest": "Amsterdam Osdorp De Aker",
+  "board": "Weesperplein"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "bus",
+  "ligne": "N19",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 6,
+   "points": 145,
+   "pres_A": 96,
+   "pres_B": 9
+  },
+  "arrets": 29,
+  "arrets_ligne": 29,
+  "km": 18.5,
+  "km_direct": 9.4,
+  "trait_max_m": 3611,
+  "trait": [
+   [
+    52.37451,
+    4.90448
+   ],
+   [
+    52.40195,
+    4.93331
+   ]
+  ],
+  "dest": "Zaandam Station",
+  "board": "Prins Hendrikkade",
+  "image": "centre-106.jpg"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "metro",
+  "ligne": "51",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 15.9,
+  "km_direct": 4.8,
+  "trait_max_m": 2026,
+  "trait": null,
+  "dest": "Isolatorweg",
+  "board": "Waterlooplein"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "tram",
+  "ligne": "7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 3.2,
+  "km_direct": 2.9,
+  "trait_max_m": 1079,
+  "trait": null,
+  "dest": "Amsterdam Flevopark",
+  "board": "Weesperplein"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "bus",
+  "ligne": "N93",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 4,
+   "points": 37,
+   "pres_A": 161,
+   "pres_B": 1319
+  },
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 7.7,
+  "km_direct": 5.6,
+  "trait_max_m": 2708,
+  "trait": [
+   [
+    52.36716,
+    4.90226
+   ],
+   [
+    52.38928,
+    4.91937
+   ]
+  ],
+  "dest": "Amsterdam Molenwijk",
+  "board": "Waterlooplein",
+  "image": "centre-109.jpg"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Amsterdam",
+  "transport": "metro",
+  "ligne": "54",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 13,
+  "arrets_ligne": 13,
+  "km": 10.6,
+  "km_direct": 9.7,
+  "trait_max_m": 1331,
+  "trait": null,
+  "dest": "Gein",
+  "board": "Waterlooplein"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "tour_bus": {
+   "lignes": 112,
+   "actives": 90,
+   "departs": 0,
+   "tour": true,
+   "bus": [
+    "tram 11",
+    "32",
+    "tram 8"
+   ],
+   "avec_tram": true,
+   "arrets_450m": 10,
+   "avec_ordre_bus": 0,
+   "avec_ligne_bus": 0,
+   "trajets_ici": 0,
+   "trajets_ici_charges": 0,
+   "arrets_par_trajet": [],
+   "ex": []
+  }
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam Noord",
+  "tour_bus": {
+   "lignes": 112,
+   "actives": 90,
+   "departs": 2,
+   "tour": true,
+   "bus": [
+    "tram 4",
+    "174",
+    "tram 8"
+   ],
+   "avec_tram": true,
+   "arrets_450m": 12,
+   "avec_ordre_bus": 4,
+   "avec_ligne_bus": 4,
+   "trajets_ici": 4,
+   "trajets_ici_charges": 6,
+   "arrets_par_trajet": [
+    23,
+    21,
+    23,
+    7,
+    8,
+    7
+   ],
+   "ex": [
+    {
+     "n": "Noordsingel",
+     "od": [
+      [
+       "bus|38||Bus Rotterdam|Bus 38: Rotterdam Crooswijk => Schiedam Centrum",
+       384207,
+       12
+      ],
+      [
+       "bus|N5||Bus Rotterdam|Bus N5: Rotterdam Centraal => Rotterdam Centraal",
+       10258461,
+       69
+      ]
+     ]
+    },
+    {
+     "n": "Noordsingel",
+     "od": [
+      [
+       "bus|38||Bus Rotterdam|Bus 38: Schiedam Centrum => Rotterdam Crooswijk",
+       384208,
+       27
+      ],
+      [
+       "bus|N1||Bus Rotterdam|Bus N1: Rotterdam Centraal => Rotterdam Centraal",
+       10258464,
+       5
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "metro",
+  "ligne": "D",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 18.9,
+  "km_direct": 14.7,
+  "trait_max_m": 4345,
+  "trait": null,
+  "dest": "De Akkers",
+  "board": "Stadhuis"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "train",
+  "ligne": "ECD",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 6,
+  "arrets_ligne": 6,
+  "km": 121.8,
+  "km_direct": 120.8,
+  "trait_max_m": 78402,
+  "trait": [
+   [
+    51.92498,
+    4.46895
+   ],
+   [
+    51.21634,
+    4.42111
+   ]
+  ],
+  "dest": "Brussel-Zuid/Midi",
+  "board": "Rotterdam Centraal",
+  "image": "centre-114.jpg"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "tram",
+  "ligne": "1",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 28,
+  "arrets_ligne": 28,
+  "km": 13.4,
+  "km_direct": 9.2,
+  "trait_max_m": 343,
+  "trait": null,
+  "dest": "Vlaardingen Holy",
+  "board": "Weena"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "bus",
+  "ligne": "818",
+  "dest": "Charleroi, Rue de la Villette",
+  "ecartee": 1
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "metro",
+  "ligne": "B",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 16,
+  "arrets_ligne": 16,
+  "km": 30,
+  "km_direct": 26.8,
+  "trait_max_m": 8289,
+  "trait": [
+   [
+    51.93278,
+    4.22478
+   ],
+   [
+    51.97704,
+    4.12732
+   ]
+  ],
+  "dest": "Hoek van Holland Strand",
+  "board": "Beurs",
+  "image": "centre-117.jpg"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "train",
+  "ligne": "ICD18",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 55.1,
+  "km_direct": 53.4,
+  "trait_max_m": 47008,
+  "trait": [
+   [
+    51.92536,
+    4.46875
+   ],
+   [
+    52.30945,
+    4.76259
+   ]
+  ],
+  "dest": "Amsterdam Zuid",
+  "board": "Rotterdam Centraal",
+  "image": "centre-118.jpg"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "tram",
+  "ligne": "7",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 10,
+  "arrets_ligne": 10,
+  "km": 3.7,
+  "km_direct": 3.2,
+  "trait_max_m": 248,
+  "trait": null,
+  "dest": "Rotterdam Marconiplein",
+  "board": "Weena"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "bus",
+  "ligne": "44",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 9,
+  "arrets_ligne": 9,
+  "km": 9,
+  "km_direct": 4.3,
+  "trait_max_m": 326,
+  "trait": null,
+  "dest": "Rotterdam Zuidplein",
+  "board": "Rotterdam Centraal"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "metro",
+  "ligne": "C",
+  "flags": [],
+  "diag_trait": null,
+  "arrets": 17,
+  "arrets_ligne": 17,
+  "km": 19.3,
+  "km_direct": 14.4,
+  "trait_max_m": 2762,
+  "trait": null,
+  "dest": "De Akkers",
+  "board": "Beurs"
+ },
+ {
+  "pays": "Pays-Bas",
+  "ville": "Rotterdam",
+  "transport": "train",
+  "ligne": "IC9",
+  "flags": [
+   "long_trait_droit"
+  ],
+  "diag_trait": {
+   "traces": 0,
+   "points": 0,
+   "pres_A": null,
+   "pres_B": null
+  },
+  "arrets": 3,
+  "arrets_ligne": 3,
+  "km": 70.1,
+  "km_direct": 69.9,
+  "trait_max_m": 66840,
+  "trait": [
+   [
+    51.92536,
+    4.46875
+   ],
+   [
+    52.15322,
+    5.37042
+   ]
+  ],
+  "dest": "Amersfoort Schothorst",
+  "board": "Rotterdam Centraal",
+  "image": "centre-122.jpg"
+ }
+]
