@@ -72,7 +72,7 @@ JS_TRACE = r"""async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=
   if(mx>lim)F.push('long_trait_droit');
   if(lg>4*d0&&lg-d0>5000)F.push('grand_detour');
   // cadrage de la carte sur le tracé, pour l'image
-  if(F.length){try{const la=G.map(p=>p[0]),lo=G.map(p=>p[1]);map.fitBounds([[Math.min(...lo),Math.min(...la)],[Math.max(...lo),Math.max(...la)]],{padding:60,duration:0})}catch(e){}}
+  if(F.length){try{const la=G.map(p=>p[0]),lo=G.map(p=>p[1]);map.fitBounds([[Math.min(...lo),Math.min(...la)],[Math.max(...lo),Math.max(...la)]],{padding:{top:70,bottom:430,left:60,right:60},duration:0})}catch(e){}}
   return{flags:F,arrets:S.length,arrets_ligne:nfull,km:+(lg/1000).toFixed(1),km_direct:+(d0/1000).toFixed(1),trait_max_m:Math.round(mx),
     trait:mx>lim?[G[mi-1],G[mi]].map(p=>[+p[0].toFixed(5),+p[1].toFixed(5)]):null,dest:c.dest,board:c.board.n||''}}"""
 
