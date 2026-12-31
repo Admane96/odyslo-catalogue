@@ -50,7 +50,14 @@ JS_TRACE = """async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=r
   try{await tmTire()}catch(e){return{err:String(e)}}
   const t0=Date.now();while(Date.now()-t0<45000){const c=TM.cur;if(c&&(c.det===false||c.G))break;await new Promise(r=>setTimeout(r,250))}
   const c=TM.cur;if(!c)return{err:'aucune ligne'};if(c.rid!=rid)return{autre:1};
-  if(c.det===false)return{flags:['terminus_introuvable']};if(!c.G)return{flags:['trace_pas_fini']};
+  if(c.det===false){const dg={};try{const p=pos;const j=await (await fetch("https://photon.komoot.io/api/?limit=10&lang=fr&q="+encodeURIComponent(c.dest.replace(/[-–]\s*(métro|metro|rer|gare)\b.*$/i,"").trim())+"&lat="+p[0].toFixed(2)+"&lon="+p[1].toFixed(2))).json();
+      const F=(j.features||[]).map(f=>({n:(f.properties||{}).name,v:(f.properties||{}).osm_value,la:f.geometry.coordinates[1],lo:f.geometry.coordinates[0]}));
+      dg.adresses=F.slice(0,5).map(f=>[f.n,f.v,Math.round(dist([c.board.la,c.board.lo],[f.la,f.lo])/1000)]);
+      const f0=F.find(f=>dist([c.board.la,c.board.lo],[f.la,f.lo])<60000);
+      if(f0){const d=await staticFor({c:[f0.la,f0.lo],R:800,n:"all"});const st=((d&&d.pois)||[]).filter(q=>q.c=="stop"&&q.od&&q.od.some(([l,r])=>r==c.rid||l==c.lab));dg.arrets_ligne_pres=st.slice(0,5).map(q=>q.n)}
+      // arrêts de la ligne autour du départ (4 km) et leurs noms
+      const d4=await staticFor({c:p,R:4000,n:"all"});const s4=((d4&&d4.pois)||[]).filter(q=>q.c=="stop"&&q.od&&q.od.some(([l,r])=>r==c.rid));dg.arrets_ligne_4km=s4.length;dg.lab=c.lab.slice(0,120)}catch(e){dg.err=String(e).slice(0,80)}
+    return{flags:['terminus_introuvable'],diag:dg}}if(!c.G)return{flags:['trace_pas_fini']};
   const B=[c.board.la,c.board.lo],T=c.T,G=c.G,S=c.S||[];let lg=0,mx=0,mi=0;
   for(let k=1;k<G.length;k++){const d=dist(G[k-1],G[k]);lg+=d;if(d>mx){mx=d;mi=k}}
   const d0=dist(B,T),F=[],lim={bus:2000,tram:2000,metro:8000,train:40000}[c.md]||2000;
