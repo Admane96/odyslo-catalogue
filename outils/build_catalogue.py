@@ -297,12 +297,12 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
                 if len(pts) > 1: O.geom("hike", simplify(pts, 3))
         HW().apply_file(hk_pbf, locations=True, idx="flex_mem")
         print("%s : %d chemins de sentiers balisés" % (country, len(hw)))
-    # 2 ter) tracé réel des lignes de bus (rue par rue, un sens par trajet OSM), simplifié à ~6 m et découpé par carré
+    # 2 ter) tracé réel des lignes de bus et de tram (rue par rue, voie par voie, un sens par trajet OSM), simplifié à ~6 m et découpé par carré
     if bw_pbf and os.path.exists(bw_pbf):
         rw = {}; need = set(); wpts = {}
         class BR(osmium.SimpleHandler):
             def relation(self, r):
-                if r.tags.get("type") == "route" and r.tags.get("route") in ("bus", "trolleybus"):
+                if r.tags.get("type") == "route" and r.tags.get("route") in ("bus", "trolleybus", "tram"):
                     ws = [mb.ref for mb in r.members if mb.type == "w" and (mb.role or "") in ("", "forward", "backward", "main")]
                     if ws: rw[r.id] = ws; need.update(ws)
         BR().apply_file(bw_pbf)
@@ -345,7 +345,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
                     if len(piece) > 1: O.c(ck).setdefault("bw", []).append((rid, piece))
                     piece = [piece[-2], q]; ck = k2
             if len(piece) > 1: O.c(ck).setdefault("bw", []).append((rid, piece))
-        print("%s : tracé de %d trajets de bus" % (country, nr))
+        print("%s : tracé de %d trajets de bus et de tram" % (country, nr))
     # 3) écriture, fusion avec un pays voisin déjà écrit (zones frontalières)
     cdir = os.path.join(outdir, "cells"); os.makedirs(cdir, exist_ok=True); n = 0
     # format compact : lieux en .json.gz (positions en 1/100 000 de degré depuis le coin du carré), ombre et eau en PNG noir et blanc
