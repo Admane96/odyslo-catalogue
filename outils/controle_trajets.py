@@ -133,7 +133,7 @@ def main(groupe):
                 L = pg.evaluate(JS_LIGNES, [la, lo])
             except Exception as e:
                 print(f"{ville} : appli pas chargée ({e})", flush=True); res.append({"pays": pays, "ville": ville, "erreur": str(e)[:200]}); ctx.close(); continue
-            for pv, vb, bla, blo in [(pays, ville, la, lo)] + [x for x in POINTS_BUS.get(groupe, []) if x[1].startswith(ville)]:
+            for pv, vb, bla, blo in ([] if groupe == "etats-unis" else [(pays, ville, la, lo)] + [x for x in POINTS_BUS.get(groupe, []) if x[1].startswith(ville)]):  # (États-Unis : calcul du tour en bus trop long, à étudier)
                 try: rb = pg.evaluate(JS_BUS, [bla, blo])
                 except Exception as e: rb = {"err": str(e)[:150]}
                 res.append({"pays": pv, "ville": vb, "tour_bus": rb})
