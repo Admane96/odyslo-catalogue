@@ -46,7 +46,7 @@ JS_LIGNES = """async([la,lo])=>{pos=[la,lo];TM={used:new Set()};document.body.cl
   let ph=0;try{ph=(await fetch("https://photon.komoot.io/api/?limit=1&q=gare&lat="+la.toFixed(2)+"&lon="+lo.toFixed(2))).status}catch(e){ph=String(e).slice(0,40)}
   const L=await tmLignes();window.__ph=ph;return L.map(l=>({rid:l.rid,md:l.md,ref:l.ref,dest:l.dest,board:l.board.n||''}))}"""
 
-JS_TRACE = """async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=rid).map(l=>l.rid));TM.cur=null;TM.open=false;
+JS_TRACE = r"""async(rid)=>{const L=TM.L||[];TM.used=new Set(L.filter(l=>l.rid!=rid).map(l=>l.rid));TM.cur=null;TM.open=false;
   try{await tmTire()}catch(e){return{err:String(e)}}
   const t0=Date.now();while(Date.now()-t0<45000){const c=TM.cur;if(c&&(c.det===false||c.G))break;await new Promise(r=>setTimeout(r,250))}
   const c=TM.cur;if(!c)return{err:'aucune ligne'};if(c.rid!=rid)return{autre:1};
@@ -97,7 +97,8 @@ def main(groupe):
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
         for pays, ville, la, lo in VILLES[groupe]:
-            ctx = b.new_context(viewport={"width": 1000, "height": 760}, service_workers="block")
+            ctx = b.new_context(viewport={"width": 1000, "height": 760}, service_workers="block",
+                                geolocation={"latitude": la, "longitude": lo, "accuracy": 10}, permissions=["geolocation"])
             # visiteur sans compte (comme quelqu'un qui découvre l'appli) : l'écran d'accueil ne cache pas la carte
             ctx.add_init_script("localStorage.setItem('odyslo-invite','1');localStorage.setItem('sway-mode',JSON.stringify('b'))")
             pg = ctx.new_page(); pg.set_default_timeout(120000)
