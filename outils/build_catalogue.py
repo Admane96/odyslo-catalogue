@@ -211,7 +211,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
     NOM = NOMS.get(country, NOMS["france"])
     t0 = time.time(); O = Out()
     # 1) lignes de transport : nom, numéro, couleur, réseau, et leurs arrêts
-    stop_lines = {}; stop_md = {}; stop_ord = {}
+    stop_lines = {}; stop_md = {}; stop_ord = {}; rel_seq = {}; stop_pos = {}
     class R(osmium.SimpleHandler):
         def relation(self, r):
             t = r.tags; m = MODE.get(t.get("route"))
@@ -223,7 +223,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
                     stop_lines.setdefault(mb.ref, set()).add(lab); stop_md.setdefault(mb.ref, set()).add(m)
                     # ordre de l'arrêt dans la ligne (sens compris : un trajet OSM = un sens) : [ligne, trajet, rang]
                     # rôle vide = ancien schéma (PTv1), arrêts sans rôle
-                    if re.match(r"^((forward|backward):)?(stop|platform)?(_entry_only|_exit_only)?$", mb.role or ""): stop_ord.setdefault(mb.ref, []).append((lab, r.id, k)); k += 1
+                    if re.match(r"^((forward|backward):)?(stop|platform)?(_entry_only|_exit_only)?$", mb.role or ""): stop_ord.setdefault(mb.ref, []).append((lab, r.id, k)); k += 1; rel_seq.setdefault(r.id, [lab, []])[1].append(mb.ref)
     R().apply_file(rt_pbf)
     # 2) lieux, arrêts, arbres, verdure, eau
     def add_poi(kind, oid, la, lo, q):
@@ -244,6 +244,7 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
             if is_stop(t):
                 md = stop_modes(t) | stop_md.get(n.id, set())
                 if md: O.c(cell_of(la, lo))["stops"][n.id] = [t.get("name", ""), round(la, 6), round(lo, 6), sorted(md), sorted(stop_lines.get(n.id, ())), sorted(stop_ord.get(n.id, ()))]
+                if md and n.id in stop_ord: stop_pos[n.id] = (t.get("name", ""), round(la, 5), round(lo, 5))
         def way(self, w):
             t = dict(w.tags)
             try: pts = [(nd.location.lat, nd.location.lon) for nd in w.nodes if nd.location.valid()]
@@ -409,6 +410,23 @@ def build(country, cat_pbf, rt_pbf, poly, outdir, hk_pbf=None, bw_pbf=None):
             # carré couvert si son centre et ses quatre coins sont dans le pays (les bords restent sur les serveurs, plus sûrs)
             pts = [((i + .5) * CELL, (j + .5) * CELL), (i * CELL, j * CELL), ((i + 1) * CELL, j * CELL), (i * CELL, (j + 1) * CELL), ((i + 1) * CELL, (j + 1) * CELL)]
             if all(inside(*p) for p in pts): cov.append("%d_%d" % (i, j))
+    # 3 bis) un fichier par ligne (un trajet OSM = un sens) : ses arrêts dans l'ordre, nom et position (Balade au terminus, arrêt mystère)
+    ldir = os.path.join(outdir, "lignes", country.split("--")[0]); os.makedirs(ldir, exist_ok=True); nl = 0   # rangés par pays : lignes/<pays>/<trajet>.json
+    for rid, (lab, refs) in rel_seq.items():
+        S = []
+        for nid in refs:
+            p_ = stop_pos.get(nid)
+            if not p_: continue
+            if S and (S[-1][0] == p_[0] or not p_[0]) and dist((S[-1][1], S[-1][2]), (p_[1], p_[2])) < 80: continue   # quai et arrêt du même endroit : une seule fois
+            S.append(list(p_))
+        if len(S) < 2: continue
+        f_ = os.path.join(ldir, "%d.json" % rid)
+        if os.path.exists(f_):   # ligne déjà écrite par une région voisine : on garde la version la plus complète
+            try:
+                if len(json.load(open(f_))["s"]) >= len(S): continue
+            except Exception: pass
+        json.dump({"l": lab.split("|"), "s": S}, open(f_, "w"), ensure_ascii=False, separators=(",", ":")); nl += 1
+    print("%s : %d fichiers de lignes" % (country, nl))
     json.dump({"country": country, "cells": cov}, open(os.path.join(outdir, "cov-%s.json" % country), "w"))
     print("%s : %d carrés écrits, %d carrés couverts, %.0f s" % (country, n, len(cov), time.time() - t0))
 
@@ -424,7 +442,8 @@ def manifest(outdir):
         if r and r[-1][1] == j - 1: r[-1][1] = j
         else: r.append([j, j])
     size = sum(os.path.getsize(os.path.join(outdir, "cells", f)) for f in os.listdir(os.path.join(outdir, "cells")))
-    json.dump({"v": 3, "date": time.strftime("%Y-%m-%d"), "cell": CELL, "scale": SCALE, "countries": countries, "rows": rows, "bytes": size},
+    ld = os.path.join(outdir, "lignes"); li = sorted(os.listdir(ld)) if os.path.isdir(ld) else []
+    json.dump({"v": 3, "date": time.strftime("%Y-%m-%d"), "cell": CELL, "scale": SCALE, "countries": countries, "rows": rows, "bytes": size, "li": li},
               open(os.path.join(outdir, "manifest.json"), "w"), separators=(",", ":"))
     print("manifeste : pays %s, %d carrés couverts, %.1f Mo de données" % (countries, len(set(cov)), size / 1e6))
 
